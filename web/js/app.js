@@ -25,6 +25,13 @@ async function startApp() {
 
 document.addEventListener('DOMContentLoaded', () => {
   startApp();
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => {
+      if (AppState.activeMap) AppState.activeMap.invalidateSize();
+    }, 200);
+  });
 });
 
 /**
