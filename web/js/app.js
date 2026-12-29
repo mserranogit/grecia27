@@ -1029,6 +1029,32 @@ function renderFerriesView(container) {
                   </div>
                 </td>
               </tr>
+              ${fer.id === 'ferry-6' ? `
+              <tr id="ferry-air-bridge" style="background:#f5f3ff;">
+                <td data-label="Día" class="cell-primary"><strong>Día 15 (Lun 7 de junio)</strong></td>
+                <td data-label="Trayecto" class="cell-highlight">
+                  <span class="route-highlight" style="color:#6d28d9;">✈️ Milos (MLO) ➔ Atenas (ATH) ➔ Kos (KGS)</span>
+                  <div class="cell-subtext">Salto en <strong>AVIÓN</strong> (no hay ferry directo Cícladas–Dodecaneso; por mar serían ~14h vía El Pireo o Santorini)</div>
+                </td>
+                <td data-label="Transporte"><span class="badge-tag purple">Enlace Aéreo (Sky Express / Olympic)</span></td>
+                <td data-label="Duración">~3h 30m – 4h 00m<div class="cell-subtext">(con escala ATH)</div></td>
+                <td data-label="Coste (2 pax)"><span class="price-pill" style="color:#6d28d9;">340 € (en Vuelos)</span></td>
+                <td data-label="Aeropuertos">
+                  <div style="font-size:0.85rem;">
+                    <div><strong>Origen:</strong> Aeropuerto de Milos (MLO)</div>
+                    <div><strong>Destino:</strong> Aeropuerto de Kos (KGS)</div>
+                    <div class="cell-subtext">Incluido en el presupuesto de Vuelos, no en el de Ferris.</div>
+                  </div>
+                </td>
+                <td data-label="Detalle" class="cell-actions">
+                  <div class="action-btn-group">
+                    <button type="button" class="btn-action-link" id="btn-jump-mlo-kgs" style="cursor:pointer;background:#6d28d9;color:#ffffff;border-color:#6d28d9;">
+                      ✈️ Ver en Vuelos ➔
+                    </button>
+                  </div>
+                </td>
+              </tr>
+              ` : ''}
             `).join('')}
           </tbody>
         </table>
@@ -1049,6 +1075,15 @@ function renderFerriesView(container) {
 
   container.innerHTML = html;
   initTableViewToggles(container);
+
+  const btnJumpFlight = document.getElementById('btn-jump-mlo-kgs');
+  if (btnJumpFlight) {
+    btnJumpFlight.addEventListener('click', () => {
+      setActiveNavLink('nav-flights');
+      renderView('flights');
+      scrollToTarget('flight-row-fl-2');
+    });
+  }
 }
 
 /* ==========================================================================
