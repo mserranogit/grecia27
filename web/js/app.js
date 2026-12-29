@@ -411,6 +411,10 @@ function renderView(viewName) {
   window.scrollTo({ top: 0, behavior: 'smooth' });
 
   switch (viewName) {
+    case 'summary':
+      if (pageTitle) pageTitle.textContent = "Resumen del Viaje";
+      renderSummaryView(contentArea);
+      break;
     case 'daily':
       if (pageTitle) pageTitle.textContent = "Programa Diario";
       renderDailyView(contentArea);
@@ -448,6 +452,59 @@ function renderView(viewName) {
       renderAuditView(contentArea);
       break;
   }
+}
+
+/* ==========================================================================
+   0. VISTA: RESUMEN (Lista rápida de los 22 días)
+   ========================================================================== */
+function renderSummaryView(container) {
+  const days = ITINERARY_DATA.days || [];
+
+  const html = `
+    <div class="section-hero">
+      <h2>🗒️ Resumen de los 22 Días del Viaje</h2>
+      <p>Vista rápida de todo el itinerario (24 de mayo – 14 de junio de 2027). Pulsa en cualquier día para abrir su ficha completa con horarios, mapa, opciones A/B y notas senior.</p>
+      <div class="section-hero-stats">
+        <div class="hero-stat-pill">📅 <strong>22 días / 21 noches</strong></div>
+        <div class="hero-stat-pill">🏝️ <strong>9 islas</strong> (7 bases + Delos y Antíparos)</div>
+        <div class="hero-stat-pill">🟢 D1–D8 Mayo (-50% UE 65+) • 🟡 D9–D22 Junio</div>
+      </div>
+    </div>
+
+    <div class="summary-list">
+      ${days.map(d => {
+        const shortDate = (d.date || '').replace(' de 2027', '');
+        const isMay = d.seniorTag === 'mayo';
+        return `
+          <button type="button" class="summary-row" data-day="${d.day}" aria-label="Ver detalle del Día ${d.day} en ${d.island}">
+            <div class="summary-day-badge">Día ${d.day}</div>
+            <div class="summary-main">
+              <div class="summary-top">
+                <span class="summary-island">📍 ${d.island}</span>
+                <span class="summary-date">📅 ${shortDate}</span>
+              </div>
+              <div class="summary-title">${d.title}</div>
+            </div>
+            <div class="summary-meta">
+              <span class="summary-pill ${isMay ? 'may' : 'june'}">${isMay ? '🟢 -50%' : '🟡 General'}</span>
+              <span class="summary-arrow">Ver día →</span>
+            </div>
+          </button>
+        `;
+      }).join('')}
+    </div>
+  `;
+
+  container.innerHTML = html;
+
+  container.querySelectorAll('.summary-row').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const dayNum = parseInt(btn.dataset.day, 10);
+      AppState.currentDay = dayNum;
+      setActiveNavLink('nav-daily');
+      renderView('daily');
+    });
+  });
 }
 
 /* ==========================================================================
