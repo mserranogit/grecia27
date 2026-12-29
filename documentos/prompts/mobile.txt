@@ -1,3 +1,4 @@
+crea un documento que se llame plan-viaje-movil.md dentro de la carpeta planes detallado y bien estructurado por fases
 tomando como base la version web del viaje, quiero que me hagas una version para movil, optimizada para movil. 
 - menu deslizante lateral con las principales secciones
 - incluyes botones grandes y claros para las principales acciones: ver dia, ver alojamiento, ver ruta, ver mapa, ver guia, ver recomendaciones.
@@ -14,4 +15,13 @@ tomando como base la version web del viaje, quiero que me hagas una version para
 - pon mapas de OSM en todos los sitios que haya un desplazamiento por coche o a pie
 - en las paginas donde se pueda poner un Bottom Navigation Bar ponlo , por ejemplo, una vista de tarjetas , una vista de tabla , y otra vista con un mapa de los sitios a visitar 
 puedes crear diferentes vistas del mismo contenido donde sea apropiado, sobre todo con los mapas y los desplazamientos.
+quiero que todo esté enlazado días, islas, monumentos a visitar, alojamientos, desplazamientos, etc.
+en una fase posterior , vamos a crear audioguías de los sitios que vamos a visitar 
+la primera pantalla cuando se entra a la app que se vean unos botones grandes para acceder a los dias, alojamientos, desplazamientos, mapas, rutas, recomendaciones, etc.
+quiero un diseño bonito y moderno tipo "premium"
+no des nada por supuesto
+preguntame todas las dudas
+las preguntas de una en una
 
+
+como prefieres

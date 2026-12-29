@@ -47,3 +47,33 @@ añade a al archivo viaje_config las webs que se utilizan en el viaje para las r
 - las web de islas
 - etc.
 es decir los recursos que utiliza la app para gestionar el viaje
+
+quiero que asumas el rol de experto en viajes y mas concretamente de guia de viajes para grecia
+quiero que revises el archivo itinerario_islas_griegas_junio_2027.md
+este documento contiene un plan de viaje para tres semanas para visitar 8 islas griegas, pero tiene varios meses de antiguedad
+lo que quiero es que lo analices a fondo para actualizarlo a fecha de hoy:
+- alojamientos
+- Desplazamientos
+- visitas a sitios
+- horarios
+- precios
+- etc.
+crea una versión 2 del documento , que sea muy completo y bien estructurado
+vamos a viajar un matrimonio de 68 años que ya estamos jubilados, tenlo en cuenta para el tema de los precios, donde sea posible pagar menos
+si tienes cualquier duda pregúntame, 
+las preguntas de una en una
+
+
+quiero que la versión web sea totalmente responsive, que la pueda ver bien en una tablet o en un telefono movil
+
+en el apartado planificación principal añade un opción de mení que sea "Resumen", quiero que se vea un resumen de todos los días de viaje , que los pueda ver en forma de lista ....básicamente el día , donde estoy y si pulso en un día concreto ya me lleva al detalle del día 
+
+mira a ver una alternativa por mar...seróa posible milos a rodas por mar?
+
+como prefieres que obtengamos los textos para las audioguías...a través de notebooklm o lo buscas tú por internet y lo resumes ...no sé que es mejor para ti
+
+
+he creado la carpeta guias que será compartida por la versión web y mobile
+genera los textos para las audioguías para la isla de mykonos , por ejemplo un audio para la historia general de la isla y luego uno o varios , en función del tamaño del contenido, por cada monumento a visitar
+
+

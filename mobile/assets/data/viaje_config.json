@@ -1,0 +1,208 @@
+{
+  "viaje": {
+    "version": "2.0",
+    "actualizacion": "29 de diciembre de 2026",
+    "titulo": "Gran Ruta del Egeo: Cícladas y Dodecaneso 2027 (v2.0)",
+    "subtitulo": "Expedición Arqueológica Clásica y Playas 50/50 — 22 Días",
+    "fechas": {
+      "inicio": "2027-05-24",
+      "fin": "2027-06-14",
+      "texto": "Lunes 24 de mayo al lunes 14 de junio de 2027",
+      "totalDias": 22,
+      "totalNoches": 21,
+      "festivos2027": "Pascua Ortodoxa: 2 mayo 2027 | Agiou Pnevmatos: 21 junio 2027 — viaje 100% libre de festivos nacionales."
+    },
+    "viajeros": {
+      "total": 2,
+      "tipo": "Matrimonio jubilado (UE / España)",
+      "conductor": {
+        "edad": 68,
+        "perfil": "Senior UE (65+)",
+        "beneficios": {
+          "monumentos": "Reforma abril 2025 (ODAP - tickets.hh.gr): 50% de descuento UE 65+ SOLO del 1 de octubre al 31 de mayo (Días 1–8). Del 1 de junio al 30 de septiembre (Días 9–22) tarifa general completa.",
+          "ferris": "Sin descuento 65+ nacional en Blue Star/SeaJets; Dodekanisos solo desde 75 años. Ahorro recomendado con tarjeta gratuita Seasmiles (Blue Star).",
+          "alquilerVehiculo": "68 años admitido sin recargo en Avis, Hertz, Enterprise (sin tope de edad) y Avance (máx. 75 años)."
+        }
+      }
+    },
+    "estiloYTipo": {
+      "proporcion": "50% Cultura Arqueológica / 50% Playa y Relax",
+      "tipoViaje": [
+        "Cultural e Histórico (Cicládico, Clásico, Helenístico, Romano y Medieval de los Caballeros)",
+        "Playa y Naturaleza Geológica (arenas vírgenes, paisajes lunares y aguas termales)",
+        "Relax y Descanso (playas resguardadas del viento Meltemi y terrazas al atardecer)",
+        "Pueblos Tradicionales y Enoturismo (chora cicládicas, burgos venecianos y gastronomía local)"
+      ],
+      "ritmo": "Pausado (Slow Travel Senior-Friendly, bases de 2 a 4 noches por isla)"
+    },
+    "logisticaRuta": {
+      "modalidad": "Open-Jaw (Multidestino)",
+      "origen": "Madrid-Barajas (MAD)",
+      "entrada": "Mykonos (JMK)",
+      "salida": "Rodas Diágoras (RHO) vía Atenas (ATH)",
+      "destinoFinal": "Madrid-Barajas (MAD)",
+      "archipielagos": [
+        "Cícladas (Mykonos, Delos, Syros, Paros, Antíparos, Naxos, Milos)",
+        "Dodecaneso (Kos, Rodas)"
+      ],
+      "totalIslas": 9,
+      "basesAlojamiento": 7,
+      "islasSinPernocta": 2
+    }
+  },
+  "tripInfo": {
+    "title": "Islas Griegas: Cícladas y Dodecaneso (v2.0)",
+    "subtitle": "Itinerario Arqueológico y Playas 50/50 — 22 Días (Open-Jaw)",
+    "dates": "24 de mayo al 14 de junio de 2027",
+    "travelers": "2 Adultos (Matrimonio jubilado, 68 años — Senior UE)",
+    "daysCount": 22,
+    "nightsCount": 21
+  },
+  "recursosYWebs": {
+    "descripcion": "Recursos oficiales y plataformas web actualizadas (diciembre 2026) para la gestión y reserva del viaje v2.0",
+    "vuelos": [
+      {
+        "proveedor": "Iberia Express / Vueling",
+        "tipo": "Aerolíneas internacionales",
+        "url": "https://www.iberiaexpress.com/",
+        "uso": "Ida Madrid (MAD) → Mykonos (JMK) — Día 1 (comprobar si el lunes 24/05 hay directo o conexión vía ATH)."
+      },
+      {
+        "proveedor": "Aegean Airlines / Olympic Air",
+        "tipo": "Aerolínea de bandera griega (Star Alliance)",
+        "url": "https://en.aegeanair.com/",
+        "uso": "Milos (MLO) → Kos (KGS) vía Atenas (Día 15) y regreso Rodas (RHO) → Madrid (MAD) vía Atenas (Día 22)."
+      },
+      {
+        "proveedor": "Sky Express",
+        "tipo": "Aerolínea regional griega",
+        "url": "https://www.skyexpress.gr/es",
+        "uso": "Operador principal/alternativo para Milos → Atenas → Kos."
+      },
+      {
+        "proveedor": "Skyscanner España",
+        "tipo": "Metabuscador y alertas",
+        "url": "https://www.skyscanner.es/",
+        "uso": "Seguimiento de precios para los 3 tramos Open-Jaw."
+      },
+      {
+        "proveedor": "Google Flights",
+        "tipo": "Seguimiento de horarios",
+        "url": "https://www.google.com/travel/flights",
+        "uso": "Control de escalas, cambios de horario y puntualidad."
+      }
+    ],
+    "ferris": [
+      {
+        "naviera": "SeaJets",
+        "tipo": "Catamaranes de alta velocidad",
+        "url": "https://www.seajets.com/es",
+        "uso": "Mykonos → Syros (Día 4, 35–40 min) y Naxos → Milos (Día 12, 3h 40m – 4h 00m)."
+      },
+      {
+        "naviera": "Blue Star Ferries (Attica Group / Seasmiles)",
+        "tipo": "Buques convencionales estables",
+        "url": "https://www.bluestarferries.com/es-es",
+        "uso": "Syros → Paros (Día 6), Paros → Naxos (Día 9) y alternativa económica/estable Kos → Rodas (Día 18). Alta gratis en Seasmiles (-10% en ciertas rutas)."
+      },
+      {
+        "naviera": "Dodekanisos Seaways",
+        "tipo": "Catamarán rápido Dodecaneso",
+        "url": "https://www.12ne.gr/en/",
+        "uso": "Kos → Rodas (Día 18, 2h 05–20m). Nota senior: descuento 20% solo desde 75 años."
+      },
+      {
+        "naviera": "Delos Tours",
+        "tipo": "Barcos autorizados a Delos",
+        "url": "https://delostours.gr/",
+        "uso": "Mykonos Puerto Viejo ↔ Delos UNESCO (Día 2, 30 min, ~25 €/pax I/V)."
+      },
+      {
+        "naviera": "Antiparos Ferries",
+        "tipo": "Transbordador local municipal",
+        "url": "https://antiparos.com/",
+        "uso": "Pounta (Paros) ↔ Antíparos (Día 7, 7 min, ~1,50 €/pax + 7,30 €/coche cada sentido, pago a bordo)."
+      },
+      {
+        "naviera": "Ferryhopper",
+        "tipo": "Buscador y e-tickets unificados",
+        "url": "https://www.ferryhopper.com/es/",
+        "uso": "Compra unificada de billetes electrónicos y Ferry Tracker en vivo."
+      }
+    ],
+    "alojamientos": [
+      {
+        "portal": "Booking.com",
+        "tipo": "Plataforma de reservas",
+        "url": "https://www.booking.com/",
+        "uso": "Gestión de reservas con cancelación gratuita (Opción A apartamento y Opción B hotel)."
+      }
+    ],
+    "cochesAlquiler": [
+      {
+        "empresa": "Avis España / Grecia",
+        "url": "https://www.avis.es/",
+        "uso": "Sin tope de edad ni recargo senior. Mykonos, Paros (confirmar permiso ferry Antíparos), Naxos, Milos, Kos y Rodas."
+      },
+      {
+        "empresa": "Hertz Grecia (Autohellas)",
+        "url": "https://www.hertz.gr/",
+        "uso": "Sin límite superior oficial ni recargo senior en flota estándar."
+      },
+      {
+        "empresa": "Enterprise Rent-A-Car",
+        "url": "https://www.enterprise.es/",
+        "uso": "Sin límite máximo de edad ni recargo senior. Naxos y Rodas."
+      },
+      {
+        "empresa": "Avance Car Rental",
+        "url": "https://www.avance.gr/",
+        "uso": "Tope 75 años (68 años aceptado sin suplemento). Syros y Milos."
+      }
+    ],
+    "monumentosYCultura": [
+      {
+        "entidad": "Hellenic Heritage e-Ticket (ODAP)",
+        "url": "https://tickets.hh.gr/",
+        "descripcion": "Nuevo portal oficial único (sustituye/redirige hhticket.gr). 50% UE 65+ válido hasta el 31 de mayo; tarifa general desde el 1 de junio."
+      },
+      {
+        "entidad": "Portal Odysseus (Ministerio de Cultura)",
+        "url": "http://odysseus.culture.gr/",
+        "descripcion": "Fichas arqueológicas oficiales y horarios."
+      },
+      {
+        "entidad": "Basílica Panagia Ekatontapiliani",
+        "url": "https://www.ekatontapyliani.org/",
+        "descripcion": "Templo paleocristiano del s. IV en Parikia (Paros)."
+      },
+      {
+        "entidad": "Cueva de Antíparos",
+        "url": "https://antiparos.com/",
+        "descripcion": "Horarios (10:00–16:00, últ. 15:30) y tarifa municipal (6 €, incluye Museo Folclórico)."
+      },
+      {
+        "entidad": "Termas de Kallithea (Rodas)",
+        "url": "https://www.kallitheasprings.com/",
+        "descripcion": "Pabellones art-déco de 1929 (5 € mayo–octubre, 08:00–20:00)."
+      }
+    ],
+    "turismoOficialIslas": [
+      { "isla": "Grecia", "portal": "Visit Greece (EOT)", "url": "https://www.visitgreece.gr/" },
+      { "isla": "Mykonos", "portal": "Municipio de Mykonos", "url": "https://mykonos.gr/" },
+      { "isla": "Syros", "portal": "Turismo de Syros", "url": "https://www.syrosisland.gr/" },
+      { "isla": "Paros", "portal": "Turismo de Paros", "url": "https://paros.gr/" },
+      { "isla": "Antíparos", "portal": "Guía Oficial Antíparos", "url": "https://antiparos.com/" },
+      { "isla": "Naxos", "portal": "Turismo de Naxos", "url": "https://naxos.gr/" },
+      { "isla": "Milos", "portal": "Municipio de Milos", "url": "https://milos.gr/" },
+      { "isla": "Kos", "portal": "Turismo de Kos", "url": "https://kos.gr/" },
+      { "isla": "Rodas", "portal": "Municipio de Rodas", "url": "https://www.rhodes.gr/" }
+    ],
+    "cartografiaYClima": [
+      { "servicio": "Google Maps", "tipo": "Navegación GPS", "url": "https://www.google.com/maps", "uso": "Rutas por carretera y waypoints." },
+      { "servicio": "OpenStreetMap", "tipo": "Cartografía libre", "url": "https://www.openstreetmap.org/", "uso": "Senderos y mapas locales." },
+      { "servicio": "Meteo.gr", "tipo": "Meteorología oficial", "url": "https://www.meteo.gr/", "uso": "Temperaturas y viento Meltemi." },
+      { "servicio": "Poseidon Marine Forecast", "tipo": "Estado de la mar", "url": "https://poseidon.hcmr.gr/", "uso": "Oleaje y fuerza Beaufort para ferris." }
+    ]
+  }
+}

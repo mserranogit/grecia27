@@ -1,0 +1,181 @@
+{
+  "resumen": {
+    "version": "2.0 (diciembre 2026)",
+    "titulo": "Presupuesto Económico Consolidado — Versión 2.0",
+    "subtitulo": "Comparativa Apartamentos (Opción A) vs. Hoteles (Opción B) • Reforma Tarifas Abril 2025 + Tasa Climática",
+    "moneda": "EUR (€)",
+    "viajeros": 2,
+    "presupuestoBase": {
+      "totalDosPersonas": "5.609 €",
+      "totalPorPersona": "2.804,50 €",
+      "descripcion": "Opción A (apartamentos/estudios): Vuelos (1.240 €), Ferris (419 €), Alojamientos 21n (2.505 €), Tasa climática est. (42 €*), Coches 21d SCDW (963 €), Combustible ~935 km (135 €) y Entradas culturales (305 €)."
+    },
+    "presupuestoBaseOpcionB": {
+      "totalDosPersonas": "5.977 €",
+      "totalPorPersona": "2.988,50 €",
+      "diferenciaVsA": "+368 €",
+      "descripcion": "Opción B (hoteles, mayoría con desayuno incluido y ascensor/parking): Alojamientos 21n (2.775 €) + Tasa climática hoteles (140 €) + mismos vuelos, ferris, coches, combustible y entradas."
+    },
+    "presupuestoTarifaGeneral": {
+      "totalDosPersonas": "5.656 €",
+      "totalPorPersona": "2.828,00 €",
+      "diferenciaSenior": "47 € de ahorro real UE 65+ en mayo (24–31 mayo); del 1 al 14 de junio no aplica descuento estatal."
+    },
+    "presupuestoTotalRealEstimado": {
+      "totalDosPersonas": "~7.849 €",
+      "totalPorPersona": "~3.924,50 €",
+      "rango": "7.450 – 8.350 €",
+      "descripcion": "Opción A todo incluido: Base 5.609 € + manutención (~1.450 €) + velero Kleftiko (~280 €) + seguro multirriesgo 68 años (~260 €) + extras (~250 €)."
+    },
+    "presupuestoTotalRealOpcionB": {
+      "totalDosPersonas": "~8.067 €",
+      "totalPorPersona": "~4.033,50 €",
+      "rango": "7.700 – 8.550 €",
+      "descripcion": "Opción B hoteles todo incluido: Base 5.977 € + manutención reducida por desayunos incl. (~1.300 €) + velero Kleftiko (~280 €) + seguro (~260 €) + extras (~250 €)."
+    }
+  },
+  "condicionesSenior": {
+    "titular": "Matrimonio jubilado de 68 años (Ciudadanos UE / España)",
+    "monumentos": "Reforma abril 2025 (ODAP - tickets.hh.gr): 50% de descuento UE 65+ SOLO válido del 1 de octubre al 31 de mayo (Días 1–8: ahorro real de 47 € entre los dos). Del 1 de junio al 30 de septiembre (Días 9–22) tarifa general completa.",
+    "ferris": "Sin descuento general 65+ en Blue Star ni SeaJets. Dodekanisos solo desde 75 años. Recomendada alta gratuita en Seasmiles (Blue Star).",
+    "alquilerVehiculos": "Avis, Hertz y Enterprise sin tope de edad ni recargo. Avance acepta hasta 75 años sin suplemento. SCDW Cero Franquicia incluido en los 21 días reales.",
+    "tasaClimatica": "Impuesto obligatorio en destino (abril–octubre): 2 €/n en apartamentos estándar (8 €/n si licencia de alquiler vacacional <80 m²); 5 €/n en hoteles 3★; 10 €/n en hoteles 4★."
+  },
+  "auditCuadro8": {
+    "title": "Cuadro Resumen Consolidado v2.0 (2 Personas — 24 Mayo a 14 Junio 2027)",
+    "source": "itinerario_islas_griegas_junio_2027_v2.md (auditado diciembre 2026)",
+    "totalTwoPax": "5.609 €",
+    "totalPerPax": "2.804,50 €",
+    "totalOpcionBTwoPax": "5.977 €",
+    "totalOpcionBPerPax": "2.988,50 €",
+    "currency": "EUR (€)",
+    "budgetBaseNote": "Base cerrada Opción A (apartamentos): 5.609 € (2.804,50 €/pax). Opción B (hoteles): 5.977 € (2.988,50 €/pax).",
+    "budgetTotalEstimado": "~7.849 €",
+    "budgetTotalPerPax": "~3.924,50 €",
+    "budgetTotalOpcionB": "~8.067 €",
+    "budgetTotalOpcionBPerPax": "~4.033,50 €",
+    "items": [
+      {
+        "id": 1,
+        "icon": "✈️",
+        "concept": "Vuelos (3 tramos Open-Jaw con maleta 23 kg)",
+        "scope": "MAD→JMK (420 €), MLO→ATH→KGS (340 €) y RHO→ATH→MAD con Aegean (480 €). Rango total: 1.120–1.520 €.",
+        "amount": "1.240 €",
+        "amountB": "1.240 €",
+        "perPax": "620,00 €",
+        "status": "Actualizado v2",
+        "rowId": "budget-row-flights"
+      },
+      {
+        "id": 2,
+        "icon": "⛴️",
+        "concept": "Ferris y barcos (7 travesías marítimas)",
+        "scope": "Delos Tours (50 €), Myk→Syr (46 €), Syr→Par (36 €), Pounta↔Antíparos c/coche (21 €), Par→Nax (36 €), Nax→Mil 3h40–4h (140 €), Kos→Rod (90 €).",
+        "amount": "419 €",
+        "amountB": "419 €",
+        "perPax": "209,50 €",
+        "status": "Actualizado v2",
+        "rowId": "budget-row-ferries"
+      },
+      {
+        "id": 3,
+        "icon": "🏨",
+        "concept": "Alojamientos (21 noches — Booking.com)",
+        "scope": "Opción A: 7 apartamentos/estudios con cocina (media 119,29 €/n). Opción B: 7 hoteles, mayoría con desayuno incl. (media 132,14 €/n).",
+        "amount": "2.505 €",
+        "amountB": "2.775 €",
+        "perPax": "1.252,50 €",
+        "status": "Opción A / B",
+        "rowId": "budget-row-hotels"
+      },
+      {
+        "id": 4,
+        "icon": "🌡️",
+        "concept": "Tasa de resiliencia climática (abr–oct)",
+        "scope": "Pago en destino. Opción A: 21×2 € = 42 € (*confirmar si algún apto tributa como alquiler vacacional 8 €/n, hasta +126 €). Opción B: hoteles 3–4★ (140 €).",
+        "amount": "42 €*",
+        "amountB": "140 €",
+        "perPax": "21,00 €",
+        "status": "Obligatorio v2",
+        "rowId": "budget-row-tax"
+      },
+      {
+        "id": 5,
+        "icon": "🚗",
+        "concept": "Coches de alquiler (21 días, SCDW 0 franq.)",
+        "scope": "Suma corregida (3+2+3+3+3+3+4 = 21 d): 705 € base + 258 € SCDW. 68 años verificado sin recargo en Avis, Hertz, Enterprise y Avance.",
+        "amount": "963 €",
+        "amountB": "963 €",
+        "perPax": "481,50 €",
+        "status": "Verificado 68+",
+        "rowId": "budget-row-cars"
+      },
+      {
+        "id": 6,
+        "icon": "⛽",
+        "concept": "Combustible (~935 km insulares)",
+        "scope": "Estimación realista con gasolina Sin Plomo 95 insular a ~2,10 €/L y consumo medio de 6,5 L/100 km.",
+        "amount": "135 €",
+        "amountB": "135 €",
+        "perPax": "67,50 €",
+        "status": "Actualizado v2",
+        "rowId": "budget-row-fuel"
+      },
+      {
+        "id": 7,
+        "icon": "🏛️",
+        "concept": "Entradas culturales (reforma abril 2025)",
+        "scope": "Mayo (D1–D8): -50% UE 65+ = 65 € (ahorro 47 €). Junio (D9–D22): tarifa general 100% = 240 € (sin dto. 65+ en verano). Posible -20 € con bono 3d Kos.",
+        "amount": "305 €",
+        "amountB": "305 €",
+        "perPax": "152,50 €",
+        "status": "50% Mayo / 100% Jun",
+        "rowId": "budget-row-monuments"
+      },
+      {
+        "id": 8,
+        "icon": "🍽️",
+        "concept": "Manutención estimada (22 días)",
+        "scope": "Desayunos en apartamento/hotel + comidas sencillas + cenas en tabernas (~60–75 €/día pareja; algo menos en Opción B por desayunos incluidos).",
+        "amount": "~1.450 €",
+        "amountB": "~1.300 €",
+        "perPax": "~725,00 €",
+        "status": "Estimado (extra)",
+        "rowId": "budget-row-food"
+      },
+      {
+        "id": 9,
+        "icon": "⛵",
+        "concept": "Excursión barco Kleftiko (Milos, Día 14)",
+        "scope": "Velero/catamarán semi-privado día completo c/almuerzo (~280–410 € los 2). Alternativa económica en barco tradicional (~160–200 € los 2).",
+        "amount": "~280 €",
+        "amountB": "~280 €",
+        "perPax": "~140,00 €",
+        "status": "Opcional estrella",
+        "rowId": "budget-row-kleftiko"
+      },
+      {
+        "id": 10,
+        "icon": "🛡️",
+        "concept": "Seguro viaje multirriesgo + anulación (68 años)",
+        "scope": "Cobertura médica amplia y anulación por causa médica para 2 personas de 68 años (rango 220–320 €). Llevar además TSE gratuita.",
+        "amount": "~260 €",
+        "amountB": "~260 €",
+        "perPax": "~130,00 €",
+        "status": "Recomendado",
+        "rowId": "budget-row-insurance"
+      },
+      {
+        "id": 11,
+        "icon": "🧴",
+        "concept": "Extras e imprevistos",
+        "scope": "Taxis puntuales, parkings, hamacas, Kallithea opcional (10 €) o margen tasa vacacional.",
+        "amount": "~250 €",
+        "amountB": "~250 €",
+        "perPax": "~125,00 €",
+        "status": "Colchón",
+        "rowId": "budget-row-extras"
+      }
+    ]
+  }
+}

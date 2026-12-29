@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "islandId": "mykonos",
+  "islandName": "Mykonos",
+  "language": "es-ES",
+  "updatedAt": "2026-12-29",
+  "totalTracks": 10,
+  "estimatedTotalMinutes": 24.29,
+  "tracks": [
+    {
+      "trackId": "mykonos_00_historia",
+      "order": 0,
+      "type": "history",
+      "monumentId": null,
+      "dayNumbers": [
+        1,
+        3
+      ],
+      "title": "Historia general de Mykonos: la isla del viento, la luz y los marinos",
+      "estimatedMinutes": 3.96,
+      "scriptPath": "guias/mykonos/texto/00_historia_general_mykonos.md",
+      "audioFile": "mykonos_00_historia.m4a",
+      "audioPath": "guias/mykonos/audio/mykonos_00_historia.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 237.6,
+      "sizeBytes": 2826840,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "mykonos_01_paraportiani",
+      "order": 1,
+      "type": "monument",
+      "monumentId": "mykonos_0",
+      "dayNumbers": [
+        1
+      ],
+      "title": "Iglesia de Panagia Paraportiani",
+      "estimatedMinutes": 2.35,
+      "scriptPath": "guias/mykonos/texto/01_panagia_paraportiani.md",
+      "audioFile": "mykonos_01_paraportiani.m4a",
+      "audioPath": "guias/mykonos/audio/mykonos_01_paraportiani.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 141.3,
+      "sizeBytes": 1704004,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "mykonos_02a_museo_rinia",
+      "order": 2,
+      "type": "monument",
+      "monumentId": "mykonos_1",
+      "part": "1/2",
+      "dayNumbers": [
+        3
+      ],
+      "title": "Museo Arqueológico de Mykonos (1/2): Delos y la necrópolis de Rinia",
+      "estimatedMinutes": 2.65,
+      "scriptPath": "guias/mykonos/texto/02a_museo_arqueologico_historia_rinia.md",
+      "audioFile": "mykonos_02a_museo_rinia.m4a",
+      "audioPath": "guias/mykonos/audio/mykonos_02a_museo_rinia.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 159.0,
+      "sizeBytes": 1900126,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "mykonos_02b_museo_pithos_troya",
+      "order": 3,
+      "type": "monument",
+      "monumentId": "mykonos_1",
+      "part": "2/2",
+      "dayNumbers": [
+        3
+      ],
+      "title": "Museo Arqueológico de Mykonos (2/2): El Pithos del Caballo de Troya",
+      "estimatedMinutes": 2.64,
+      "scriptPath": "guias/mykonos/texto/02b_museo_arqueologico_pithos_troya.md",
+      "audioFile": "mykonos_02b_museo_pithos_troya.m4a",
+      "audioPath": "guias/mykonos/audio/mykonos_02b_museo_pithos_troya.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 158.3,
+      "sizeBytes": 1875740,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "mykonos_03_faro_armenistis",
+      "order": 4,
+      "type": "monument",
+      "monumentId": "mykonos_2",
+      "dayNumbers": [
+        2,
+        3
+      ],
+      "title": "Faro Armenistis (1891)",
+      "estimatedMinutes": 2.04,
+      "scriptPath": "guias/mykonos/texto/03_faro_armenistis.md",
+      "audioFile": "mykonos_03_faro_armenistis.m4a",
+      "audioPath": "guias/mykonos/audio/mykonos_03_faro_armenistis.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 122.6,
+      "sizeBytes": 1452095,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "mykonos_04_paleokastro",
+      "order": 5,
+      "type": "monument",
+      "monumentId": "mykonos_3",
+      "dayNumbers": [
+        2,
+        3
+      ],
+      "title": "Acrópolis y Fortaleza de Paleokastro (Ano Mera)",
+      "estimatedMinutes": 1.83,
+      "scriptPath": "guias/mykonos/texto/04_paleokastro_ano_mera.md",
+      "audioFile": "mykonos_04_paleokastro.m4a",
+      "audioPath": "guias/mykonos/audio/mykonos_04_paleokastro.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 110.1,
+      "sizeBytes": 1300246,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "mykonos_05_tourliani",
+      "order": 6,
+      "type": "monument",
+      "monumentId": "mykonos_4",
+      "dayNumbers": [
+        3
+      ],
+      "title": "Monasterio de Panagia Tourliani (1542)",
+      "estimatedMinutes": 2.44,
+      "scriptPath": "guias/mykonos/texto/05_monasterio_panagia_tourliani.md",
+      "audioFile": "mykonos_05_tourliani.m4a",
+      "audioPath": "guias/mykonos/audio/mykonos_05_tourliani.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 146.3,
+      "sizeBytes": 1743481,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "mykonos_06_molinos_little_venice",
+      "order": 7,
+      "type": "monument",
+      "monumentId": "mykonos_5",
+      "dayNumbers": [
+        1
+      ],
+      "title": "Molinos de Kato Mili y Little Venice (Alefkandra)",
+      "estimatedMinutes": 2.54,
+      "scriptPath": "guias/mykonos/texto/06_molinos_kato_mili_y_little_venice.md",
+      "audioFile": "mykonos_06_molinos_little_venice.m4a",
+      "audioPath": "guias/mykonos/audio/mykonos_06_molinos_little_venice.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 152.7,
+      "sizeBytes": 1824614,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "mykonos_07_museo_maritimo",
+      "order": 8,
+      "type": "monument",
+      "monumentId": "mykonos_6",
+      "dayNumbers": [
+        3
+      ],
+      "title": "Museo Marítimo del Egeo",
+      "estimatedMinutes": 2.05,
+      "scriptPath": "guias/mykonos/texto/07_museo_maritimo_del_egeo.md",
+      "audioFile": "mykonos_07_museo_maritimo.m4a",
+      "audioPath": "guias/mykonos/audio/mykonos_07_museo_maritimo.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 122.8,
+      "sizeBytes": 1479543,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "mykonos_08_casa_lena",
+      "order": 9,
+      "type": "monument",
+      "monumentId": "mykonos_7",
+      "dayNumbers": [
+        3
+      ],
+      "title": "Casa Tradicional de Lena",
+      "estimatedMinutes": 1.78,
+      "scriptPath": "guias/mykonos/texto/08_casa_tradicional_de_lena.md",
+      "audioFile": "mykonos_08_casa_lena.m4a",
+      "audioPath": "guias/mykonos/audio/mykonos_08_casa_lena.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 106.6,
+      "sizeBytes": 1290246,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    }
+  ],
+  "totalDurationSeconds": 1457.3,
+  "totalSizeBytes": 17396935,
+  "voice": "es-ES-ElviraNeural",
+  "rate": "-5%",
+  "format": "m4a (AAC 96 kbps, 44.1 kHz, mono, -16 LUFS)"
+}

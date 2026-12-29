@@ -11,6 +11,37 @@ $RECYCLE.BIN/
 .idea/
 *.swp
 *.swo
+*.iml
 
 # Logs
 *.log
+
+# Python / scripts (generar_audios.py, generate_osrm_routes.py)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Flutter / Dart / Android (compilaciones y archivos locales)
+mobile/build/
+mobile/.dart_tool/
+mobile/.flutter-plugins-dependencies
+mobile/coverage/
+mobile/android/.gradle/
+mobile/android/captures/
+mobile/android/local.properties
+mobile/android/key.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Audioguías generadas (reproducibles con: python guias/generar_audios.py <isla>)
+guias/*/audio/*.m4a
+guias/*/audio/*.mp3
+mobile/assets/audio/*.m4a
+mobile/assets/audio/*.mp3
+
+# Temporales
+*.tmp
+*.bak

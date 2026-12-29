@@ -1,0 +1,46 @@
+# Grecia 2027 · App Móvil (Flutter · Android) — v1.0.0
+
+Aplicación móvil nativa **100 % offline** para Android del viaje *Gran Ruta del Egeo: Cícladas y Dodecaneso 2027* (24 de mayo – 14 de junio de 2027 · 22 días / 21 noches).
+
+> Plan maestro por fases: [`../documentos/planes/plan-viaje-movil.md`](../documentos/planes/plan-viaje-movil.md)
+
+## Características incluidas (Fases 0–6)
+
+- **Identidad visual «Egeo Premium»** con 3 modos instantáneos: **Egeo Claro**, **Modo Sol (Alto Contraste AAA)** y **Oscuro Azul Noche**.
+- **Fuentes offline:** `Outfit` y `Plus Jakarta Sans` empaquetadas localmente en `assets/fonts/`.
+- **Datos 100 % empaquetados offline:** los 9 JSON sincronizados desde `../web/data/` + `assets/data/rutas_osrm.json` (`144` tramos reales por carretera y a pie vía OSRM + `7` trazados marítimos).
+- **Inicio (Home Premium):** tarjeta inteligente **«Hoy en el viaje»** (cuenta atrás / día actual / resumen), barra de búsqueda en 1 toque y cuadrícula de botones grandes táctiles (`≥ 48–54 dp`).
+- **Menú deslizante lateral (Drawer)** con submenús desplegables de los 22 días y 9 islas, selector de tema y acceso al Gestor de Mapas Offline.
+- **Vistas múltiples contextuales (Bottom Navigation Bar):** alterna entre `Tarjetas` / `Tabla compacta` / `Mapa OSM` en Programa Diario, Islas, Alojamientos, Desplazamientos y Monumentos.
+- **Mapas OpenStreetMap (`flutter_map`):** polilíneas reales diferenciadas (coche / a pie / ferry / vuelo), marcadores tipados con *bottom sheet*, **Gestor de descarga offline por isla** y botón directo a **Google Maps** para navegación GPS en coche.
+- **Interconexión total y Buscador Global:** navegación en 1 toque entre días, islas, alojamientos (Opción A/B), vuelos, ferris, coches SCDW (68 años sin recargo), 49 monumentos, presupuesto v2.0, auditoría, alternativas A–E y webs oficiales.
+- **Preparada para Fase 7:** sección y carpeta `assets/audio/` listas para integrar audioguías MP3/M4A offline.
+
+## Actualizar datos y regenerar el APK (2 comandos)
+
+### 1. Sincronizar JSON desde la versión web
+```powershell
+powershell -ExecutionPolicy Bypass -File .\tool\sync_web_data.ps1
+```
+*(Opcional si cambiaron coordenadas o paradas: `python .\tool\generate_osrm_routes.py`)*
+
+### 2. Compilar APK Release optimizado para Android
+```powershell
+flutter build apk --release --split-per-abi
+```
+Los APK listos para instalar quedan en `build/app/outputs/flutter-apk/`:
+- `app-arm64-v8a-release.apk` (móviles Android modernos de 64 bits — el más ligero y recomendado).
+- `app-armeabi-v7a-release.apk` (móviles Android más antiguos de 32 bits).
+- `app-x86_64-release.apk` (emuladores).
+
+Para un único APK universal compatible con cualquier móvil:
+```powershell
+flutter build apk --release
+```
+
+## Verificación de calidad
+
+```powershell
+flutter analyze
+flutter test
+```
