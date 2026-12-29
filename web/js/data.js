@@ -36,6 +36,11 @@ let ITINERARY_DATA = {
 async function loadGreciaData() {
   try {
     const basePath = './data';
+    const v = '2.0.1';
+    const loadJson = (file) => fetch(`${basePath}/${file}?v=${v}`, { cache: 'no-cache' }).then(r => {
+      if (!r.ok) throw new Error(`HTTP ${r.status} al cargar ${file}`);
+      return r.json();
+    });
 
     const [
       viajeConfig,
@@ -48,42 +53,15 @@ async function loadGreciaData() {
       monumentos,
       islas
     ] = await Promise.all([
-      fetch(`${basePath}/viaje_config.json`).then(r => {
-        if (!r.ok) throw new Error(`HTTP ${r.status} al cargar viaje_config.json`);
-        return r.json();
-      }),
-      fetch(`${basePath}/presupuesto.json`).then(r => {
-        if (!r.ok) throw new Error(`HTTP ${r.status} al cargar presupuesto.json`);
-        return r.json();
-      }),
-      fetch(`${basePath}/itinerario.json`).then(r => {
-        if (!r.ok) throw new Error(`HTTP ${r.status} al cargar itinerario.json`);
-        return r.json();
-      }),
-      fetch(`${basePath}/vuelos.json`).then(r => {
-        if (!r.ok) throw new Error(`HTTP ${r.status} al cargar vuelos.json`);
-        return r.json();
-      }),
-      fetch(`${basePath}/ferris.json`).then(r => {
-        if (!r.ok) throw new Error(`HTTP ${r.status} al cargar ferris.json`);
-        return r.json();
-      }),
-      fetch(`${basePath}/alojamientos.json`).then(r => {
-        if (!r.ok) throw new Error(`HTTP ${r.status} al cargar alojamientos.json`);
-        return r.json();
-      }),
-      fetch(`${basePath}/coches_alquiler.json`).then(r => {
-        if (!r.ok) throw new Error(`HTTP ${r.status} al cargar coches_alquiler.json`);
-        return r.json();
-      }),
-      fetch(`${basePath}/monumentos.json`).then(r => {
-        if (!r.ok) throw new Error(`HTTP ${r.status} al cargar monumentos.json`);
-        return r.json();
-      }),
-      fetch(`${basePath}/islas.json`).then(r => {
-        if (!r.ok) throw new Error(`HTTP ${r.status} al cargar islas.json`);
-        return r.json();
-      })
+      loadJson('viaje_config.json'),
+      loadJson('presupuesto.json'),
+      loadJson('itinerario.json'),
+      loadJson('vuelos.json'),
+      loadJson('ferris.json'),
+      loadJson('alojamientos.json'),
+      loadJson('coches_alquiler.json'),
+      loadJson('monumentos.json'),
+      loadJson('islas.json')
     ]);
 
     // Asignación de datos estructurados
