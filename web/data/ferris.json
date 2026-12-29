@@ -1,106 +1,113 @@
 [
   {
     "id": "ferry-1",
-    "day": "Día 2 (25 de Mayo)",
+    "day": "Día 2 (Mar 25 de mayo)",
     "route": "Mykonos (Puerto Viejo) ↔ Delos (UNESCO)",
     "operator": "Delos Tours",
     "duration": "30 min por trayecto",
-    "price": "44 € (2 pers. i/v)",
+    "price": "50 € (2 pers. I/V • 25 €/pax)",
+    "seniorNote": "Sin descuento senior en el barco (en la entrada del yacimiento SÍ tenéis -50% en mayo: 10 € en vez de 20 €).",
     "ports": {
       "dep": { "name": "Puerto Viejo de Mykonos (Chora)", "coords": [37.4475, 25.3275] },
       "arr": { "name": "Muelle Arqueológico de Delos", "coords": [37.3995, 25.2678] }
     },
     "schedule": "Ida 09:00 o 10:00 | Regreso 13:30 o 15:00",
-    "times": "Presentación 20 min antes en muelle. Embarque ágil 10 min.",
+    "times": "Presentación 30 min antes en muelle. Embarque 10–15 min.",
     "link": "https://delostours.gr/"
   },
   {
     "id": "ferry-2",
-    "day": "Día 4 (27 de Mayo)",
-    "route": "Mykonos (Nuevo Puerto Tourlos) ➔ Syros (Ermoupoli)",
-    "operator": "SeaJets (WorldChampion Jet / Champion Jet)",
-    "duration": "35 - 45 min",
-    "price": "58 € (2 pers.)",
+    "day": "Día 4 (Jue 27 de mayo)",
+    "route": "Mykonos (Puerto Nuevo Tourlos) ➔ Syros (Ermoupoli)",
+    "operator": "SeaJets / Blue Star Ferries",
+    "duration": "35–40 min (SeaJets) / 1h 15m (Blue Star)",
+    "price": "46 € (2 pers. media)",
+    "seniorNote": "Blue Star (~30–40 € los 2) es mucho más estable ante oleaje y no cobra suplemento alta velocidad.",
     "ports": {
-      "dep": { "name": "Nuevo Puerto de Tourlos (Mykonos)", "coords": [37.4645, 25.3245] },
+      "dep": { "name": "Puerto Nuevo de Tourlos (Mykonos)", "coords": [37.4645, 25.3245] },
       "arr": { "name": "Puerto de Ermoupoli (Syros)", "coords": [37.4402, 24.9431] }
     },
-    "schedule": "Salida recomendada 10:30 o 11:15",
+    "schedule": "Salidas habituales de mañana (10:30 – 11:30)",
     "times": "Llegada al puerto 45 min antes. Embarque 15 min. Desembarque 10 min.",
     "link": "https://www.seajets.com/es"
   },
   {
     "id": "ferry-3",
-    "day": "Día 6 (29 de Mayo)",
+    "day": "Día 6 (Sáb 29 de mayo)",
     "route": "Syros (Ermoupoli) ➔ Paros (Parikia)",
-    "operator": "Blue Star Ferries / SeaJets",
-    "duration": "50 min - 1h 15m",
+    "operator": "Blue Star Ferries",
+    "duration": "1h 05m – 1h 15m",
     "price": "36 € (2 pers.)",
+    "seniorNote": "Buque convencional estable; tarifas web desde ~7–18 €/pax según clase.",
     "ports": {
       "dep": { "name": "Puerto de Ermoupoli (Syros)", "coords": [37.4402, 24.9431] },
       "arr": { "name": "Puerto de Parikia (Paros)", "coords": [37.0855, 25.1495] }
     },
-    "schedule": "Salida habitual 11:45 o 13:10",
+    "schedule": "Salidas habituales 11:45 o mediodía",
     "times": "Llegada al muelle 45 min antes. Embarque 15 min. Desembarque 10 min.",
     "link": "https://www.bluestarferries.com/es-es"
   },
   {
     "id": "ferry-4",
-    "day": "Día 7 (30 de Mayo)",
-    "route": "Paros (Pounda) ↔ Antíparos",
-    "operator": "Transbordador local Pounda-Antiparos",
+    "day": "Día 7 (Dom 30 de mayo)",
+    "route": "Paros (Pounta) ↔ Antíparos",
+    "operator": "Transbordador local municipal",
     "duration": "7 min por trayecto",
-    "price": "12 € (2 pers. + coche i/v)",
+    "price": "21 € (2 pax + coche I/V)",
+    "seniorNote": "1,50 €/pax + 7,30 €/coche cada sentido (pago a bordo). ¡Confirmad antes permiso de embarque con Avis Paros! Sin coche: solo 6 € I/V.",
     "ports": {
-      "dep": { "name": "Embarcadero de Pounda (Paros)", "coords": [37.0425, 25.1052] },
+      "dep": { "name": "Embarcadero de Pounta (Paros)", "coords": [37.0425, 25.1052] },
       "arr": { "name": "Puerto de Antíparos", "coords": [37.0401, 25.0815] }
     },
-    "schedule": "Salidas continuas cada 30 minutos desde las 07:00 hasta las 23:00",
-    "times": "Llegada 10 min antes directamente a la cola de vehículos. Pago a bordo.",
-    "link": "https://antiparos.com/getting-here/ferry-schedule/"
+    "schedule": "Cada 30–60 min desde ~06:30–07:00 hasta la noche",
+    "times": "Llegada 15 min antes a la cola de vehículos. Sin reserva anticipada.",
+    "link": "https://antiparos.com/"
   },
   {
     "id": "ferry-5",
-    "day": "Día 9 (1 de Junio)",
+    "day": "Día 9 (Mar 1 de junio)",
     "route": "Paros (Parikia) ➔ Naxos (Chora)",
     "operator": "Blue Star Ferries",
-    "duration": "40 - 45 min",
-    "price": "30 € (2 pers.)",
+    "duration": "45 – 50 min",
+    "price": "36 € (2 pers.)",
+    "seniorNote": "SeaJets solo ahorra 20 min y suele costar casi el doble.",
     "ports": {
       "dep": { "name": "Puerto de Parikia (Paros)", "coords": [37.0855, 25.1495] },
       "arr": { "name": "Puerto de Naxos (Chora)", "coords": [37.1065, 25.3725] }
     },
-    "schedule": "Salida diaria 12:00 o 13:30",
+    "schedule": "Salidas diarias frecuentes (mañana y mediodía)",
     "times": "Presentación en puerto 45 min antes. Embarque 15 min. Desembarque 10 min.",
     "link": "https://www.bluestarferries.com/es-es"
   },
   {
     "id": "ferry-6",
-    "day": "Día 12 (4 de Junio)",
+    "day": "Día 12 (Vie 4 de junio)",
     "route": "Naxos (Chora) ➔ Milos (Adamas)",
-    "operator": "SeaJets (Superjet / Power Jet)",
-    "duration": "2h 15m - 2h 45m",
-    "price": "96 € (2 pers.)",
+    "operator": "SeaJets (alta velocidad)",
+    "duration": "3h 40m – 4h 00m (corregido v2)",
+    "price": "140 € (2 pers. • ~70 €/pax)",
+    "seniorNote": "Rango real 50–90 €/pax según buque y escalas. Con viento fuerte, sentaos en zona central inferior.",
     "ports": {
       "dep": { "name": "Puerto de Naxos (Chora)", "coords": [37.1065, 25.3725] },
       "arr": { "name": "Puerto de Adamas (Milos)", "coords": [36.7245, 24.4445] }
     },
-    "schedule": "Salida habitual 11:30 o 12:45",
+    "schedule": "Frecuencias diarias en temporada abril–octubre",
     "times": "Presentación en muelle 50 min antes. Embarque 15 min. Desembarque 15 min.",
     "link": "https://www.seajets.com/es"
   },
   {
     "id": "ferry-7",
-    "day": "Día 18 (10 de Junio)",
-    "route": "Kos (Puerto Central) ➔ Rodas (Puerto Mandraki / Akantia)",
+    "day": "Día 18 (Jue 10 de junio)",
+    "route": "Kos (Puerto Central) ➔ Rodas (Mandraki / Akantia)",
     "operator": "Dodekanisos Seaways / Blue Star Ferries",
-    "duration": "2h 00m (catamarán rápido) a 3h 15m (ferry convencional)",
-    "price": "64 € (2 pers.)",
+    "duration": "2h 05–20m (catamarán) / 3h–4h (Blue Star)",
+    "price": "90 € (2 pers. catamarán)",
+    "seniorNote": "Dodekanisos solo da -20% desde los 75 años. Alternativa ahorro y estabilidad: Blue Star + tarjeta gratuita Seasmiles (~40–60 € los 2).",
     "ports": {
       "dep": { "name": "Puerto Central de Kos", "coords": [36.8965, 27.2915] },
-      "arr": { "name": "Puerto Comercial de Rodas (Akantia / Mandraki)", "coords": [36.4425, 28.2325] }
+      "arr": { "name": "Puerto Comercial de Rodas (Mandraki / Akantia)", "coords": [36.4425, 28.2325] }
     },
-    "schedule": "Salidas diarias 10:15 (Dodekanisos Pride) o 14:00 (Blue Star)",
+    "schedule": "Salidas diarias de mañana (catamarán) o mediodía (Blue Star)",
     "times": "Llegada al puerto 50 min antes. Embarque 15 min. Desembarque 15 min.",
     "link": "https://www.12ne.gr/en/"
   }

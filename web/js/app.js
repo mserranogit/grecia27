@@ -256,8 +256,9 @@ function initNavigation() {
   const monumentsSubmenuToggle = document.getElementById('monuments-submenu-toggle');
   const monumentsSubmenu = document.getElementById('monuments-submenu');
   if (monumentsSubmenuToggle && monumentsSubmenu) {
+    const totalSites = ITINERARY_DATA.monumentsByIsland.reduce((sum, m) => sum + m.sites.length, 0);
     const monumentIslands = [
-      { name: "Todas las islas", filter: "all", count: "37 sitios" },
+      { name: "Todas las islas", filter: "all", count: `${totalSites} sitios` },
       ...ITINERARY_DATA.monumentsByIsland.map(m => ({
         name: m.island,
         filter: m.island,
@@ -297,14 +298,14 @@ function initNavigation() {
   const budgetSubmenu = document.getElementById('budget-submenu');
   if (budgetSubmenuToggle && budgetSubmenu) {
     const budgetParts = [
-      { label: "📋 Cuadro 8 Auditoría", target: "audit-cuadro-8", cost: "4.528 €" },
-      { label: "Resumen Consolidado", target: "budget-summary-hero", cost: "4.528 €" },
-      { label: "✈️ Vuelos", target: "budget-row-flights", cost: "1.040 €" },
-      { label: "⛴️ Ferris", target: "budget-row-ferries", cost: "340 €" },
-      { label: "🏨 Alojamientos (21n)", target: "budget-row-hotels", cost: "1.990 €" },
-      { label: "🚗 Coches SCDW (21d)", target: "budget-row-cars", cost: "860 €" },
-      { label: "⛽ Combustible", target: "budget-row-fuel", cost: "215 €" },
-      { label: "🏛️ Monumentos Senior", target: "budget-row-monuments", cost: "83 €" }
+      { label: "📋 Resumen v2.0 (A/B)", target: "audit-cuadro-8", cost: "5.609 €" },
+      { label: "✈️ Vuelos (3 tramos)", target: "budget-row-flights", cost: "1.240 €" },
+      { label: "⛴️ Ferris (7 rutas)", target: "budget-row-ferries", cost: "419 €" },
+      { label: "🏨 Alojamientos (21n A/B)", target: "budget-row-hotels", cost: "2.505 €" },
+      { label: "🌡️ Tasa climática", target: "budget-row-tax", cost: "42 €/140 €" },
+      { label: "🚗 Coches SCDW (21d)", target: "budget-row-cars", cost: "963 €" },
+      { label: "⛽ Combustible (~935 km)", target: "budget-row-fuel", cost: "135 €" },
+      { label: "🏛️ Monumentos (May/Jun)", target: "budget-row-monuments", cost: "305 €" }
     ];
 
     budgetSubmenu.innerHTML = budgetParts.map(bp => `
@@ -349,7 +350,7 @@ function initNavigation() {
       const view = link.dataset.view;
       setActiveNavLink(link.id);
       renderView(view);
-      if (link.id === 'nav-alternativas') {
+      if (link.id === 'nav-alternatives') {
         scrollToTarget('audit-alternativas');
       } else if (link.id === 'nav-resources') {
         scrollToTarget('audit-recursos');
@@ -460,7 +461,7 @@ function renderDailyView(container) {
         <select id="day-select" class="day-selector-select">
           ${ITINERARY_DATA.days.map(d => `
             <option value="${d.day}" ${d.day === dayData.day ? 'selected' : ''}>
-              Día ${d.day} - ${d.island} (${d.date.split(' de ')[0]} Jun)
+              Día ${d.day} - ${d.island} (${d.date.replace(' de 2027', '')})
             </option>
           `).join('')}
         </select>
@@ -475,9 +476,13 @@ function renderDailyView(container) {
     <div class="day-grid">
       <!-- Columna Izquierda: Itinerario y Opciones -->
       <div class="day-itinerary-card">
-        <div class="day-header-badge">
+        <div class="day-header-badge" style="flex-wrap:wrap;gap:0.5rem;">
           <span class="island-tag">${dayData.island}</span>
           <span class="day-date">📅 ${dayData.date}</span>
+          ${dayData.seniorTag === 'mayo'
+            ? `<span style="background:#dcfce7;color:#166534;font-size:0.75rem;font-weight:700;padding:0.25rem 0.65rem;border-radius:999px;border:1px solid #86efac;">🟢 MAYO: -50% UE 65+ en museos estatales</span>`
+            : `<span style="background:#fef9c3;color:#854d0e;font-size:0.75rem;font-weight:700;padding:0.25rem 0.65rem;border-radius:999px;border:1px solid #fde047;">🟡 JUNIO: tarifa general (sin dto. 65+)</span>`
+          }
         </div>
 
         <h2 class="day-title">Día ${dayData.day}: ${dayData.title}</h2>
@@ -521,20 +526,29 @@ function renderDailyView(container) {
             <span class="option-letter b">B</span>
             <div><strong>Opción B (Relax/Playa):</strong> ${dayData.options.b}</div>
           </div>
-          ${dayData.options && dayData.options.mejora_opcional ? `
-            <div class="option-item" style="margin-top:0.85rem;background:#fefce8;border:1px solid #fef08a;border-radius:var(--radius-sm);padding:0.85rem 1.1rem;box-shadow:0 1px 3px rgba(0,0,0,0.04);">
-              <span class="option-letter" style="background:#ca8a04;color:#ffffff;font-size:0.95rem;">⭐</span>
-              <div style="font-size:0.88rem;color:#854d0e;line-height:1.5;">
-                <strong>Alternativa / Excursión Opcional:</strong> ${dayData.options.mejora_opcional}
-              </div>
+          ${dayData.altLinks && dayData.altLinks.length ? `
+            <div style="margin-top:0.85rem;display:flex;flex-wrap:wrap;gap:0.5rem;">
+              ${dayData.altLinks.map(al => `
+                <button type="button" class="btn-alt-jump" data-alt-target="${al.id}" style="background:#fefce8;border:1px solid #facc15;color:#854d0e;font-weight:700;font-size:0.84rem;padding:0.5rem 0.9rem;border-radius:var(--radius-sm);cursor:pointer;display:inline-flex;align-items:center;gap:0.35rem;">
+                  ${al.label}
+                </button>
+              `).join('')}
             </div>
           ` : ''}
         </div>
 
+        <!-- Alojamiento del Día (Opción A y Opción B) -->
+        ${dayData.accommodation ? `
+          <div style="margin-top:0.9rem;background:#eff6ff;border:1px solid #bfdbfe;border-radius:var(--radius-sm);padding:0.75rem 1rem;font-size:0.84rem;color:#1e3a8a;display:flex;align-items:center;gap:0.5rem;">
+            <span style="font-size:1.1rem;">🏨</span>
+            <span><strong>Alojamiento:</strong> ${dayData.accommodation}</span>
+          </div>
+        ` : ''}
+
         <!-- Consejo Senior y Climatología -->
-        <div style="margin-top:1rem;background:#f8fafc;border:1px dashed var(--color-border);border-radius:var(--radius-sm);padding:0.75rem 1rem;font-size:0.82rem;color:var(--color-text-muted);display:flex;align-items:center;gap:0.5rem;">
+        <div style="margin-top:0.75rem;background:#f8fafc;border:1px dashed var(--color-border);border-radius:var(--radius-sm);padding:0.75rem 1rem;font-size:0.83rem;color:var(--color-text-muted);display:flex;align-items:flex-start;gap:0.5rem;line-height:1.5;">
           <span style="font-size:1.1rem;">💡</span>
-          <span><strong>Consejo Senior & Climatología:</strong> Llevar calzado cerrado antideslizante para pavimentos de piedra pulida y sombrero. En días con viento norte (Meltemi), las calas orientadas al sur ofrecen aguas en calma total.</span>
+          <span><strong>Nota Senior (68 años):</strong> ${dayData.seniorTip || 'Llevar calzado cerrado antideslizante para pavimentos de piedra pulida y sombrero. En días con viento Meltemi, elegid calas orientadas al sur.'}</span>
         </div>
       </div>
 
@@ -604,6 +618,16 @@ function renderDailyView(container) {
     });
   }
 
+  // Botones de salto directo a Alternativas A-E en el Anexo de Auditoría
+  container.querySelectorAll('.btn-alt-jump').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const targetId = btn.dataset.altTarget;
+      setActiveNavLink('nav-alternatives');
+      renderView('audit');
+      scrollToTarget(targetId);
+    });
+  });
+
   // Inicializar mapa de Leaflet
   initLeafletMap('day-map', dayData.mapCenter, dayData.zoom, dayData.waypoints, dayData.routeCoords);
 }
@@ -665,12 +689,12 @@ function renderIslandsView(container) {
     </div>
 
     <div class="section-hero" style="margin-top:1.25rem;">
-      <h2>🏝️ Programa y Rutas por Isla</h2>
-      <p>Visión global de cada una de las 8 islas clave del itinerario. Consulta los desplazamientos acumulados, kilómetros, tiempos totales de conducción y atractivos imprescindibles.</p>
+      <h2>🏝️ Programa y Rutas por Isla (9 Islas — v2.0)</h2>
+      <p>Visión global de las 7 islas base con pernocta más Delos y Antíparos (excursiones de día). Distancias, horarios de cierre en martes y opciones de alojamiento actualizadas a diciembre de 2026.</p>
       <div class="section-hero-stats">
-        <div class="hero-stat-pill">📍 <strong>8 Islas</strong> catalogadas</div>
-        <div class="hero-stat-pill">🚗 <strong>547 km</strong> en carretera total</div>
-        <div class="hero-stat-pill">🧭 Desplazamientos optimizados en estrella</div>
+        <div class="hero-stat-pill">📍 <strong>9 Islas</strong> (7 bases + 2 excursiones)</div>
+        <div class="hero-stat-pill">🚗 <strong>~935 km</strong> acumulados estimados</div>
+        <div class="hero-stat-pill">⛽ ~135 € gasolina (~2,10 €/L)</div>
       </div>
     </div>
 
@@ -789,12 +813,12 @@ function renderIslandsView(container) {
 function renderFlightsView(container) {
   const html = `
     <div class="section-hero">
-      <h2>✈️ Vuelos Internacionales y Domésticos (Ruta Open-Jaw)</h2>
-      <p>Conexiones estratégicas para optimizar los 21 días sin esperas innecesarias: vuelo directo Madrid ➔ Mykonos de entrada, salto ágil Cícladas ➔ Dodecaneso (Milos ➔ Kos con escala) y regreso directo desde Rodas ➔ Madrid vía Atenas con Aegean Airlines.</p>
+      <h2>✈️ Vuelos Internacionales y Domésticos (Ruta Open-Jaw — v2.0)</h2>
+      <p>Entrada por Mykonos, salto inter-archipiélago Milos → Atenas → Kos y regreso Rodas → Atenas → Madrid con Aegean Airlines. <em>Aviso mayo 2027:</em> comprobar si el lunes 24/05 opera vuelo directo MAD→JMK o escala corta en Atenas.</p>
       <div class="section-hero-stats">
-        <div class="hero-stat-pill">💶 <strong>1.040 €</strong> total (2 pers.) / 520 € pers.</div>
-        <div class="hero-stat-pill">🧳 Equipaje facturado directo a Madrid</div>
-        <div class="hero-stat-pill">⏱️ Ahorro de más de 18 horas de barco y sin retrocesos</div>
+        <div class="hero-stat-pill">💶 <strong>1.240 €</strong> base (2 pers.) • rango 1.120–1.520 €</div>
+        <div class="hero-stat-pill">🧳 Precomprar maleta 23 kg online (evita recargo en aeropuerto)</div>
+        <div class="hero-stat-pill">⏱️ Ahorro de ~14h de barco entre archipiélagos</div>
       </div>
     </div>
 
@@ -881,12 +905,12 @@ function renderFlightsView(container) {
 function renderFerriesView(container) {
   const html = `
     <div class="section-hero">
-      <h2>⛴️ Ferris y Barcos de Pasaje</h2>
-      <p>Las 7 travesías marítimas que unen las islas. Selección de buques rápidos y convencionales de alta estabilidad con enlaces directos de compra en Ferryhopper y navieras oficiales.</p>
+      <h2>⛴️ Ferris y Barcos de Pasaje (v2.0)</h2>
+      <p>Las 7 travesías marítimas actualizadas. <strong>Nota Senior 68 años:</strong> Blue Star y SeaJets no dan descuento general 65+ en rutas nacionales, y Dodekanisos solo desde 75 años. Daos de alta gratis en <strong>Seasmiles</strong> (Attica Group / Blue Star) para ahorrar hasta un 10% en rutas elegibles.</p>
       <div class="section-hero-stats">
-        <div class="hero-stat-pill">💶 <strong>340 €</strong> total (2 pers.) / 170 € pers.</div>
-        <div class="hero-stat-pill">⚓ <strong>7 Rutas</strong> marítimas</div>
-        <div class="hero-stat-pill">🎫 Reserva anticipada recomendada</div>
+        <div class="hero-stat-pill">💶 <strong>419 €</strong> total (2 pers.) / 209,50 € pers.</div>
+        <div class="hero-stat-pill">⏱️ Naxos → Milos real: <strong>3h 40m – 4h</strong></div>
+        <div class="hero-stat-pill">⚓ Opción ahorro Kos→Rodas: Blue Star (~40–60 €)</div>
       </div>
     </div>
 
@@ -969,12 +993,12 @@ function renderFerriesView(container) {
 function renderHotelsView(container) {
   const html = `
     <div class="section-hero">
-      <h2>🏨 Alojamientos Seleccionados (Booking.com)</h2>
-      <p>Apartamentos y suites de diseño cicládico y medieval con puntuaciones superiores a 9,0/10, balcón o terraza privada, cocina equipada y aparcamiento gratuito.</p>
+      <h2>🏨 Alojamientos Comparados: Opción A (Apartamento) vs. Opción B (Hotel)</h2>
+      <p>Dos opciones verificadas por isla (diciembre 2026) incluyendo la <strong>Tasa de Resiliencia Climática</strong> (temporada alta abr–oct): 2 €/n en apartamentos estándar* (8 €/n si alquiler vacacional &lt;80 m²) y 5–10 €/n en hoteles 3–4★.</p>
       <div class="section-hero-stats">
-        <div class="hero-stat-pill">💶 <strong>1.940 €</strong> total (20 noches) / 97,00 € media noche</div>
-        <div class="hero-stat-pill">⭐ Puntuación media: <strong>9,4 / 10</strong></div>
-        <div class="hero-stat-pill">🅿️ Parking privado o muy fácil acceso</div>
+        <div class="hero-stat-pill">🏠 <strong>Opción A (21n):</strong> 2.505 € + 42 € tasa* = <strong>2.547 €</strong></div>
+        <div class="hero-stat-pill">🏨 <strong>Opción B (21n):</strong> 2.775 € + 140 € tasa = <strong>2.915 €</strong> (+368 €)</div>
+        <div class="hero-stat-pill">⭐ Veredicto clave: en <strong>Rodas (+12 €)</strong> y <strong>Syros (−4 €)</strong> el hotel compensa mucho</div>
       </div>
     </div>
 
@@ -982,8 +1006,8 @@ function renderHotelsView(container) {
       ${ITINERARY_DATA.accommodations.map(acc => `
         <div class="hotel-card" id="hotel-card-${acc.id}">
           <div class="hotel-card-header">
-            <span class="hotel-island">${acc.island}</span>
-            <h3 class="hotel-name">${acc.name}</h3>
+            <span class="hotel-island">${acc.island} • ${acc.nights}</span>
+            <h3 class="hotel-name">A: ${acc.name}</h3>
             <span class="hotel-rating">★ ${acc.rating}</span>
           </div>
 
@@ -993,24 +1017,45 @@ function renderHotelsView(container) {
               <strong>${acc.type}</strong>
             </div>
             <div class="hotel-detail-row">
-              <span style="color:var(--color-text-muted);">Estancia:</span>
-              <span>${acc.nights}</span>
+              <span style="color:var(--color-text-muted);">Precio / noche:</span>
+              <strong>${acc.priceNight}</strong>
             </div>
             <div class="hotel-detail-row">
               <span style="color:var(--color-text-muted);">Ubicación:</span>
-              <span style="text-align:right;max-width:200px;">${acc.location}</span>
+              <span style="text-align:right;max-width:220px;">${acc.location}</span>
             </div>
-            <p class="hotel-desc"><strong>Destacado:</strong> ${acc.highlights}</p>
-          </div>
+            <p class="hotel-desc"><strong>Accesibilidad & Parking:</strong> ${acc.highlights}</p>
+            <div style="margin-top:0.5rem;display:flex;justify-content:space-between;align-items:center;gap:0.5rem;padding-top:0.5rem;border-top:1px dashed var(--color-border);">
+              <span class="price-pill" style="font-size:0.95rem;">${acc.priceTotal}</span>
+              <a href="${acc.url}" target="_blank" rel="noopener noreferrer" class="btn-booking" style="padding:0.4rem 0.75rem;font-size:0.8rem;">
+                Booking A ↗
+              </a>
+            </div>
 
-          <div class="hotel-card-footer">
-            <div>
-              <div style="font-size:0.75rem;color:var(--color-text-muted);">Precio estancia</div>
-              <span class="price-pill" style="font-size:1.15rem;">${acc.priceTotal}</span>
-            </div>
-            <a href="${acc.url}" target="_blank" rel="noopener noreferrer" class="btn-booking">
-              Ver en Booking.com ↗
-            </a>
+            ${acc.optionB ? `
+              <div style="margin-top:0.9rem;background:#f8fafc;border:1px solid #cbd5e1;border-radius:var(--radius-sm);padding:0.8rem;">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:0.4rem;margin-bottom:0.35rem;">
+                  <strong style="color:#0f172a;font-size:0.9rem;">🏨 Opción B: ${acc.optionB.name} (${acc.optionB.stars})</strong>
+                  <span style="font-size:0.75rem;font-weight:700;background:#e0f2fe;color:#0369a1;padding:0.15rem 0.45rem;border-radius:999px;">★ ${acc.optionB.rating}</span>
+                </div>
+                <div style="font-size:0.8rem;color:#334155;line-height:1.45;">
+                  <div><strong>Desayuno:</strong> ${acc.optionB.breakfast}</div>
+                  <div><strong>Parking / Acceso:</strong> ${acc.optionB.parking}</div>
+                  <div><strong>Precio:</strong> ${acc.optionB.priceNight}/n • Subtotal ${acc.optionB.subtotal} € + ${acc.optionB.climateTax} € tasa = <strong>${acc.optionB.totalWithTax}</strong> <span style="color:${acc.optionB.diffVsA.startsWith('-') ? '#15803d' : '#b45309'};font-weight:700;">(${acc.optionB.diffVsA} vs A)</span></div>
+                </div>
+                <div style="margin-top:0.5rem;display:flex;justify-content:flex-end;">
+                  <a href="${acc.optionB.url}" target="_blank" rel="noopener noreferrer" class="btn-action-link" style="font-size:0.76rem;padding:0.25rem 0.6rem;">
+                    Ver Hotel B en Booking ↗
+                  </a>
+                </div>
+              </div>
+            ` : ''}
+
+            ${acc.verdict ? `
+              <div style="margin-top:0.65rem;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:var(--radius-sm);padding:0.55rem 0.75rem;font-size:0.8rem;color:#166534;">
+                <strong>💡 Veredicto:</strong> ${acc.verdict}
+              </div>
+            ` : ''}
           </div>
         </div>
       `).join('')}
@@ -1028,14 +1073,14 @@ function renderCarsView(container) {
 
   const html = `
     <div class="section-hero">
-      <h2>🚗 Coches de Alquiler y Seguro a Todo Riesgo Sin Franquicia</h2>
-      <p>Estrategia de alquiler insular independiente para no pagar fletes marítimos de coches entre islas. Incluye expresamente el Seguro a Todo Riesgo Sin Franquicia (SCDW / Cero Franquicia) para total tranquilidad.</p>
+      <h2>🚗 Coches de Alquiler (21 Días Reales) &amp; Conductor de 68 Años</h2>
+      <p>Alquiler compacto independiente en las 7 islas (3+2+3+3+3+3+4 = <strong>21 días reales</strong>, corregido desde v1) con <strong>Seguro a Todo Riesgo Sin Franquicia (SCDW)</strong> y verificación de edad para 68 años sin recargos.</p>
       <div class="section-hero-stats">
-        <div class="hero-stat-pill">💶 <strong>721 €</strong> alquileres (Todo Riesgo) + 190 € gas = <strong>911 €</strong></div>
+        <div class="hero-stat-pill">💶 <strong>963 €</strong> alquileres (705 € base + 258 € SCDW) + <strong>135 €</strong> gas = <strong>1.098 €</strong></div>
         <div class="hero-stat-pill" style="background:rgba(22,163,74,0.3);border-color:#86efac;color:#86efac;">
-          🛡️ <strong>Seguro Todo Riesgo Sin Franquicia (SCDW) INCLUIDO</strong>
+          🛡️ <strong>SCDW Cero Franquicia INCLUIDO</strong>
         </div>
-        <div class="hero-stat-pill">✅ 68 años verificado sin recargos</div>
+        <div class="hero-stat-pill">✅ Avis / Hertz / Enterprise sin tope • Avance máx. 75</div>
       </div>
     </div>
 
@@ -1112,8 +1157,8 @@ function renderCarsView(container) {
     </div>
 
     <div style="background:#ffffff;border-radius:var(--radius-lg);padding:1.5rem;border:1px solid var(--color-border);margin-top:1rem;">
-      <h4 style="font-size:1.1rem;margin-bottom:0.5rem;color:var(--color-primary);">⛽ Combustible Estimado:</h4>
-      <p style="font-size:0.9rem;color:var(--color-text-muted);">Consumo calculado para 547 km totales en motores gasolina eficientes / híbridos: ~190 € en total para todo el viaje.</p>
+      <h4 style="font-size:1.1rem;margin-bottom:0.5rem;color:var(--color-primary);">⛽ Combustible Estimado (v2.0):</h4>
+      <p style="font-size:0.9rem;color:var(--color-text-muted);">Cálculo realista para <strong>~935 km</strong> totales (gasolina Sin Plomo 95 insular ~2,10 €/L, consumo medio 6,5 L/100 km): <strong>~135 €</strong> para todo el viaje.</p>
     </div>
   `;
 
@@ -1127,6 +1172,7 @@ function renderCarsView(container) {
    ========================================================================== */
 function renderMonumentsView(container) {
   const allIslands = ITINERARY_DATA.monumentsByIsland;
+  const totalCatalog = allIslands.reduce((sum, isl) => sum + isl.sites.length, 0);
 
   let filteredMonuments = [];
   allIslands.forEach(isl => {
@@ -1143,12 +1189,12 @@ function renderMonumentsView(container) {
 
   const html = `
     <div class="section-hero">
-      <h2>🏛️ Catálogo de Monumentos y Yacimientos</h2>
-      <p>Guía exhaustiva de los tesoros arqueológicos e históricos de las 9 islas visitadas. Incluye precios oficiales, horarios estivales y la reducción legal del 50% para ciudadanos mayores de 65 años de la Unión Europea.</p>
+      <h2>🏛️ Catálogo de Monumentos y Yacimientos (Reforma Abril 2025)</h2>
+      <p>Precios y horarios actualizados a diciembre de 2026. <strong>Regla Senior UE 65+ vigente:</strong> el descuento del 50% solo aplica <strong>del 24 al 31 de mayo</strong> (Días 1–8: ahorro real 47 €). <strong>Del 1 al 14 de junio</strong> (Días 9–22) se paga tarifa general completa. Portal oficial: <strong>tickets.hh.gr</strong>.</p>
       <div class="section-hero-stats">
-        <div class="hero-stat-pill">🎟️ <strong>Descuento Senior UE 65+:</strong> 50% de reducción</div>
-        <div class="hero-stat-pill">🏛️ <strong>37 Sitios</strong> y monumentos catalogados</div>
-        <div class="hero-stat-pill">🌐 Enlaces oficiales ODAP y hhticket.gr</div>
+        <div class="hero-stat-pill">🟢 <strong>Mayo (D1–D8):</strong> -50% UE 65+ (65 € los 2)</div>
+        <div class="hero-stat-pill">🟡 <strong>Junio (D9–D22):</strong> Tarifa general (240 € los 2)</div>
+        <div class="hero-stat-pill">🏛️ <strong>${totalCatalog} Sitios</strong> • Total entradas: <strong>305 €</strong> (2 pax)</div>
       </div>
     </div>
 
@@ -1157,7 +1203,7 @@ function renderMonumentsView(container) {
       <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;">
         <label for="monument-island-select" style="font-size:0.85rem;font-weight:700;color:var(--color-text-muted);">FILTRAR POR ISLA:</label>
         <select id="monument-island-select" class="day-selector-select" style="padding:0.4rem 0.8rem;">
-          <option value="all" ${AppState.monumentFilterIsland === 'all' ? 'selected' : ''}>Todas las Islas (37 sitios)</option>
+          <option value="all" ${AppState.monumentFilterIsland === 'all' ? 'selected' : ''}>Todas las Islas (${totalCatalog} sitios)</option>
           ${allIslands.map(isl => `
             <option value="${isl.island}" ${AppState.monumentFilterIsland === isl.island ? 'selected' : ''}>
               ${isl.island} (${isl.sites.length})
@@ -1176,18 +1222,17 @@ function renderMonumentsView(container) {
     <!-- Grid de Tarjetas de Monumentos -->
     <div class="monument-cards-grid">
       ${filteredMonuments.map(m => {
-        const nameLower = m.name.toLowerCase();
         let accessBadge = '<div class="badge-accessibility easy">🟢 Acceso llano y cómodo</div>';
-        if (nameLower.includes('lindos') || nameLower.includes('monolithos') || nameLower.includes('kastri')) {
-          accessBadge = '<div class="badge-accessibility demanding">⚠️ Desnivel +116m / Escalones de piedra pulida</div>';
-        } else if (nameLower.includes('delos') || nameLower.includes('kamiros') || nameLower.includes('catacumbas') || nameLower.includes('cueva') || nameLower.includes('filerimos')) {
-          accessBadge = '<div class="badge-accessibility moderate">🟡 Caminata moderada / Suelo irregular</div>';
+        if (m.accessibility === 'demanding') {
+          accessBadge = '<div class="badge-accessibility demanding">⚠️ Exigente / Desnivel o escalones pronunciados</div>';
+        } else if (m.accessibility === 'moderate') {
+          accessBadge = '<div class="badge-accessibility moderate">🟡 Moderado / Suelo irregular o escalones</div>';
         }
 
         return `
         <div class="monument-card">
           <div class="monument-card-header">
-            <span class="monument-island-tag">${m.islandName}</span>
+            <span class="monument-island-tag">${m.islandName}${m.seasonBadge ? ` • ${m.seasonBadge}` : ''}</span>
             <h3 class="monument-title">${m.name}</h3>
           </div>
 
@@ -1206,13 +1251,13 @@ function renderMonumentsView(container) {
               <span style="font-weight:700;color:var(--color-primary);">${m.priceGeneral}</span>
             </div>
             <div style="text-align:right;">
-              <span class="senior-badge-tag">Senior UE 65+: ${m.priceSenior}</span>
+              <span class="senior-badge-tag">Vuestro precio: ${m.priceSenior}</span>
             </div>
           </div>
 
           <div style="margin-top:1rem;display:flex;justify-content:flex-end;">
             <a href="${m.link}" target="_blank" rel="noopener noreferrer" class="btn-action-link">
-              Web Oficial / hhticket.gr ↗
+              Web Oficial / tickets.hh.gr ↗
             </a>
           </div>
         </div>
@@ -1246,57 +1291,59 @@ function renderMonumentsView(container) {
    ========================================================================== */
 function renderBudgetView(container) {
   const c8 = ITINERARY_DATA.auditCuadro8 || {
-    totalTwoPax: "4.376 €",
-    totalPerPax: "2.188,00 €",
+    totalTwoPax: "5.609 €",
+    totalPerPax: "2.804,50 €",
+    totalOpcionBTwoPax: "5.977 €",
+    totalOpcionBPerPax: "2.988,50 €",
+    budgetTotalEstimado: "~7.849 €",
+    budgetTotalPerPax: "~3.924,50 €",
+    budgetTotalOpcionB: "~8.067 €",
+    budgetTotalOpcionBPerPax: "~4.033,50 €",
     items: []
   };
 
-  const cuadro8Rows = c8.items.map(item => `
-    <tr id="audit-c8-row-${item.id}">
+  const rowsHtml = c8.items.map(item => `
+    <tr id="${item.rowId || `audit-c8-row-${item.id}`}">
       <td class="cell-primary" style="font-weight: 700; color: var(--color-text-muted);">${item.id}</td>
       <td data-label="Concepto" class="cell-primary"><strong>${item.icon} ${item.concept}</strong></td>
-      <td data-label="Alcance y Condiciones">${item.scope}</td>
-      <td data-label="Importe (2 Pax)" style="text-align: right; font-weight: 700; font-size: 1rem;">${item.amount}</td>
-      <td data-label="Por Persona" style="text-align: right; color: var(--color-text-muted);">${item.perPax}</td>
-      <td data-label="Estado Auditoría" style="text-align: center;"><span class="audit-status-badge">✅ ${item.status}</span></td>
+      <td data-label="Alcance">${item.scope}</td>
+      <td data-label="Opción A (Apto)" style="text-align: right; font-weight: 700;">${item.amount}</td>
+      <td data-label="Opción B (Hotel)" style="text-align: right; font-weight: 600; color: #1e3a8a;">${item.amountB || item.amount}</td>
+      <td data-label="Por Persona (A)" style="text-align: right; color: var(--color-text-muted);">${item.perPax}</td>
+      <td data-label="Estado" style="text-align: center;"><span class="audit-status-badge">${item.status}</span></td>
     </tr>
   `).join('');
 
   const html = `
     <div class="section-hero" id="budget-summary-hero">
-      <h2>💰 Presupuesto Global y Control Financiero</h2>
-      <p>Certificación de costes reales para 2 personas y por persona durante los 22 días de viaje por el Egeo (24 Mayo - 14 Junio 2027), con seguro a todo riesgo sin franquicia en coches de alquiler y salida directa desde Rodas.</p>
+      <h2>💰 Presupuesto Global Consolidado — v2.0 (Diciembre 2026)</h2>
+      <p>Comparativa completa entre <strong>Opción A (apartamentos/estudios)</strong> y <strong>Opción B (hoteles, mayoría con desayuno incluido)</strong> para 2 personas jubiladas (68 años), incorporando la reforma de tarifas de abril de 2025, la tasa de resiliencia climática, 21 días reales de coche SCDW y gastos reales.</p>
       <div class="section-hero-stats">
         <div class="hero-stat-pill" style="background:rgba(2,132,199,0.25);border-color:#38bdf8;color:#0284c7;">
-          📋 <strong>Presupuesto Base Cuadro 8:</strong> ${c8.totalTwoPax || '4.528 €'} (${c8.totalPerPax || '2.264,00 €'} / pers.)
+          🏠 <strong>Base Opción A:</strong> ${c8.totalTwoPax} (${c8.totalPerPax} / pax)
+        </div>
+        <div class="hero-stat-pill" style="background:rgba(30,58,138,0.2);border-color:#93c5fd;color:#1e3a8a;">
+          🏨 <strong>Base Opción B:</strong> ${c8.totalOpcionBTwoPax} (${c8.totalOpcionBPerPax} / pax)
         </div>
         <div class="hero-stat-pill" style="background:rgba(22,163,74,0.25);border-color:#86efac;color:#15803d;">
-          🎖️ <strong>Presupuesto Real Estimado:</strong> ${c8.budgetTotalEstimado || '~6.960 €'} (${c8.budgetTotalPerPax || '~3.480 €'} / pers.)
+          🎖️ <strong>Total Real (A / B):</strong> ${c8.budgetTotalEstimado} / ${c8.budgetTotalOpcionB}
         </div>
       </div>
     </div>
 
-    <!-- CUADRO 8 DEL INFORME DE AUDITORÍA -->
     <div class="table-card-wrapper" id="audit-cuadro-8" style="border: 2px solid #0284c7; margin-bottom: 2.5rem; box-shadow: var(--shadow-md);">
       <div class="table-view-header" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #ffffff; padding: 1.25rem 1.5rem; border-radius: var(--radius-md) var(--radius-md) 0 0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
         <div>
           <div style="display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.35rem;">
-            <span style="background: #38bdf8; color: #0f172a; font-size: 0.72rem; font-weight: 800; padding: 0.2rem 0.55rem; border-radius: var(--radius-full); text-transform: uppercase;">Informe Oficial</span>
-            <span style="color: #93c5fd; font-size: 0.85rem; font-weight: 600;">Verificación y Control de Costes</span>
+            <span style="background: #38bdf8; color: #0f172a; font-size: 0.72rem; font-weight: 800; padding: 0.2rem 0.55rem; border-radius: var(--radius-full); text-transform: uppercase;">v2.0 Auditada</span>
+            <span style="color: #93c5fd; font-size: 0.85rem; font-weight: 600;">24 Mayo – 14 Junio 2027</span>
           </div>
-          <h3 style="color: #ffffff; font-size: 1.3rem; margin: 0; font-family: 'Outfit', sans-serif;">📋 Cuadro 8: Presupuesto Resumen Auditado (2 Personas)</h3>
-          <p style="color: #cbd5e1; font-size: 0.86rem; margin: 0.35rem 0 0 0;">Cifras oficiales acreditadas en el <em>Informe de Auditoría y Verificación Técnica</em> con tarifas oficiales del Estado griego (ODAP / hhticket.gr), cobertura Cero Franquicia y navieras del Egeo.</p>
+          <h3 style="color: #ffffff; font-size: 1.3rem; margin: 0; font-family: 'Outfit', sans-serif;">📋 ${c8.title}</h3>
+          <p style="color: #cbd5e1; font-size: 0.86rem; margin: 0.35rem 0 0 0;">Incluye partidas base (1–7) y previsiones reales adicionales (8–11). Todas las sumas verificadas al céntimo.</p>
         </div>
-        <div style="display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap;">
-          <div class="table-view-toggle">
-            <button type="button" class="btn-toggle-view" data-view="cards" title="Ver en tarjetas apiladas" style="color: #ffffff; border-color: rgba(255,255,255,0.4);">📱 Tarjetas</button>
-            <button type="button" class="btn-toggle-view" data-view="table" title="Ver en tabla tradicional" style="color: #ffffff; border-color: rgba(255,255,255,0.4);">📊 Tabla</button>
-          </div>
-          <div style="background: rgba(255,255,255,0.08); border: 1px solid rgba(56,189,248,0.4); border-radius: var(--radius-sm); padding: 0.6rem 1.1rem; text-align: right;">
-            <div style="font-size: 0.72rem; color: #94a3b8; text-transform: uppercase; font-weight: 700; letter-spacing: 0.5px;">Total Cuadro 8 (2 Pax)</div>
-            <div style="font-size: 1.6rem; font-weight: 800; color: #38bdf8; line-height: 1.1;">${c8.totalTwoPax || '4.528 €'}</div>
-            <div style="font-size: 0.82rem; color: #86efac; font-weight: 600;">${c8.totalPerPax || '2.264,00 €'} / persona</div>
-          </div>
+        <div class="table-view-toggle">
+          <button type="button" class="btn-toggle-view" data-view="cards" title="Ver en tarjetas apiladas" style="color: #ffffff; border-color: rgba(255,255,255,0.4);">📱 Tarjetas</button>
+          <button type="button" class="btn-toggle-view" data-view="table" title="Ver en tabla tradicional" style="color: #ffffff; border-color: rgba(255,255,255,0.4);">📊 Tabla</button>
         </div>
       </div>
 
@@ -1304,23 +1351,34 @@ function renderBudgetView(container) {
         <table class="data-table">
           <thead>
             <tr>
-              <th style="width: 50px;">#</th>
-              <th>Concepto / Partida del Viaje</th>
+              <th style="width: 45px;">#</th>
+              <th>Concepto</th>
               <th>Detalle y Condiciones Verificadas</th>
-              <th style="text-align: right;">Importe (2 Pax)</th>
-              <th style="text-align: right;">Por Persona</th>
-              <th style="text-align: center;">Auditoría</th>
+              <th style="text-align: right;">Opción A (2 pax)</th>
+              <th style="text-align: right;">Opción B (2 pax)</th>
+              <th style="text-align: right;">Por Pers. (A)</th>
+              <th style="text-align: center;">Estado</th>
             </tr>
           </thead>
           <tbody>
-            ${cuadro8Rows}
-            <tr class="budget-total-row" style="background: #f0fdf4 !important; border-top: 2.5px solid #86efac;">
-              <td colspan="3" class="cell-primary" style="font-weight: 800; color: #15803d !important; font-size: 1.05rem;">
-                💶 TOTAL BASE AUDITADO (2 PERSONAS) - CUADRO 8
+            ${rowsHtml}
+            <tr class="budget-total-row" style="background: #eff6ff !important; border-top: 2.5px solid #38bdf8;">
+              <td colspan="3" class="cell-primary" style="font-weight: 800; color: #0369a1 !important;">
+                💶 SUBTOTAL BASE CERRADO (Partidas 1–7, sin manutención ni extras)
               </td>
-              <td data-label="Total (2 pax)" style="text-align: right; font-weight: 800; color: #15803d; font-size: 1.3rem;">${c8.totalTwoPax || '4.528 €'}</td>
-              <td data-label="Por Persona" style="text-align: right; font-weight: 800; color: #0284c7; font-size: 1.15rem;">${c8.totalPerPax || '2.264,00 €'}</td>
-              <td data-label="Auditoría" style="text-align: center;"><span class="audit-status-badge" style="background: #15803d; color: #ffffff; border-color: #15803d;">CERTIFICADO</span></td>
+              <td data-label="Base A" style="text-align: right; font-weight: 800; color: #0369a1; font-size: 1.15rem;">${c8.totalTwoPax}</td>
+              <td data-label="Base B" style="text-align: right; font-weight: 800; color: #1e3a8a; font-size: 1.15rem;">${c8.totalOpcionBTwoPax}</td>
+              <td data-label="Por Pers. A" style="text-align: right; font-weight: 700; color: #0369a1;">${c8.totalPerPax}</td>
+              <td style="text-align: center;"><span class="audit-status-badge" style="background:#0284c7;color:#fff;">BASE v2</span></td>
+            </tr>
+            <tr class="budget-total-row" style="background: #f0fdf4 !important; border-top: 2px solid #86efac;">
+              <td colspan="3" class="cell-primary" style="font-weight: 800; color: #15803d !important; font-size: 1.05rem;">
+                🌟 TOTAL REAL ESTIMADO TODO INCLUIDO (Partidas 1–11)
+              </td>
+              <td data-label="Total A" style="text-align: right; font-weight: 800; color: #15803d; font-size: 1.25rem;">${c8.budgetTotalEstimado}</td>
+              <td data-label="Total B" style="text-align: right; font-weight: 800; color: #1e3a8a; font-size: 1.25rem;">${c8.budgetTotalOpcionB}</td>
+              <td data-label="Por Pers. A" style="text-align: right; font-weight: 800; color: #15803d;">${c8.budgetTotalPerPax}</td>
+              <td style="text-align: center;"><span class="audit-status-badge" style="background:#15803d;color:#fff;">ESTIMADO</span></td>
             </tr>
           </tbody>
         </table>
@@ -1329,89 +1387,10 @@ function renderBudgetView(container) {
       <div style="background: #f8fafc; padding: 1.1rem 1.35rem; border-top: 1px solid var(--color-border); font-size: 0.88rem; color: #334155; display: flex; align-items: flex-start; gap: 0.85rem; line-height: 1.55;">
         <span style="font-size: 1.3rem; line-height: 1;">📌</span>
         <div>
-          <strong>Dictamen de Auditoría Financiera (Cuadro 8):</strong>
-          El informe técnico acredita un presupuesto global de <strong>2.188,00 € por persona</strong> para el circuito íntegro de 21 días por 9 islas, confirmando que todos los costes son viables y rigurosos. Incluye apartamentos con cocina privada y terrazas panorámicas (nota >9,0 en Booking), seguro a todo riesgo <strong>Super Cover / SCDW Cero Franquicia</strong> (sin retención en tarjeta bancaria y con conductor senior de 68 años sin recargo de edad), así como la <strong>reducción legal del 50%</strong> para ciudadanos de la UE mayores de 65 años en todos los recintos arqueológicos del Ministerio de Cultura (83 € en total para 2 personas frente a los 166 € de tarifa general).
+          <strong>Nota importante tasa climática (*):</strong> Si algún apartamento de la Opción A estuviera registrado como alquiler vacacional de corta estancia (&lt;80 m²) en lugar de estudio turístico estándar, la tasa pasaría de 2 €/n a 8 €/n (hasta <strong>+126 €</strong> en 21 noches). Confirmadlo por mensaje con cada anfitrión en Booking.com.<br>
+          <strong>Nota entradas culturales:</strong> Ahorro real UE 65+ en mayo = <strong>47 €</strong> (65 € pagados frente a 112 € general). En junio se paga tarifa general completa (240 €). Si en Kos sigue activo el bono 3 días de 15 €, se ahorrarían <strong>20 €</strong> adicionales.
         </div>
       </div>
-    </div>
-
-    <!-- BALANCE COMPARATIVO CONSOLIDADO (RUTA OPEN-JAW) -->
-    <div class="table-card-wrapper">
-      <div class="table-view-header">
-        <div>
-          <h3 class="table-title">📊 Balance Detallado por Partidas de Gasto (Ruta Open-Jaw)</h3>
-          <p style="color: var(--color-text-muted); font-size: 0.85rem; margin: 0.25rem 0 0 0;">Comparativa de coste general vs. tarifa Senior UE 65+ optimizada con salida aérea directa desde Rodas.</p>
-        </div>
-        <div class="table-view-toggle">
-          <button type="button" class="btn-toggle-view" data-view="cards" title="Ver en tarjetas apiladas">📱 Tarjetas</button>
-          <button type="button" class="btn-toggle-view" data-view="table" title="Ver en tabla tradicional">📊 Tabla</button>
-        </div>
-      </div>
-
-      <div class="table-responsive">
-        <table class="data-table">
-          <thead>
-            <tr>
-              <th>Concepto de Gasto</th>
-              <th>Detalle</th>
-              <th>Coste General (2 pax)</th>
-              <th>Coste Senior 65+ (2 pax)</th>
-              <th>Coste por Persona</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr id="budget-row-flights">
-              <td data-label="Concepto" class="cell-primary"><strong>✈️ Vuelos</strong></td>
-              <td data-label="Detalle">Madrid-Mykonos directo + Milos-Atenas-Kos + Rodas-Atenas-Madrid (Ruta Open-Jaw con maleta 23 kg)</td>
-              <td data-label="Coste General">1.040 €</td>
-              <td data-label="Coste Senior 65+">1.040 €</td>
-              <td data-label="Coste / Persona">520,00 €</td>
-            </tr>
-            <tr id="budget-row-ferries">
-              <td data-label="Concepto" class="cell-primary"><strong>⛴️ Ferris y Barcos</strong></td>
-              <td data-label="Detalle">7 travesías marítimas interinsulares (Blue Star, SeaJets, Dodekanisos, Antíparos)</td>
-              <td data-label="Coste General">340 €</td>
-              <td data-label="Coste Senior 65+">340 €</td>
-              <td data-label="Coste / Persona">170,00 €</td>
-            </tr>
-            <tr id="budget-row-hotels">
-              <td data-label="Concepto" class="cell-primary"><strong>🏨 Alojamientos Booking</strong></td>
-              <td data-label="Detalle">20 noches en apartamentos (>9,0) con cocina, terraza y parking (4 noches Mykonos)</td>
-              <td data-label="Coste General">1.940 €</td>
-              <td data-label="Coste Senior 65+">1.940 €</td>
-              <td data-label="Coste / Persona">970,00 €</td>
-            </tr>
-            <tr id="budget-row-cars">
-              <td data-label="Concepto" class="cell-primary"><strong>🚗 Coches de Alquiler</strong></td>
-              <td data-label="Detalle">19 días con Seguro Todo Riesgo Sin Franquicia (SCDW Cero Franquicia, 3 días Mykonos)</td>
-              <td data-label="Coste General"><strong>773 €</strong></td>
-              <td data-label="Coste Senior 65+"><strong>773 €</strong></td>
-              <td data-label="Coste / Persona">386,50 €</td>
-            </tr>
-            <tr id="budget-row-fuel">
-              <td data-label="Concepto" class="cell-primary"><strong>⛽ Combustible</strong></td>
-              <td data-label="Detalle">Estimado para 650 km de recorridos por carreteras insulares</td>
-              <td data-label="Coste General">200 €</td>
-              <td data-label="Coste Senior 65+">200 €</td>
-              <td data-label="Coste / Persona">100,00 €</td>
-            </tr>
-            <tr id="budget-row-monuments">
-              <td data-label="Concepto" class="cell-primary"><strong>🏛️ Monumentos y Museos</strong></td>
-              <td data-label="Detalle">Delos UNESCO, Asklepieion, Acrópolis Lindos, Kamiros, Museo Marítimo Mykonos, etc.</td>
-              <td data-label="Coste General">166 €</td>
-              <td data-label="Coste Senior 65+"><strong style="color:var(--color-senior);">83 € (50% Dto. UE)</strong></td>
-              <td data-label="Coste / Persona"><strong style="color:var(--color-senior);">41,50 €</strong></td>
-            </tr>
-            <tr class="budget-total-row" id="budget-row-total">
-              <td data-label="Resumen" class="cell-primary" colspan="2">TOTAL CONSOLIDADO DEL VIAJE</td>
-              <td data-label="Coste General" style="color:var(--color-primary);font-weight:800;font-size:1.15rem;">4.459 €</td>
-              <td data-label="Coste Senior 65+" style="color:var(--color-senior);font-weight:800;font-size:1.25rem;">4.376 €</td>
-              <td data-label="Coste / Persona" style="color:var(--color-accent);font-weight:800;font-size:1.15rem;">2.188,00 €</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-            <div class="table-scroll-hint">⇄ Desliza horizontalmente la tabla para ver todas las columnas</div>
     </div>
   `;
 
@@ -1454,18 +1433,18 @@ function renderAuditView(container) {
       <!-- Tarjeta 2: Tarifas y Descuento Senior UE -->
       <div class="audit-card">
         <div class="audit-card-header">
-          <span class="audit-card-title">💶 Precios y Dto. Senior UE 65+</span>
-          <span class="audit-status-badge">Confirmado Oficial</span>
+          <span class="audit-card-title">💶 Precios Abril 2025 &amp; Dto. UE 65+</span>
+          <span class="audit-status-badge">Actualizado dic. 2026</span>
         </div>
         <div class="audit-card-body">
-          Se han verificado las tarifas con la plataforma oficial <strong>hhticket.gr (ODAP - Ministerio de Cultura de Grecia)</strong>: Delos (12 €), Lindos (12 €), Asklepieion (8 €), Gran Maestre (8 €), Kamiros (6 €). Los ciudadanos de la Unión Europea mayores de 65 años tienen <strong>derecho legal al 50% de reducción</strong> en taquilla o compra online.
+          Con la reforma de abril de 2025 (portal oficial <strong>tickets.hh.gr</strong>), los grandes sitios pasaron a <strong>20 €</strong> (Delos, Lindos, Palacio del Gran Maestre) y el <strong>descuento del 50% UE 65+ solo aplica del 1 oct al 31 mayo</strong>. En vuestro viaje ahorráis <strong>47 €</strong> en mayo (Días 1–8) y pagáis tarifa general en junio (Días 9–22). Total entradas: <strong>305 €</strong> los dos.
         </div>
         <div class="audit-recommendation-box" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.75rem;">
           <div>
-            <strong>Acreditación:</strong> Basta con llevar el DNI o pasaporte español en mano. En las taquillas de los yacimientos griegos el proceso es inmediato.
+            <strong>Acreditación:</strong> DNI o pasaporte español en taquilla. En Naxos (Deméter) llevad efectivo. En Kos preguntad por el bono 3 días de 15 €.
           </div>
           <button type="button" class="btn-toggle-view" style="font-size:0.78rem;padding:0.35rem 0.75rem;background:var(--color-primary);color:#ffffff;border-radius:var(--radius-sm);border:none;cursor:pointer;font-weight:600;" onclick="document.getElementById('nav-budget').click();setTimeout(() => scrollToTarget('audit-cuadro-8'), 100);">
-            📋 Ver Cuadro 8 en Finanzas ➔
+            📋 Ver Presupuesto v2.0 ➔
           </button>
         </div>
       </div>
@@ -1505,7 +1484,7 @@ function renderAuditView(container) {
           <span class="audit-status-badge">Optimización Clave</span>
         </div>
         <div class="audit-card-body">
-          Volver a Madrid directamente desde Rodas vía Atenas con Aegean Airlines elimina el vuelo interno de retroceso a Mykonos, ahorra casi 400 € y <strong>gana 2 días limpios</strong> para disfrutar de una estancia de 5 noches completas en la Ciudad Medieval de Rodas.
+          Volver a Madrid directamente desde Rodas vía Atenas con Aegean Airlines elimina el vuelo interno de retroceso a Mykonos, ahorra dinero y <strong>gana 2 días limpios</strong> para disfrutar de 4 noches completas en Rodas.
         </div>
         <div class="audit-recommendation-box">
           <strong>Equipaje:</strong> Al viajar con billete Star Alliance (Aegean), las maletas se facturan en Rodas (RHO) y viajan directamente hasta Madrid-Barajas T2.
@@ -1522,7 +1501,7 @@ function renderAuditView(container) {
           Los yacimientos arqueológicos de la Antigua Grecia cuentan con suelos de piedra y mármol pulidos por milenios de pisadas. En Lindos la subida tiene un desnivel de +116 metros con escalones irregulares. Se recomienda encarecidamente utilizar <strong>calzado deportivo cerrado con suela antideslizante</strong> y bastón ligero de apoyo si se desea.
         </div>
         <div class="audit-recommendation-box">
-          <strong>Alojamiento en Rodas:</strong> El apartamento Old Town Nest se encuentra junto a la Puerta de San Juan, permitiendo llegar en taxi/coche hasta la misma puerta para evitar arrastrar maletas por el empedrado.
+          <strong>Alojamiento en Rodas:</strong> Old Town Nest está en zona peatonal (sin parking propio y posibles escalones). Por solo <strong>+12 € en 4 noches</strong>, <strong>Semiramis City Hotel 4★</strong> ofrece ascensor, parking gratis y desayuno buffet.
         </div>
       </div>
     </div>
@@ -1599,72 +1578,72 @@ function renderAuditView(container) {
 
       <div class="audit-grid">
         <!-- Alternativa A: Sifnos -->
-        <div class="audit-card">
+        <div class="audit-card" id="alt-card-A">
           <div class="audit-card-header">
-            <span class="audit-card-title">🍷 Alternativa A: Añadir Sifnos en lugar de 1 día de Syros</span>
-            <span class="audit-status-badge" style="background:#fef3c7;color:#92400e;">Cícladas / Gastronomía</span>
+            <span class="audit-card-title">🍷 Alternativa A: Añadir Sifnos en lugar de 1 noche de Syros</span>
+            <span class="audit-status-badge" style="background:#fef3c7;color:#92400e;">+45–90 € (2 pax)</span>
           </div>
           <div class="audit-card-body">
-            <strong>Sifnos</strong> (situada estratégicamente entre Syros y Paros en la ruta marítima) destaca por poseer la <strong>gastronomía más aclamada de las Cícladas</strong> (cuna del legendario chef Tselementes), talleres de alfarería artesanal milenaria en Kamares y Vathy, y el fotogénico <strong>Monasterio de Chrissopigi</strong> levantado sobre un saliente rocoso frente al mar.
+            <strong>Sifnos</strong> (entre Syros y Paros) destaca por la gastronomía más aclamada de las Cícladas, alfarería artesanal y el Monasterio de Chrissopigi sobre el mar.
           </div>
           <div class="audit-recommendation-box">
-            <strong>Ruta sugerida:</strong> Mykonos ➔ Syros (1 noche) ➔ Sifnos (1 noche) ➔ Paros (3 noches). Redistribuye las 2 noches de Syros en 1 noche Syros + 1 noche Sifnos sin añadir costes de ferry significativos.
+            <strong>Veredicto Senior:</strong> Implica añadir otro cambio de hotel con solo 1 noche en Syros y 1 en Sifnos. Mejor dejar Sifnos para otro viaje.
           </div>
         </div>
 
         <!-- Alternativa B: Bodrum Turquía -->
-        <div class="audit-card">
+        <div class="audit-card" id="alt-card-B">
           <div class="audit-card-header">
             <span class="audit-card-title">🛳️ Alternativa B: Excursión a Bodrum (Turquía) desde Kos</span>
-            <span class="audit-status-badge" style="background:#e0e7ff;color:#3730a3;">7ª Maravilla Antigua</span>
+            <span class="audit-status-badge" style="background:#e0e7ff;color:#3730a3;">+130–165 € (2 pax)</span>
           </div>
           <div class="audit-card-body">
-            Desde el puerto de Kos parten ferris diarios a <strong>Bodrum (Turquía)</strong> en solo <strong>35 minutos</strong> (~15-20 €/persona). Bodrum alberga el célebre <strong>Mausoleo de Halicarnaso</strong> (una de las 7 Maravillas del Mundo Antiguo) y el sobrecogedor <strong>Castillo de San Pedro</strong> con el Museo de Arqueología Submarina (pecio de Uluburun, Edad del Bronce).
+            Ferry Kos ↔ Bodrum (25–35 min, <strong>~35–48 €/pax I/V</strong>). Incluye el <strong>Castillo de San Pedro / Museo de Arqueología Submarina</strong> (<strong>22 €</strong> desde abril 2027; Sala Serçe Limanı +6 €) y el <strong>Mausoleo de Halicarnaso</strong> (<strong>5 €</strong> desde abril 2027).
           </div>
           <div class="audit-recommendation-box" style="background:#fff1f2;border-color:#fecdd3;color:#9f1239;">
-            ⚠️ <strong>Requisito migratorio:</strong> Obligatorio pasaporte en vigor con vigencia mínima de 6 meses. El DNI español no es válido para entrar en territorio de Turquía.
+            ⚠️ <strong>Requisito:</strong> Obligatorio <strong>PASAPORTE español en vigor</strong> (mín. 6 meses; sin visado hasta 90 días). El DNI NO sirve.
           </div>
         </div>
 
         <!-- Alternativa C: Prasonisi + Monte Ataviros -->
-        <div class="audit-card">
+        <div class="audit-card" id="alt-card-C">
           <div class="audit-card-header">
             <span class="audit-card-title">🏖️ Alternativa C: Prasonisi + Monte Ataviros (Día 21)</span>
-            <span class="audit-status-badge" style="background:#dcfce7;color:#166534;">Naturaleza & Zeus</span>
+            <span class="audit-status-badge" style="background:#dcfce7;color:#166534;">+~10 € gasolina</span>
           </div>
           <div class="audit-card-body">
-            En la expedición al sur de Rodas, llegar hasta <strong>Prasonisi</strong> es una experiencia visual irrepetible: un istmo de arena natural donde se tocan el <strong>Mar Mediterráneo y el Mar Egeo</strong>, con condiciones opuestas de oleaje y color a cada lado. En la misma ruta se puede ascender las laderas del <strong>Monte Ataviros</strong> (1.215 m, cumbre de Rodas), hogar de las ruinas del <strong>templo arcaico de Zeus Atabirio</strong>.
+            <strong>Prasonisi</strong> (istmo de arena llana donde se encuentran el Mediterráneo y el Egeo) y el <strong>Monte Ataviros</strong> (1.215 m, templo arcaico de Zeus Atabirio) antes de Embonas. Añade ~50 km y 1h.
           </div>
           <div class="audit-recommendation-box">
-            <strong>Combinación ideal:</strong> Realizar Monolithos ➔ Prasonisi ➔ laderas de Ataviros ➔ almuerzo y cata en las bodegas vinícolas de Embonas. Añade ~50 km al recorrido total del Día 21.
+            <strong>Nota Senior:</strong> Prasonisi es muy llana y accesible; la subida a la cumbre de Ataviros es estrecha y con curvas.
           </div>
         </div>
 
         <!-- Alternativa D: Nisyros -->
-        <div class="audit-card">
+        <div class="audit-card" id="alt-card-D">
           <div class="audit-card-header">
-            <span class="audit-card-title">🌋 Alternativa D: Cos Antiguo y Excursión a Nisyros</span>
-            <span class="audit-status-badge" style="background:#fee2e2;color:#991b1b;">Volcán Activo</span>
+            <span class="audit-card-title">🌋 Alternativa D: Volcán activo de Nisyros (cráter Stefanos)</span>
+            <span class="audit-status-badge" style="background:#fee2e2;color:#991b1b;">+55–85 € (2 pax)</span>
           </div>
           <div class="audit-card-body">
-            Nisyros (a 30-40 min de ferry desde Kos / Kardamena) alberga el volcán activo <strong>Stefanos</strong>. Es la única isla de Grecia donde es posible <strong>descender a pie directamente al fondo de un cráter activo</strong> (260 metros de diámetro), caminando entre fumarolas y emanaciones sulfurosas vivas. Una experiencia geológica única equiparable a Sarakiniko en Milos.
+            Ferry desde Kos/Kardamena (30–40 min, <strong>~20–25 €/pax I/V</strong>) + acceso al <strong>cráter Stefanos</strong> (<strong>~3–5 €/pax</strong>), con fumarolas activas y el pueblo blanco de Mandraki.
           </div>
           <div class="audit-recommendation-box">
-            <strong>Horarios:</strong> Salidas matinales (09:00 h) y regreso por la tarde (17:00 h). Permite pasear por el burgo blanco y marinero de Mandraki y visitar su monasterio de Panagia Spiliani.
+            <strong>Nota Senior:</strong> Calor y olor a azufre en el cráter; no recomendable si hay asma, problemas respiratorios o poca estabilidad.
           </div>
         </div>
 
-        <!-- Alternativa E: Termas de Kallithea + Cueva Siete Doncellas -->
-        <div class="audit-card">
+        <!-- Alternativa E: Termas de Kallithea + Siete Manantiales (Epta Piges) -->
+        <div class="audit-card" id="alt-card-E">
           <div class="audit-card-header">
-            <span class="audit-card-title">🏛️ Alternativa E: Termas de Kallithea + Cueva de las Siete Doncellas</span>
-            <span class="audit-status-badge" style="background:#f3e8ff;color:#6b21a8;">Art-Déco & Espeleología</span>
+            <span class="audit-card-title">🏛️ Alternativa E: Termas de Kallithea + Siete Manantiales (Epta Piges)</span>
+            <span class="audit-status-badge" style="background:#f3e8ff;color:#6b21a8;">Kallithea 5 € / Epta Piges GRATIS</span>
           </div>
           <div class="audit-card-body">
-            Las <strong>Termas de Kallithea Springs</strong> (balneario art-déco italiano de 1929 con mosaicos de cantos rodados, jardines exóticos y cala semicircular de aguas mansas) se complementan a la perfección con la cercana <strong>Cueva de las Siete Doncellas</strong> (próxima a Faliraki), gruta marina de gran interés geológico y aguas turquesas ideales para el snorkel y el descanso.
+            <em>Corrección v1 → v2:</em> En la v1 figuraba la inexistente «Cueva de las Siete Doncellas»; el paraje real cerca de Faliraki/Kolymbia es <strong>Siete Manantiales (<em>Epta Piges</em>)</strong> — <strong>GRATIS</strong> (parking gratis), pinar, lago y túnel de 186 m. Combinable con <strong>Kallithea Springs</strong> (<strong>5 €/pax</strong>, mayo–octubre).
           </div>
           <div class="audit-recommendation-box">
-            <strong>Integración:</strong> Perfectamente combinable en el Día 20 como opción relajada de tarde tras visitar la Acrópolis de Kamiros o como alternativa a Anthony Quinn.
+            <strong>Nota Senior:</strong> El túnel de <em>Epta Piges</em> es oscuro y tiene agua fría hasta el tobillo; hay <strong>sendero exterior gratuito</strong> que evita el túnel.
           </div>
         </div>
       </div>
@@ -1757,7 +1736,7 @@ function renderAuditView(container) {
           </div>
           <div class="audit-card-body" style="padding:0.75rem 1rem;">
             <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.6rem;font-size:0.86rem;">
-              <li><strong><a href="https://hhticket.gr/" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Hellenic Heritage Ticket (ODAP) ➔</a></strong> Entradas oficiales y acreditación Senior 65+ (Delos, Lindos, Asklepieion, Kamiros, etc.).</li>
+              <li><strong><a href="https://tickets.hh.gr/" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Hellenic Heritage e-Ticket (ODAP) ➔</a></strong> Portal oficial único (sustituye hhticket.gr). 50% UE 65+ hasta el 31 mayo; tarifa general desde el 1 junio.</li>
               <li><strong><a href="http://odysseus.culture.gr/" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Portal Odysseus (Min. Cultura) ➔</a></strong> Planos, horarios y fichas de yacimientos.</li>
               <li><strong><a href="https://ekatontapyliani.gr/" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Panagia Ekatontapiliani ➔</a></strong> Templo paleocristiano del siglo IV en Paros.</li>
               <li><strong><a href="https://antiparos.com/cave-of-antiparos/" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Cueva de Antíparos ➔</a></strong> Horarios de acceso a la cueva kárstica.</li>

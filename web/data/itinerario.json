@@ -1,19 +1,19 @@
 [
   {
     "day": 1,
-    "date": "24 de Mayo de 2027",
-    "title": "Llegada a Mykonos, Molinos y Little Venice",
+    "date": "Lunes 24 de mayo de 2027",
+    "title": "Llegada a Mykonos – Chora, Molinos y Little Venice",
     "island": "Mykonos",
     "islandId": "mykonos",
-    "summary": "Vuelo directo desde Madrid, recogida del vehículo y primer contacto con los molinos venecianos y los callejones encalados de Chora.",
+    "summary": "Vuelo desde Madrid, recogida del coche en Avis y primer paseo llano por los molinos venecianos, Panagia Paraportiani y Little Venice.",
     "itinerary": {
-      "morning": "08:15 Vuelo directo Madrid (MAD) ➔ 12:50 Mykonos (JMK). Presentación en Barajas a las 06:15. Vuelo de 3h 35m.",
-      "afternoon": "Recogida de equipajes (13:15). Recogida de coche en oficina Avis Aeropuerto. Traslado (4 km | 10 min) al Alexandra Suites en Tourlos. Check-in y descanso.",
-      "evening": "Paseo a pie por el barrio de Kastro, Iglesia de Panagia Paraportiani y los 5 molinos de Kato Mili. Atardecer en Little Venice. Cena en taberna tradicional."
+      "morning": "Vuelo Madrid (MAD) → Mykonos (JMK). Presentación 2h antes en Barajas.",
+      "afternoon": "Recogida de equipaje y coche Cat. B en Avis JMK (sin tope de edad ni recargo 68 años). Traslado a Tourlos (5,2 km | 12 min), check-in y descanso.",
+      "evening": "Paseo llano por Chora, iglesia Panagia Paraportiani (gratis), Molinos de Kato Mili y atardecer en Little Venice. Bus local frecuente a Chora (~2 €) si no queréis aparcar."
     },
     "options": {
-      "a": "Ruta cultural por las 5 iglesias de Paraportiani y calle Matogianni.",
-      "b": "Paseo relajado frente al mar con café en terraza sobre el agua en Little Venice."
+      "a": "Ruta cultural por las 5 iglesias de Paraportiani y callejuelas encaladas defensivas.",
+      "b": "Descanso y baño suave en la bahía abrigada de Ornos o Platys Gialos."
     },
     "logistics": {
       "type": "Vuelo + Coche",
@@ -94,23 +94,27 @@
         25.3275
       ]
     ],
-    "gmapsUrl": "https://www.google.com/maps/dir/Mykonos+Airport/Alexandra+Suites+Tourlos/Panagia+Paraportiani/Windmills+of+Kato+Mili"
+    "gmapsUrl": "https://www.google.com/maps/dir/Mykonos+Airport/Alexandra+Suites+Tourlos/Panagia+Paraportiani/Windmills+of+Kato+Mili",
+    "seniorTag": "mayo",
+    "accommodation": "A: Alexandra Suites (Tourlos, 125 €/n) | B: Olia Hotel 3★ (135 €/n)",
+    "seniorTip": "En mayo los vuelos directos MAD→JMK son limitados; comprobad si hay directo o escala corta vía ATH. En Tourlos el parking y acceso son llanos.",
+    "altLinks": []
   },
   {
     "day": 2,
-    "date": "25 de Mayo de 2027",
-    "title": "Delos (UNESCO) & Faro de Armenistis / Playa Agios Sostis",
+    "date": "Martes 25 de mayo de 2027",
+    "title": "Delos (UNESCO) – Faro Armenistis o Agios Sostis",
     "island": "Delos & Mykonos",
     "islandId": "delos",
-    "summary": "Excursión en barco a la isla sagrada de Delos por la mañana y tarde de faros salvajes o baño en la virgen Agios Sostis.",
+    "summary": "Visita fundamental a la isla sagrada de Delos aprovechando el 50% UE 65+ (10 €) y tarde tranquila de faro o playa virgen.",
     "itinerary": {
-      "morning": "09:30 Traslado al Puerto Viejo. 10:00 Barco Delos Tours a la isla sagrada de Delos (30 min). Visita completa: Terraza de los Leones, Templo de Apolo, Casas de los Mosaicos y Museo.",
-      "afternoon": "13:30 Barco de regreso a Mykonos. Almuerzo marinero en Chora. Coche al norte (7 km | 15 min) hasta el Faro Armenistis (1891) sobre acantilados.",
-      "evening": "Opción A: Yacimiento micénico de Paleokastro en Ano Mera. Opción B: Baño en la bahía virgen de Agios Sostis sin tumbonas ni música."
+      "morning": "Barco Delos Tours desde Puerto Viejo (30 min, ~25 €/pax I/V = 50 € los 2). Entrada en tickets.hh.gr: 20 € general / 10 € Senior UE 65+ en mayo. Santuario de Apolo, Terraza de los Leones, Casas de los Mosaicos y Museo.",
+      "afternoon": "Regreso en barco a Mykonos (13:30–15:00 h). Comida marinera tranquila. Coche hacia Faro Armenistis (1891, gratis) o playa de Agios Sostis.",
+      "evening": "Opción A: Muralla micénica de Paleokastro (Ano Mera, gratis). Opción B: Relax en Agios Sostis (sin música ni sombrillas; llevar agua)."
     },
     "options": {
-      "a": "Subida al Monte Kynthos en Delos y visita al yacimiento de Paleokastro.",
-      "b": "Regreso temprano de Delos y tarde de playa y desconexión en Agios Sostis."
+      "a": "Faro Armenistis y yacimiento micénico de Paleokastro (Monte Kynthos solo si os sentís con energía).",
+      "b": "Tarde de baño y desconexión en la playa virgen de Agios Sostis."
     },
     "logistics": {
       "type": "Barco pasaje + Coche",
@@ -196,23 +200,27 @@
         25.3615
       ]
     ],
-    "gmapsUrl": "https://www.google.com/maps/dir/Mykonos+Old+Port/Armenistis+Lighthouse/Agios+Sostis+Beach/Ano+Mera"
+    "gmapsUrl": "https://www.google.com/maps/dir/Mykonos+Old+Port/Armenistis+Lighthouse/Agios+Sostis+Beach/Ano+Mera",
+    "seniorTag": "mayo",
+    "accommodation": "A: Alexandra Suites (Tourlos) | B: Olia Hotel 3★",
+    "seniorTip": "Delos SÍ abre los martes (cierra lunes). En mayo pagáis 10 €/pax (en vez de 20 €) con DNI español. Sin apenas sombra ni bares: llevad gorra y 1,5 L agua/pax. Monte Kynthos opcional (escaleras irregulares).",
+    "altLinks": []
   },
   {
     "day": 3,
-    "date": "26 de Mayo de 2027",
-    "title": "Mykonos: Museo Arqueológico, Ano Mera, Patrimonio Marítimo & Kapari",
+    "date": "Miércoles 26 de mayo de 2027",
+    "title": "Mykonos – Museo Arqueológico, Ano Mera y Cala Kapari",
     "island": "Mykonos",
     "islandId": "mykonos",
-    "summary": "Jornada cultural completa en Mykonos: el Pithos del Caballo de Troya, el Monasterio de Tourliani de 1542, el Museo Marítimo del Egeo y atardecer de ensueño frente a Delos en Kapari.",
+    "summary": "Pithos del Caballo de Troya, monasterio de Ano Mera, patrimonio marítimo del Egeo y atardecer dorado frente a Delos.",
     "itinerary": {
-      "morning": "09:00 Visita al Museo Arqueológico de Mykonos en el paseo del Puerto Viejo: el colosal Pithos del siglo VII a.C. con el relieve más antiguo del Caballo de Troya y ajuares de Rinia. Coche (8 km | 15 min) al pueblo interior de Ano Mera para visitar el Monasterio de Panagia Tourliani (1542) con su retablo florentino tallado.",
-      "afternoon": "Regreso a Chora para recorrer el Museo Marítimo del Egeo (maquetas históricas y linterna original del Faro Armenistis) y la Casa Tradicional de Lena. Coche (10 km | 18 min) hacia la protegida y virgen Playa de Agrari o Lia para baño y almuerzo marinero.",
-      "evening": "Coche a la península de Agios Ioannis (12 km | 20 min) hasta la recóndita Cala Kapari: contemplación del atardecer mítico con el sol poniéndose justo sobre la silueta sagrada de Delos. Cena en taberna tradicional."
+      "morning": "Museo Arqueológico de Mykonos (09:00–16:00 h; 5 € general / 2,50 € UE 65+ en mayo). Pithos del s. VII a.C. con el relieve del Caballo de Troya.",
+      "afternoon": "Pueblo interior de Ano Mera (8 km): Monasterio Panagia Tourliani (1542; donativo museo 2 €) y comida sombreada en la plaza (más económica que Chora).",
+      "evening": "Opción A: Museo Marítimo del Egeo (~4 € / ~2 €) y Casa de Lena (~2 € / ~1 €). Opción B: Playa Agrari o Lia. Atardecer en Cala Kapari frente a Delos."
     },
     "options": {
-      "a": "Visita exhaustiva al Museo Arqueológico, Monasterio de Tourliani y Museo Marítimo del Egeo.",
-      "b": "Tarde extendida de relax, lectura y baño en la apacible cala de arena de Agrari o Lia."
+      "a": "Museo Marítimo del Egeo y Casa Tradicional de Lena en Chora.",
+      "b": "Tarde de baño relajado en Agrari o Lia antes del atardecer en Kapari."
     },
     "logistics": {
       "type": "Coche",
@@ -307,24 +315,27 @@
         25.3292
       ]
     ],
-    "gmapsUrl": "https://www.google.com/maps/dir/Alexandra+Suites+Tourlos/Mykonos+Archaeological+Museum/Tourliani+Monastery/Aegean+Maritime+Museum/Kapari+Beach"
+    "gmapsUrl": "https://www.google.com/maps/dir/Alexandra+Suites+Tourlos/Mykonos+Archaeological+Museum/Tourliani+Monastery/Aegean+Maritime+Museum/Kapari+Beach",
+    "seniorTag": "mayo",
+    "accommodation": "A: Alexandra Suites (Tourlos) | B: Olia Hotel 3★",
+    "seniorTip": "Museo Arqueológico abierto los miércoles (cierra martes); confirmad localmente posibles salas en rotación por obras. Acceso final a Cala Kapari en sendero corto de tierra: llevad calzado cerrado.",
+    "altLinks": []
   },
   {
     "day": 4,
-    "date": "27 de Mayo de 2027",
-    "title": "Ferry Mykonos ➔ Syros, Ermoupoli Neoclásica & Vaporia",
+    "date": "Jueves 27 de mayo de 2027",
+    "title": "Mykonos → Syros – Ermoupoli Neoclásica y Ano Syros",
     "island": "Syros",
     "islandId": "syros",
-    "summary": "Travesía en catamarán rápido a Syros. Devolución de coche en Tourlos y recogida en Ermoupoli. Descubrimiento de los palacetes aristocráticos sobre el mar.",
+    "summary": "Ferry a la capital neoclásica de las Cícladas, palacios señoriales, Teatro Apolo, Museo Arqueológico y mirador nocturno en Ano Syros.",
     "itinerary": {
-      "morning": "Check-out en Alexandra Suites. Traslado de 3 min al Nuevo Puerto de Tourlos. Devolución de coche Avis. 10:30 Ferry rápido SeaJets a Syros (35-45 min).",
-      "afternoon": "11:15 Llegada al Puerto de Ermoupoli. Recogida de coche Hertz en el muelle. 5 min al AVALON Luxury Suites. Almuerzo frente a la señorial Plaza Miaouli y Ayuntamiento neoclásico de Ernst Ziller.",
-      "evening": "Paseo por el majestuoso barrio de Vaporia con sus mansiones sobre el mar, Iglesia de San Nicolás y chapuzón urbano desde la plataforma de Asteria Beach."
+      "morning": "Devolución coche Avis en Puerto Nuevo (Tourlos). Ferry SeaJets (35–40 min) o Blue Star (1h 15m, más estable y económico). Recogida coche Cat. B en Ermoupoli (Avance máx. 75 / Hertz).",
+      "afternoon": "Opción A: Plaza Miaouli, Museo Arqueológico (jueves abierto 08:30–15:30 h; 5 € / 2,50 € mayo), Teatro Apolo (4 € / 2 €) y Vaporia. Opción B: Pueblo pesquero de Kini (8,8 km).",
+      "evening": "Subida en coche (2,5 km) a la entrada alta de Ano Syros (s. XIII, gratis) para cenar con vistas de Ermoupoli iluminada."
     },
     "options": {
-      "a": "Visita interior guiada al Teatro Municipal Apolo (1864, pequeña Scala de Milán) y Museo Arqueológico.",
-      "b": "Tomar un café freddo y baño relajado en la plataforma sobre el mar en Asteria / Vaporia.",
-      "mejora_opcional": "🌟 ALTERNATIVA A — Añadir Sifnos en lugar de 1 día de Syros: Sifnos (entre Syros y Paros en la ruta marítima) destaca por una gastronomía cicládica sin igual, alfarería milenaria y el Monasterio de Chrissopigi sobre el mar. Ruta sugerida: Mykonos ➔ Sifnos (1 noche) ➔ Paros. Esto redistribuiría las 2 noches de Syros en 1 noche Syros + 1 noche Sifnos."
+      "a": "Ermoupoli neoclásica, Museo Arqueológico, Teatro Apolo y barrio de Vaporia.",
+      "b": "Tarde de playa mansa y comida marinera en Kini."
     },
     "logistics": {
       "type": "Ferry rápido + Coche",
@@ -405,24 +416,32 @@
         24.9455
       ]
     ],
-    "gmapsUrl": "https://www.google.com/maps/dir/Port+of+Syros/AVALON+Luxury+Suites/Apollo+Theater+Syros/Vaporia+Ermoupoli"
+    "gmapsUrl": "https://www.google.com/maps/dir/Port+of+Syros/AVALON+Luxury+Suites/Apollo+Theater+Syros/Vaporia+Ermoupoli",
+    "seniorTag": "mayo",
+    "accommodation": "A: AVALON Luxury Suites (110 €/n, parking limitado) | B: Hermes Hotel 3★ (105 €/n, -4 €)",
+    "seniorTip": "Hermes Hotel (Opción B) sale incluso 4 € más barato que el apartamento considerando la tasa climática. Subid a Ano Syros en coche hasta la entrada alta para evitar cientos de escalones.",
+    "altLinks": [
+      {
+        "id": "alt-card-A",
+        "label": "👉 Ver Alternativa A: Añadir Sifnos (1 noche)"
+      }
+    ]
   },
   {
     "day": 5,
-    "date": "28 de Mayo de 2027",
-    "title": "Ano Syros Medieval & Yacimiento de Kastri (2800 a.C.)",
+    "date": "Viernes 28 de mayo de 2027",
+    "title": "Syros Prehistórica (Kastri) y Bahías del Sur",
     "island": "Syros",
     "islandId": "syros",
-    "summary": "Inmersión en la Edad del Bronce en las colinas de Chalandriani y tarde en el burgo medieval veneciano de Ano Syros con atardecer en Kini.",
+    "summary": "Cultura cicládica temprana del III milenio a.C. en Kastri, villas aristocráticas de Poseidonia y playas mansas del sur.",
     "itinerary": {
-      "morning": "Coche hacia el norte salvaje (9 km | 20 min) hasta Chalandriani y yacimiento cicládico amurallado de Kastri (2800 a.C.). Senderismo arqueológico con vistas al archipiélago.",
-      "afternoon": "Descenso a Ano Syros. Recorrido a pie por sus callejuelas encaladas sin coches, Catedral católica de San Jorge (siglo XIII) y Museo Markos Vamvakaris.",
-      "evening": "Traslado a la bahía de Kini (9 km | 15 min). Baño al atardecer en su playa de arena dorada y cena marinera de pescado fresco en primera línea."
+      "morning": "Opción A: Yacimiento prehistórico de Kastri y Chalandriani (2800 a.C., gratis). Opción B: Playa dorada y tranquila de Galissas + ermita de Agia Pakou.",
+      "afternoon": "Paseo señorial por las villas de Poseidonia y baños suaves en Megas Gialos o Vari. Degustación de dulces tradicionales Loukoumia.",
+      "evening": "Velada tranquila por el paseo marítimo llano de Ermoupoli."
     },
     "options": {
-      "a": "Ruta completa a pie hasta la cima amurallada de Kastri (bastiones prehistóricos).",
-      "b": "Paseo panorámico por Ano Syros y baño prolongado en la bahía protegida de Galissas o Kini.",
-      "mejora_opcional": "🌟 ALTERNATIVA A — Añadir Sifnos en lugar de 1 día de Syros: Sifnos (entre Syros y Paros en la ruta marítima) destaca por una gastronomía cicládica sin igual, alfarería milenaria y el Monasterio de Chrissopigi sobre el mar. Ruta sugerida: Mykonos ➔ Sifnos (1 noche) ➔ Paros. Esto redistribuiría las 2 noches de Syros en 1 noche Syros + 1 noche Sifnos."
+      "a": "Fortaleza prehistórica de Kastri/Chalandriani y mansiones de Poseidonia.",
+      "b": "Playas de arena fina de Galissas, Vari y Megas Gialos."
     },
     "logistics": {
       "type": "Coche",
@@ -499,23 +518,32 @@
         24.9418
       ]
     ],
-    "gmapsUrl": "https://www.google.com/maps/dir/Ermoupoli/Chalandriani+Syros/Ano+Syros/Kini+Beach"
+    "gmapsUrl": "https://www.google.com/maps/dir/Ermoupoli/Chalandriani+Syros/Ano+Syros/Kini+Beach",
+    "seniorTag": "mayo",
+    "accommodation": "A: AVALON Luxury Suites | B: Hermes Hotel 3★",
+    "seniorTip": "El sendero a Kastri y Chalandriani es pedregoso y con desnivel; id sin prisas con agua y calzado firme (o limitadlo al mirador si preferís descanso).",
+    "altLinks": [
+      {
+        "id": "alt-card-A",
+        "label": "👉 Ver Alternativa A: Conexión con Sifnos"
+      }
+    ]
   },
   {
     "day": 6,
-    "date": "29 de Mayo de 2027",
-    "title": "Ferry Syros ➔ Paros, Ekatontapiliani, Puerto de Naoussa & Kolymbithres",
+    "date": "Sábado 29 de mayo de 2027",
+    "title": "Syros → Paros – Basílica Ekatontapiliani y Naoussa",
     "island": "Paros",
     "islandId": "paros",
-    "summary": "Travesía marítima a Paros. Visita a la magna basílica paleocristiana de las Cien Puertas, esculturas de granito en Kolymbithres y estancia en Naoussa.",
+    "summary": "Ferry estable Blue Star a Parikia, basílica paleocristiana del s. IV, mármoles clásicos y noche marinera en Naoussa.",
     "itinerary": {
-      "morning": "Check-out en AVALON Suites. Devolución de coche en el puerto de Ermoupoli. 11:45 Ferry Blue Star / SeaJets a Paros (50 min - 1h 15m).",
-      "afternoon": "12:50 Llegada a Parikia. Recogida de coche Enterprise en el muelle. Visita a la Basílica de Panagia Ekatontapiliani (siglo IV, baptisterio paleocristiano intacto) y Museo Arqueológico (Niké de Paros).",
-      "evening": "Traslado (10 km | 15 min) a Naoussa. Check-in en Zoumis Residence. Baño en la cercana playa geológica de Kolymbithres y cena marinera junto a la fortaleza veneciana de Naoussa."
+      "morning": "Devolución coche en Syros. Ferry Blue Star Ferries (1h 05–15m, ~36 € los 2). Recogida coche Cat. B en Parikia (Avis, 3 días reales — ¡confirmar permiso ferry a Antíparos!).",
+      "afternoon": "En Parikia antes de ir a Naoussa: Basílica Panagia Ekatontapiliani (iglesia gratis; museo ~3 € / 2 €) y Museo Arqueológico de Paros (abierto sábado 08:30–15:30 h; 5 € / 2,50 € mayo).",
+      "evening": "Traslado a Naoussa (10,2 km). Baño opcional en Kolymbithres al final de la tarde y paseo llano por el puerto veneciano."
     },
     "options": {
-      "a": "Visita pausada al Museo Arqueológico de Paros y baptisterio paleocristiano de Ekatontapiliani.",
-      "b": "Tarde de relax y baño en las peculiares calas de granito pulido de Kolymbithres."
+      "a": "Ekatontapiliani y Museo Arqueológico de Paros (Nike y Marmor Parium).",
+      "b": "Rocas esculpidas de granito en la playa de Kolymbithres."
     },
     "logistics": {
       "type": "Ferry + Coche",
@@ -601,23 +629,27 @@
         25.2415
       ]
     ],
-    "gmapsUrl": "https://www.google.com/maps/dir/Parikia+Port/Panagia+Ekatontapiliani/Kolymbithres+Beach/Naoussa+Paros"
+    "gmapsUrl": "https://www.google.com/maps/dir/Parikia+Port/Panagia+Ekatontapiliani/Kolymbithres+Beach/Naoussa+Paros",
+    "seniorTag": "mayo",
+    "accommodation": "A: Zoumis Residence (155 €/n, parking+piscina) | B: Kalypso Hotel 3★ (165 €/n, desay. incl.)",
+    "seniorTip": "Zoumis Residence ronda realmente ~155 €/n (no 85 € como v1). Con desayuno incluido, Kalypso Hotel frente al mar prácticamente compensa los +39 € en 3 noches.",
+    "altLinks": []
   },
   {
     "day": 7,
-    "date": "30 de Mayo de 2027",
-    "title": "Excursión Completa a Antíparos: Gran Cueva Milenaria, Kastro & Calas Vírgenes",
+    "date": "Domingo 30 de mayo de 2027",
+    "title": "Antíparos al Completo – Gran Cueva, Kastro y Calas",
     "island": "Antíparos & Paros",
     "islandId": "paros",
-    "summary": "Jornada completa y sin prisas en Antíparos cruzando con el coche en transbordador. Descenso a la fascinante cueva kárstica, almuerzo marinero en Chora y relax en las calas de Soros o Despotiko.",
+    "summary": "Excursión íntegra a Antíparos: ferry municipal de 7 min, Cueva de San Juan (10:00–16:00 h, 6 €), Kastro veneciano y aguas turquesas.",
     "itinerary": {
-      "morning": "Coche de Naoussa al embarcadero de Pounda (14 km | 20 min). Transbordador local (7 min) con el coche a Antíparos. Carretera hacia el sur (9 km | 12 min) hasta la Gran Cueva de Antíparos: descenso pausado a la cavidad de 85 m (411 escalones) contemplando la estalagmita más antigua de Europa.",
-      "afternoon": "Ascenso tranquilo y ruta al Kastro fortificado de Chora Antíparos (siglo XV). Almuerzo marinero de pulpo al sol en el paseo de Chora. Tiempo para cruzar en barca desde Agios Georgios al yacimiento sagrado de Apolo en Despotiko o relajarse en la protegida playa de Soros.",
-      "evening": "18:00 Transbordador de regreso a Pounda (Paros). Regreso descansado a Naoussa para cenar en sus callejones encalados."
+      "morning": "Coche a Pounta (14 km | 20 min) y ferry local municipal a Antíparos (7 min, pago a bordo ~1,50 €/pax + 7,30 €/coche cada sentido ≈ 20,60 € I/V). Gran Cueva de Antíparos (10:00–16:00 h, última entrada 15:30 h; 6 €/pax incl. Museo Folclórico, sin dto. sénior listado).",
+      "afternoon": "Kastro veneciano de 1440 en Chora (llano, gratis). Baño y comida de pescado en Soros o Agios Georgios frente al islote arqueológico de Despotiko.",
+      "evening": "Regreso en ferry municipal a Pounta y velada tranquila en Naoussa."
     },
     "options": {
-      "a": "Excursión en barca tradicional desde Agios Georgios al yacimiento arcaico de Despotiko.",
-      "b": "Tarde completa de baño, sol y relax en la extensa y tranquila playa de arena de Soros."
+      "a": "Gran Cueva de Antíparos (411 escalones), Kastro y vistas a Despotiko.",
+      "b": "Si evitáis los 411 escalones: Kastro, Chora, barca suave a Despotiko y playa de Soros."
     },
     "logistics": {
       "type": "Ferry local con coche + Coche",
@@ -711,23 +743,27 @@
         25.2345
       ]
     ],
-    "gmapsUrl": "https://www.google.com/maps/dir/Naoussa/Pounta+Paros/Cave+of+Antiparos/Soros+Beach+Antiparos"
+    "gmapsUrl": "https://www.google.com/maps/dir/Naoussa/Pounta+Paros/Cave+of+Antiparos/Soros+Beach+Antiparos",
+    "seniorTag": "mayo",
+    "accommodation": "A: Zoumis Residence | B: Kalypso Hotel 3★",
+    "seniorTip": "⚠️ Confirmad que Avis permite embarcar el coche en Pounta–Antíparos (si no, aparcad gratis en Pounta y cruzad a pie por 6 € I/V). La Cueva tiene 411 escalones húmedos: bajad despacio, no recomendada con problemas cardíacos o de rodilla.",
+    "altLinks": []
   },
   {
     "day": 8,
-    "date": "31 de Mayo de 2027",
-    "title": "Paros Auténtica: Pueblo Señorial de Lefkes, Canteras de Mármol de Marathi & Playas del Este",
+    "date": "Lunes 31 de mayo de 2027",
+    "title": "Paros Tradicional – Lefkes, Canteras de Marathi y Playas",
     "island": "Paros",
     "islandId": "paros",
-    "summary": "El día dorado de Paros: callejones de mármol y buganvillas en el pueblo de montaña de Lefkes, las históricas galerías subterráneas de mármol de Marathi y relax en las playas orientales de Santa Maria o Piso Livadi.",
+    "summary": "Pueblo de montaña de Lefkes, tramo inicial de la Senda Bizantina, canteras del mármol pario y playas de arena fina.",
     "itinerary": {
-      "morning": "Coche hacia el corazón verde de Paros (11 km | 18 min) hasta el pintoresco pueblo de montaña de Lefkes. Paseo por su plaza de mármol, Iglesia neoclásica de Agia Triada y tramo inicial del Sendero Bizantino del siglo X entre olivares centenarios.",
-      "afternoon": "Coche al valle de Marathi (6 km | 10 min) para explorar las legendarias Canteras Antiguas de Mármol Licnites, donde los maestros escultores de la Antigüedad extrajeron el mármol más translúcido para esculpir la Venus de Milo y la Victoria de Samotracia.",
-      "evening": "Ruta hacia la costa oriental (8 km | 12 min): baño, lectura y relax en la protegida bahía de Santa Maria o en el ambiente marinero de Piso Livadi. Regreso a Naoussa para la última cena paria."
+      "morning": "Pueblo de Lefkes (10 km | 16 min, iglesia Agia Triada), paseo panorámico suave por el inicio de la Senda Bizantina y exterior de las antiguas Canteras de Mármol de Marathi (gratis).",
+      "afternoon": "Opción A: Extensa playa de arena fina de Santa Maria. Opción B: Puerto tranquilo de Piso Livadi y bahía de Molos.",
+      "evening": "Última cena en Naoussa (pescado gouna a la brasa)."
     },
     "options": {
-      "a": "Caminata arqueológica pausada por las canteras de Marathi y recorrido etnográfico por Lefkes.",
-      "b": "Tarde prolongada de sol, lectura y baño tranquilo en la ensenada dorada de Santa Maria o Golden Beach."
+      "a": "Canteras de Marathi y comienzo de la Senda Bizantina en Lefkes.",
+      "b": "Almuerzo marinero en Piso Livadi y tarde de playa en Santa Maria o Molos."
     },
     "logistics": {
       "type": "Coche",
@@ -813,23 +849,27 @@
         25.2345
       ]
     ],
-    "gmapsUrl": "https://www.google.com/maps/dir/Naoussa/Lefkes/Marathi+Marble+Quarries/Santa+Maria+Beach+Paros"
+    "gmapsUrl": "https://www.google.com/maps/dir/Naoussa/Lefkes/Marathi+Marble+Quarries/Santa+Maria+Beach+Paros",
+    "seniorTag": "mayo",
+    "accommodation": "A: Zoumis Residence | B: Kalypso Hotel 3★",
+    "seniorTip": "Último día con descuento 50% UE 65+ en sitios estatales (desde mañana 1 de junio aplica tarifa general). No entréis al interior oscuro de las canteras de Marathi sin guía.",
+    "altLinks": []
   },
   {
     "day": 9,
-    "date": "1 de Junio de 2027",
-    "title": "Ferry Paros ➔ Naxos, Portara de Apolo & Playa San Jorge",
+    "date": "Martes 1 de junio de 2027",
+    "title": "Paros → Naxos – La Portara de Apolo y el Kastro",
     "island": "Naxos",
     "islandId": "naxos",
-    "summary": "Salto marítimo a Naxos. Devolución de coche en Paros y recogida en Naxos. Monumental Portara de Apolo y relax en la playa de Agios Georgios.",
+    "summary": "Cruce corto en Blue Star a Naxos, llegada a Agios Georgios y atardecer mítico bajo el dintel de la Portara.",
     "itinerary": {
-      "morning": "Devolución de coche en Parikia. 12:00 Ferry Blue Star a Naxos (40-45 min). Navegación panorámica entre ambas islas hermanas.",
-      "afternoon": "12:45 Llegada a Naxos Chora. Recogida de coche en el puerto. 3 min al Galazia Apartments. Almuerzo tradicional en el paseo marítimo.",
-      "evening": "Paseo hacia el islote de Palatia para contemplar la monumental Portara de Apolo (530 a.C.). Atardecer mágico a través del marco de mármol. Cena de carne asada naxiota."
+      "morning": "Devolución coche Parikia. Ferry Blue Star Ferries (45–50 min, ~36 € los 2). Recogida coche Cat. B en Naxos Chora (Avis/Enterprise).",
+      "afternoon": "Opción A: La Portara (530 a.C., gratis, acceso llano con posible viento lateral) y callejuelas del Kastro veneciano (gratis). Opción B: Playa de Agios Prokopios (5,5 km).",
+      "evening": "Atardecer dorado encuadrado exactamente en la Portara y cena en el paseo marítimo."
     },
     "options": {
-      "a": "Subida al Kastro veneciano y visita al Museo Arqueológico (ídolos cicládicos).",
-      "b": "Tarde de descanso y baño en las aguas cristalinas y someras de Agios Georgios."
+      "a": "Portara de Apolo y ciudadela alta del Kastro veneciano.",
+      "b": "Playa de arena fina y aguas turquesas de Agios Prokopios."
     },
     "logistics": {
       "type": "Ferry + Coche",
@@ -911,23 +951,27 @@
         25.3722
       ]
     ],
-    "gmapsUrl": "https://www.google.com/maps/dir/Naxos+Port/Galazia+Apartments/Naxos+Castle/Portara"
+    "gmapsUrl": "https://www.google.com/maps/dir/Naxos+Port/Galazia+Apartments/Naxos+Castle/Portara",
+    "seniorTag": "junio",
+    "accommodation": "A: Galazia Boutique Apts (115 €/n, parking público cercano) | B: Galaxy Hotel 3★ (130 €/n, parking privado + desay.)",
+    "seniorTip": "Desde hoy (1 de junio) ya NO aplica el descuento 50% UE 65+ en monumentos estatales. El Museo Arq. de Naxos en el Kastro está en reforma; su exposición temporal (Saint Ursula, GRATIS) cierra los martes — visitadla mañana.",
+    "altLinks": []
   },
   {
     "day": 10,
-    "date": "2 de Junio de 2027",
-    "title": "Templo Arcaico de Deméter en Sangri, Valle de Tragea & Dunas de Plaka",
+    "date": "Miércoles 2 de junio de 2027",
+    "title": "Naxos – Templo de Deméter, Halki, Panagia Drosiani y Plaka",
     "island": "Naxos",
     "islandId": "naxos",
-    "summary": "Ruta arqueológica por el fértil interior: santuario jónico de Deméter, destilería histórica de Kitron en Chalkio, basílica paleocristiana de Panagia Drosiani y tarde de relax en los arenales de Plaka.",
+    "summary": "Joya arcaica precursora del Partenón, el fértil valle de Tragea con el licor Kitron, frescos del s. VI y las dunas de Plaka.",
     "itinerary": {
-      "morning": "Coche al interior (11 km | 18 min) hacia el Valle de Gyroulas. Visita al Templo de Deméter en Sangri (530 a.C.) y su museo arqueológico de sitio. Continuación hacia Chalkio (antigua capital con destilería tradicional Vallindras de 1896) y visita a la milenaria iglesia bizantina de Panagia Drosiani (siglo VI d.C., con frescos paleocristianos intactos).",
-      "afternoon": "Almuerzo tradicional en la plaza sombreada de Chalkio. Descenso relajado hacia la costa suroeste (16 km | 24 min) hasta la kilométrica playa virgen de Plaka.",
-      "evening": "Tarde y atardecer de baño sosegado en las aguas cristalinas y llanas de Plaka entre dunas de arena dorada y juncales marinos. Cena en taberna marinera a pie de playa."
+      "morning": "Templo de Deméter en Sangri/Gyroulas (miércoles abierto 08:30–15:30 h; 5 €/pax efectivo). Valle de Tragea: Halki (destilería Kitron Vallindras) e iglesia bizantina Panagia Drosiani (s. VI, gratis/donativo, 10:00–17:00 h).",
+      "afternoon": "Dunas blancas infinitas de Plaka o Agia Anna para baño llano y descanso.",
+      "evening": "Regreso a Chora y paseo tranquilo por la playa de Agios Georgios."
     },
     "options": {
-      "a": "Visita cultural detallada a Panagia Drosiani y paseo por el sendero bizantino de olivos entre Chalkio y Moni.",
-      "b": "Tarde prolongada de lectura, descanso y baño en las dunas protegidas de Plaka."
+      "a": "Templo de Deméter, Halki, Panagia Drosiani y exp. temporal Museo Arq. (Saint Ursula, gratis).",
+      "b": "Tarde larga de baño en las dunas vírgenes de Plaka."
     },
     "logistics": {
       "type": "Coche",
@@ -1017,23 +1061,27 @@
         25.3742
       ]
     ],
-    "gmapsUrl": "https://www.google.com/maps/dir/Naxos+Chora/Temple+of+Demeter+Sangri/Chalkio/Panagia+Drosiani/Plaka+Beach"
+    "gmapsUrl": "https://www.google.com/maps/dir/Naxos+Chora/Temple+of+Demeter+Sangri/Chalkio/Panagia+Drosiani/Plaka+Beach",
+    "seniorTag": "junio",
+    "accommodation": "A: Galazia Boutique Apts | B: Galaxy Hotel 3★",
+    "seniorTip": "Llevad EFECTIVO (5 €/pax) para el Templo de Deméter: a menudo falla el datáfono. Exposición temporal gratuita del Museo Arq. de Naxos (Saint Ursula) abierta hoy 09:00–14:00 h.",
+    "altLinks": []
   },
   {
     "day": 11,
-    "date": "3 de Junio de 2027",
-    "title": "El Corazón de Mármol de Apeiranthos, Kouros Gigantes & Calas de Aliko",
+    "date": "Jueves 3 de junio de 2027",
+    "title": "Naxos Profunda – Kouros, Apeiranthos y Calas de Aliko",
     "island": "Naxos",
     "islandId": "naxos",
-    "summary": "Jornada inolvidable por las altas cumbres y las canteras arcaicas de Naxos: el Kouros de Melanes en su olivar, el pueblo blanco de Apeiranthos, el Kouros colosal de Apollonas y descanso en el bosque de cedros de Aliko.",
+    "summary": "Gigantes arcaicos de mármol inacabados, el pueblo blanco de mármol de Apeiranthos y el bosque costero de cedros de Aliko.",
     "itinerary": {
-      "morning": "Coche hacia Melanes (11 km | 18 min) para admirar el Kouros de Flerio (6,4 m) descansando en un umbrío olivar milenario. Subida panorámica por la ladera oriental hacia Apeiranthos (18 km | 30 min): el célebre pueblo de mármol con calles empedradas, torres venecianas y museos tradicionales.",
-      "afternoon": "Descenso hacia la cantera norte en la bahía de Apollonas (18 km | 28 min) para contemplar el colosal Kouros de Apollonas (10,7 m de mármol y 80 toneladas yacente in situ desde el s. VI a.C.). Almuerzo marinero frente al mar.",
-      "evening": "Regreso hacia el sur (38 km | 50 min) hasta el paraje natural protegido de la Península de Aliko: dunas vírgenes, bosque de cedros marítimos y baño en la solitaria Hawaii Beach. Cena con queso Graviera y delicias locales en Chora."
+      "morning": "Kouros de Melanes/Flerio (6 m, gratis, sombra de frutales), pueblo de mármol de Apeiranthos y Kouros colosal de Apollonas (10,7 m, gratis).",
+      "afternoon": "Península natural protegida de Aliko (bosque de cedros y cala Hawaii Beach).",
+      "evening": "Regreso a Chora por la cornisa costera."
     },
     "options": {
-      "a": "Ruta cultural completa explorando los callejones de mármol de Apeiranthos y la cantera de Apollonas.",
-      "b": "Tarde entera de relax y baño en las aguas turquesas del bosque de cedros de Aliko (Hawaii Beach)."
+      "a": "Ruta arqueológica de los dos Kouros y museos etnográficos de Apeiranthos.",
+      "b": "Tarde tranquila de baño en las calas de Aliko."
     },
     "logistics": {
       "type": "Coche",
@@ -1124,23 +1172,27 @@
         25.3742
       ]
     ],
-    "gmapsUrl": "https://www.google.com/maps/dir/Naxos+Chora/Kouros+of+Flerio/Apeiranthos/Kouros+of+Apollonas/Aliko+Beach/Naxos+Chora"
+    "gmapsUrl": "https://www.google.com/maps/dir/Naxos+Chora/Kouros+of+Flerio/Apeiranthos/Kouros+of+Apollonas/Aliko+Beach/Naxos+Chora",
+    "seniorTag": "junio",
+    "accommodation": "A: Galazia Boutique Apts | B: Galaxy Hotel 3★",
+    "seniorTip": "Jornada de ~98 km (la más larga en Cícladas); haced pausas agradables en Halki o Apeiranthos. En Aliko disfrutad de Hawaii Beach desde el mirador si queréis evitar escaleras.",
+    "altLinks": []
   },
   {
     "day": 12,
-    "date": "4 de Junio de 2027",
-    "title": "Ferry Naxos ➔ Milos & Paisaje Lunar de Sarakiniko",
+    "date": "Viernes 4 de junio de 2027",
+    "title": "Naxos → Milos – Plaka, Museo Arqueológico y Pollonia",
     "island": "Milos",
     "islandId": "milos",
-    "summary": "Travesía rápida a la isla geológica de Milos. Llegada al puerto de Adamas y primer chapuzón en el increíble paisaje volcánico blanco de Sarakiniko.",
+    "summary": "Travesía rápida a la isla volcánica, capital blanca de Plaka con la copia oficial de la Venus de Milo o tarde marinera en Pollonia.",
     "itinerary": {
-      "morning": "Devolución de coche en Naxos Chora. 11:30 Ferry rápido SeaJets rumbo a Milos (2h 15m - 2h 45m).",
-      "afternoon": "14:15 Llegada al puerto de Adamas. Recogida de coche Compacto Cat. B (Avance/Avis). Traslado de 3 min al Anais Milos Suites. Almuerzo ligero frente al golfo.",
-      "evening": "Coche hacia la costa norte (5 km | 8 min) hasta Sarakiniko: rocas de toba volcánica blanca modeladas por el viento y el mar simulando una superficie lunar. Baño en el fiordo."
+      "morning": "Devolución coche Naxos. Catamarán SeaJets Naxos → Milos (3h 40m–4h 00m; ~140 € los 2). Recogida coche Cat. B en Adamas (Avance máx. 75 / Avis).",
+      "afternoon": "Opción A: Plaka, Museo Arqueológico de Milos (08:30–15:30 h, cierra martes; 5 €/pax — si llegáis tarde, pasadlo a mañana) y Kastro veneciano (gratis, escaleras). Opción B: Pollonia (playa de arena con sombra de tamariscos).",
+      "evening": "Atardecer panorámico desde Plaka o cena junto al mar en Adamas."
     },
     "options": {
-      "a": "Ruta a pie por los cañones y cuevas blancas de Sarakiniko hasta el barco naufragado.",
-      "b": "Baño tranquilo en la cala protegida y contemplación relajada del mar desde la roca."
+      "a": "Capital de Plaka, Museo Arqueológico (5 €) y Kastro veneciano.",
+      "b": "Bahía relajada y sombra natural en el pueblo marinero de Pollonia."
     },
     "logistics": {
       "type": "Ferry + Coche",
@@ -1199,23 +1251,27 @@
         24.4585
       ]
     ],
-    "gmapsUrl": "https://www.google.com/maps/dir/Adamas+Port/Anais+Milos+Suites/Sarakiniko+Beach"
+    "gmapsUrl": "https://www.google.com/maps/dir/Adamas+Port/Anais+Milos+Suites/Sarakiniko+Beach",
+    "seniorTag": "junio",
+    "accommodation": "A: Anais Milos Suites (9,8/10, 145 €/n, ¡desayuno incl.!) | B: Santa Maria Village 4★ (195 €/n)",
+    "seniorTip": "La travesía SeaJets Naxos→Milos dura REALMENTE 3h 40m–4h 00m (no 2h). Sentaos en la zona central inferior si hay viento. En Milos gana claramente Anais Milos Suites (parking a 50 m, desayuno gratis y -174 € frente al hotel).",
+    "altLinks": []
   },
   {
     "day": 13,
-    "date": "5 de Junio de 2027",
-    "title": "Teatro Romano, Cuna de la Venus de Milo, Catacumbas & Klima",
+    "date": "Sábado 5 de junio de 2027",
+    "title": "Milos – Catacumbas, Teatro Romano, Klima y Sarakiniko",
     "island": "Milos",
     "islandId": "milos",
-    "summary": "Recorrido por los orígenes clásicos de Milos: catacumbas sagradas, el teatro de mármol con vistas al golfo y las casas de pescadores de Klima.",
+    "summary": "La trilogía arqueológica de Tripiti, las coloridas syrmata de Klima y el paisaje lunar volcánico de Sarakiniko al atardecer.",
     "itinerary": {
-      "morning": "Coche a Tripiti (5 km | 10 min). Visita a las Catacumbas Paleocristianas (siglo I d.C.), nicho original del hallazgo de la Venus de Milo (1820) y Teatro Romano de mármol.",
-      "afternoon": "Descenso al idílico pueblo marinero de Klima (2 km | 5 min): casas tradicionales con garaje para barcas de dos pisos y puertas de colores vivos (syrmata). Almuerzo sobre el agua.",
-      "evening": "Subida a Plaka: Museo Arqueológico con la copia oficial de la Venus enviada por el Louvre y ascenso al Kastro veneciano para admirar la puesta de sol de 360 grados."
+      "morning": "Tripiti: Teatro Romano (GRATIS), olivar del hallazgo de la Venus de Milo (gratis), Catacumbas Paleocristianas (sábado abierto 08:30–15:30 h; 10 €/pax, escalones y luz tenue) y pueblo pesquero de Klima.",
+      "afternoon": "Descanso o playa de Firiplaka. Entre 17:00 y 19:30 h: paisaje volcánico blanco lunar de Sarakiniko.",
+      "evening": "Regreso cómodo a Adamas (8 min)."
     },
     "options": {
-      "a": "Subida completa al pico del Kastro de Plaka y visita al Museo Folclórico.",
-      "b": "Tarde tranquila en la terraza de un café en Plaka disfrutando del atardecer."
+      "a": "Trilogía arqueológica de Tripiti (Teatro, Catacumbas, Venus) y Klima.",
+      "b": "Acantilados multicolores de Firiplaka y mirador de Tsigrado."
     },
     "logistics": {
       "type": "Coche",
@@ -1314,23 +1370,27 @@
         24.4485
       ]
     ],
-    "gmapsUrl": "https://www.google.com/maps/dir/Adamas/Catacombs+of+Milos/Ancient+Roman+Theatre+Milos/Klima+Milos/Plaka+Milos"
+    "gmapsUrl": "https://www.google.com/maps/dir/Adamas/Catacombs+of+Milos/Ancient+Roman+Theatre+Milos/Klima+Milos/Plaka+Milos",
+    "seniorTag": "junio",
+    "accommodation": "A: Anais Milos Suites (desay. incl.) | B: Santa Maria Village 4★",
+    "seniorTip": "Las Catacumbas subieron a 10 €/pax (junio sin dto. 65+); el Teatro Romano es GRATIS. ⚠️ No recomendamos bajar por la cuerda y escalera vertical a Tsigrado: vedla solo desde arriba. En Sarakiniko la roca blanca refleja mucho sol y resbala cerca del agua.",
+    "altLinks": []
   },
   {
     "day": 14,
-    "date": "6 de Junio de 2027",
-    "title": "Excursión en Barco a Kleftiko o Acantilados de Firiplaka",
+    "date": "Domingo 6 de junio de 2027",
+    "title": "Milos – Excursión en Barco a Kleftiko o Playas Volcánicas",
     "island": "Milos",
     "islandId": "milos",
-    "summary": "Día dedicado a las maravillas geológicas del sur de Milos: los míticos farallones y cuevas de Kleftiko por mar o las arenas volcánicas de Firiplaka.",
+    "summary": "Actividad estrella del viaje: navegación por los arcos blancos y cuevas de Kleftiko y Sykia, o ruta en coche por playas termales.",
     "itinerary": {
-      "morning": "Opción marítima: Excursión en velero/catamarán de medio día o día completo desde Adamas o Kipos hasta los arcos y cuevas de Kleftiko (antiguo refugio corsario). Baño con esnórquel.",
-      "afternoon": "Opción terrestre: Coche hacia el sur (11 km | 18 min) a la playa de Firiplaka: inmensos paredones volcánicos teñidos de rojo, ocre y blanco con aguas turquesas transparentes.",
-      "evening": "Paseo crepuscular por el animado puerto de Adamas. Cena de marisco fresco y queso picante milio (manoura) en taberna a orillas del agua."
+      "morning": "Opción A: Salida en velero/catamarán desde Adamas (09:00–18:00 h) rumbo a Kleftiko, Sykia y Kalogries (almuerzo y baño incluidos).",
+      "afternoon": "Opción B (en coche ~26 km): Playas volcánicas de Paleochori (aguas templadas submarinas), Provatas y Agia Kiriaki.",
+      "evening": "Cena relajada frente a la bahía de Adamas."
     },
     "options": {
-      "a": "Navegación completa a Kleftiko y Cueva de Sykia con baño y exploración de grutas.",
-      "b": "Día de playa en Firiplaka y Tsigrado, disfrutando de tumbonas y tranquilidad."
+      "a": "Día completo en velero/barco a Kleftiko y cueva de Sykia.",
+      "b": "Ruta terrestre pausada por las playas volcánicas del sur."
     },
     "logistics": {
       "type": "Coche (o velero opcional)",
@@ -1384,23 +1444,27 @@
         24.4435
       ]
     ],
-    "gmapsUrl": "https://www.google.com/maps/dir/Adamas/Firiplaka+Beach"
+    "gmapsUrl": "https://www.google.com/maps/dir/Adamas/Firiplaka+Beach",
+    "seniorTag": "junio",
+    "accommodation": "A: Anais Milos Suites (desay. incl.) | B: Santa Maria Village 4★",
+    "seniorTip": "Precio real velero/catamarán compartido Kleftiko: ~140–205 €/pax (280–410 € los 2, todo incl.). Opción ahorro: barco tradicional desde Adamas o Kipos (~80–100 €/pax = 160–200 € los 2). Pedid confirmación de sombra y escalera de baño cómoda.",
+    "altLinks": []
   },
   {
     "day": 15,
-    "date": "7 de Junio de 2027",
-    "title": "Vuelo Milos ➔ Atenas ➔ Kos, Castillo Neratzia & Ágora",
+    "date": "Lunes 7 de junio de 2027",
+    "title": "Vuelo Milos → Atenas → Kos – La Cuna de Hipócrates",
     "island": "Kos",
     "islandId": "kos",
-    "summary": "Conexión aérea para cruzar de las Cícladas al Dodecaneso. Devolución de coche en Milos, escala técnica ágil en Atenas y llegada a la cuna de Hipócrates.",
+    "summary": "Enlace aéreo cómodo al Dodecaneso evitando 14h de barco, recogida de coche y primer paseo histórico por Kos Town.",
     "itinerary": {
-      "morning": "08:45 Coche al Aeropuerto de Milos (MLO). Devolución de coche Avance en terminal. 10:15 Vuelo MLO ➔ 11:00 Atenas (ATH).",
-      "afternoon": "Escala cómoda en Atenas (almuerzo en terminal). 13:10 Vuelo ATH ➔ 14:05 Kos (KGS). Recogida de maletas y coche Hertz en terminal KGS.",
-      "evening": "Traslado (24 km | 26 min) al Orpheus Studios en Kos Chora. Primer paseo por el Castillo de los Caballeros de Neratzia, Ágora antigua y el milenario Árbol de Hipócrates."
+      "morning": "Devolución coche en aeropuerto MLO. Vuelo conectado Milos → Atenas → Kos (Sky Express/Olympic; 1h 30m–2h 10m escala).",
+      "afternoon": "Recogida coche Cat. B en Kos (Avis/Hertz, sin tope edad) y traslado a Kos Town (24 km | 28 min). Opción A (lunes abierto!): Casa Romana (10 €, hasta ~19:30 h), Ágora Antigua (gratis), Odeón (gratis) y Plátano de Hipócrates.",
+      "evening": "Opción B: Baño suave en Lambi o Tigaki. Cena junto al puerto."
     },
     "options": {
-      "a": "Ruta cultural por el perímetro defensivo de Neratzia y columnas corintias del Ágora.",
-      "b": "Descanso en el hotel y café bajo la sombra del plátano histórico de Hipócrates."
+      "a": "Casa Romana (10 €), Ágora Antigua y Odeón Romano en Kos Town.",
+      "b": "Playa de arena dorada de Lambi o Tigaki para descansar tras el vuelo."
     },
     "logistics": {
       "type": "2 Vuelos domésticos + Coche",
@@ -1481,24 +1545,27 @@
         27.2905
       ]
     ],
-    "gmapsUrl": "https://www.google.com/maps/dir/Kos+Airport/Orpheus+Studios+Kos/Neratzia+Castle/Tree+of+Hippocrates"
+    "gmapsUrl": "https://www.google.com/maps/dir/Kos+Airport/Orpheus+Studios+Kos/Neratzia+Castle/Tree+of+Hippocrates",
+    "seniorTag": "junio",
+    "accommodation": "A: Orpheus Studios (9,5/10, 75 €/n) | B: Maritina Hotel 3★ (90 €/n, desay. incl.)",
+    "seniorTip": "¡Optimización calendario!: Casa Romana y Castillo Neratzia CIERRAN el martes 8. Aprovechad hoy lunes por la tarde para Casa Romana (abre hasta 19:00–19:30 h en verano, 10 €) o dejadla junto a Neratzia para el miércoles 9.",
+    "altLinks": []
   },
   {
     "day": 16,
-    "date": "8 de Junio de 2027",
-    "title": "Asklepieion de Hipócrates, Casa Romana & Termas de Bros",
+    "date": "Martes 8 de junio de 2027",
+    "title": "Kos – Asklepieion de Hipócrates y Aguas Termales",
     "island": "Kos",
     "islandId": "kos",
-    "summary": "La cumbre médica de la Antigüedad: el gran Asklepieion entre cipreses, la domus imperial romana y un baño termal en las pozas calientes de Bros.",
+    "summary": "El gran santuario médico clásico de tres terrazas entre cipreses y tarde termal en Therma Beach o dunas de Marmari.",
     "itinerary": {
-      "morning": "Coche (4 km | 8 min) hacia las colinas de Platani. Visita al monumental Asklepieion de Kos (siglo IV a.C.): terrazas dóricas y jónicas, templo de Asclepio y vistas al estrecho de Bodrum.",
-      "afternoon": "Regreso a Kos Chora. Visita a la suntuosa Casa Romana (siglo III d.C.) con sus 36 habitaciones, mosaicos marinos y el cercano Odeón Romano.",
-      "evening": "Coche hacia el sureste (12 km | 18 min) hasta las Termas Naturales de Bros (Empros Thermi): piscina marina semicircular donde manan aguas volcánicas sulfuradas a 45°C. Baño terapéutico."
+      "morning": "Opción A: Asklepieion de Hipócrates (8–15 €, presupuesto prudente 15 €; preguntar por bono 3 días Asklepieion + Casa Romana + Museo). Opción B: Dunas de Marmari.",
+      "afternoon": "Opción A: Paseo tranquilo por la Marina de Kos Town. Opción B: Therma Beach (piscina marina termal natural a 40–45 °C; no prolongar baños muy calientes si hay tensión baja).",
+      "evening": "Velada relajada junto al puerto antiguo."
     },
     "options": {
-      "a": "Subida al pueblo de montaña de Zia para ver el atardecer sobre las islas de Kalymnos y Pserimos.",
-      "b": "Baño relajante y prolongado en las termas marinas calientes de Bros.",
-      "mejora_opcional": "🌟 ALTERNATIVA D — Cos Antiguo & Excursión a Nisyros (Volcán activo): Ferry diario Kos (Kardamena) ↔ Mandraki (Nisyros) en 30-40 minutos (~20 €/persona ida y vuelta). Nisyros alberga el volcán activo Stefanos: es posible descender a pie al interior del cráter (260 m de diámetro, fumarolas activas y emanaciones de azufre). Experiencia geológica de primer orden equiparable a Sarakiniko en Milos. Combinable con el burgo medieval de Mandraki."
+      "a": "Santuario del Asklepieion entre bosques de cipreses.",
+      "b": "Dunas de Marmari y manantial termal marino de Therma Beach."
     },
     "logistics": {
       "type": "Coche",
@@ -1583,24 +1650,32 @@
         27.2882
       ]
     ],
-    "gmapsUrl": "https://www.google.com/maps/dir/Kos+Town/Asklepieion+Kos/Roman+Odeon+of+Kos/Therma+Beach"
+    "gmapsUrl": "https://www.google.com/maps/dir/Kos+Town/Asklepieion+Kos/Roman+Odeon+of+Kos/Therma+Beach",
+    "seniorTag": "junio",
+    "accommodation": "A: Orpheus Studios | B: Maritina Hotel 3★",
+    "seniorTip": "✅ El Asklepieion SÍ abre los martes en verano (08:00–20:00 h). ❌ Casa Romana y Neratzia están cerrados hoy (movidos al Lun 7 / Mié 9). Preguntad por el bono 3 días de 15 € en taquilla. En Therma Beach llevad escarpines (acceso inclinado 600 m).",
+    "altLinks": [
+      {
+        "id": "alt-card-D",
+        "label": "👉 Ver Alternativa D: Volcán activo de Nisyros (cráter Stefanos)"
+      }
+    ]
   },
   {
     "day": 17,
-    "date": "9 de Junio de 2027",
-    "title": "Fortaleza Paleo Pyli, Basílica Agios Stefanos & Bahía de Kefalos",
+    "date": "Miércoles 9 de junio de 2027",
+    "title": "Kos – Neratzia, Paleo Pyli, Agios Stefanos y Atardecer en Zia",
     "island": "Kos",
     "islandId": "kos",
-    "summary": "Exploración de la Kos medieval y meridional: ruinas bizantinas entre montañas y la basílica al borde del agua frente al islote de Kastri en Kefalos.",
+    "summary": "Fortaleza hospitalaria, ciudadela bizantina en roca, columnas paleocristianas junto a la arena en Kefalos y cena con vistas en Zia.",
     "itinerary": {
-      "morning": "Coche al centro montañoso (16 km | 22 min) hacia Paleo Pyli: burgo bizantino medieval encaramado a 300 m con vistas panorámicas al Egeo.",
-      "afternoon": "Ruta al extremo sur (25 km | 30 min) hacia la Bahía de Kefalos. Visita a los mosaicos y columnas de la Basílica Paleocristiana de Agios Stefanos (siglo V) a orillas de la arena.",
-      "evening": "Baño en la playa de Agios Stefanos contemplando el islote fotogénico de Kastri. Posibilidad de nadar hasta la ermita del islote. Regreso a Chora y cena."
+      "morning": "08:30 h: Castillo de Neratzia (5 €) / Casa Romana (10 €) si quedaron pendientes. Luego Opción A: Paleo Pyli (gratis) o Opción B: Basílica y playa de Agios Stefanos en Kefalos (llano, gratis).",
+      "afternoon": "Relax en Paradise Beach o paseo por la costa de Kefalos.",
+      "evening": "Pueblo de montaña de Zia (Monte Dikaios) para cenar contemplando la puesta de sol sobre el Egeo."
     },
     "options": {
-      "a": "Caminata arqueológica completa por las tres fortalezas y ermitas de Paleo Pyli.",
-      "b": "Tarde completa de baño y descanso con tumbonas en la playa de Agios Stefanos o Paradise Beach.",
-      "mejora_opcional": "🌟 ALTERNATIVA B — Excursión a Bodrum (Turquía) desde Kos: Ferry diario Kos ↔ Bodrum en 35 minutos (15-20 €/persona). Bodrum acoge el Mausoleo de Halicarnaso (una de las 7 Maravillas del Mundo Antiguo) y el Museo de Arqueología Submarina en el Castillo de San Pedro con barcos fenicios de la Edad del Bronce. Excursión idónea para el objetivo arqueológico del viaje. ⚠️ Requiere pasaporte en vigor (el DNI español no es válido para entrar en Turquía)."
+      "a": "Castillo de Neratzia, Paleo Pyli y pueblo tradicional de Zia.",
+      "b": "Playa de Agios Stefanos (basílica sobre la arena) y Paradise Beach."
     },
     "logistics": {
       "type": "Coche",
@@ -1672,23 +1747,32 @@
         27.2882
       ]
     ],
-    "gmapsUrl": "https://www.google.com/maps/dir/Kos+Town/Palaio+Pyli/Agios+Stefanos+Beach+Kos"
+    "gmapsUrl": "https://www.google.com/maps/dir/Kos+Town/Palaio+Pyli/Agios+Stefanos+Beach+Kos",
+    "seniorTag": "junio",
+    "accommodation": "A: Orpheus Studios | B: Maritina Hotel 3★",
+    "seniorTip": "Si os quedó pendiente, entrad a primera hora (08:30 h) al Castillo de Neratzia (5 €, miércoles abierto) y/o Casa Romana (10 €). La subida a Paleo Pyli es pedregosa (opcional solo mirador). Reservad mesa pronto en Zia.",
+    "altLinks": [
+      {
+        "id": "alt-card-B",
+        "label": "👉 Ver Alternativa B: Excursión a Bodrum (Turquía, requiere pasaporte)"
+      }
+    ]
   },
   {
     "day": 18,
-    "date": "10 de Junio de 2027",
-    "title": "Ferry Kos ➔ Rodas, Murallas UNESCO & Palacio del Gran Maestre",
+    "date": "Jueves 10 de junio de 2027",
+    "title": "Kos → Rodas – Ciudad Medieval UNESCO y Palacio del Gran Maestre",
     "island": "Rodas",
     "islandId": "rodas",
-    "summary": "Travesía en catamarán rápido a la capital de los Caballeros de San Juan. Devolución de coche en Kos, llegada al puerto de Rodas y entrada al burgo medieval.",
+    "summary": "Catamarán a Rodas, entrada en la mayor ciudadela medieval habitada de Europa (UNESCO) o tarde termal art-déco en Kallithea.",
     "itinerary": {
-      "morning": "Devolución de coche Hertz en el Puerto Central de Kos. 10:15 Catamarán rápido Dodekanisos Seaways (o ferry Blue Star) a Rodas (2h 00m - 3h 15m).",
-      "afternoon": "12:30 Llegada al Puerto de Rodas (Mandraki / Akantia). Recogida de coche Enterprise. Traslado a pie/coche (1 km) al Old Town Nest Apartments junto a la muralla medieval. Check-in.",
-      "evening": "Primer paseo por la fascinante Ciudad Medieval amurallada (UNESCO): Calle de los Caballeros de sillería gótica pura y Palacio del Gran Maestre. Cena bajo arcos góticos."
+      "morning": "Devolución coche en Puerto de Kos. Ferry Dodekanisos (2h 05–20m, ~90 € los 2; senior solo 75+) o Blue Star + Seasmiles (3–4h, ~40–60 € los 2). Recogida coche Cat. B en Rodas (Enterprise/Avis, 4 días).",
+      "afternoon": "Opción A: Calle de los Caballeros, Palacio del Gran Maestre (20 €/pax, diario 08:00–20:00 h) y Museo Arqueológico (10 €/pax, diario 08:00–20:00 h). Opción B: Termas de Kallithea Springs (5 €/pax).",
+      "evening": "Paseo llano por el puerto histórico de Mandraki."
     },
     "options": {
-      "a": "Visita interior completa a las salas y mosaicos helenísticos del Palacio del Gran Maestre.",
-      "b": "Paseo al atardecer por los muelles de Mandraki admirando los ciervos de bronce y el Fuerte San Nicolás."
+      "a": "Ciudad Medieval UNESCO, Palacio del Gran Maestre (20 €) y Museo Arqueológico (10 €).",
+      "b": "Pabellones art-déco de 1929 y cala protegida en Kallithea Springs (5 €)."
     },
     "logistics": {
       "type": "Ferry catamarán + Coche",
@@ -1777,23 +1861,32 @@
         28.2238
       ]
     ],
-    "gmapsUrl": "https://www.google.com/maps/dir/Rhodes+Tourist+Port/Old+Town+Nest/Palace+of+the+Grand+Master+of+the+Knights+of+Rhodes/Mandraki+Port"
+    "gmapsUrl": "https://www.google.com/maps/dir/Rhodes+Tourist+Port/Old+Town+Nest/Palace+of+the+Grand+Master+of+the+Knights+of+Rhodes/Mandraki+Port",
+    "seniorTag": "junio",
+    "accommodation": "A: Old Town Nest (110 €/n, sin parking, posibles escaleras) | B (RECOM.): Semiramis City Hotel 4★ (105 €/n, +12 € total con ascensor, parking y desay.)",
+    "seniorTip": "En Rodas valorad seriamente Semiramis City Hotel (Opción B): por solo +12 € en 4 noches tenéis ascensor, parking gratis y desayuno buffet (~60–80 € ahorro real). En Rodas ya NO existe el ticket combinado antiguo.",
+    "altLinks": [
+      {
+        "id": "alt-card-E",
+        "label": "👉 Ver Alternativa E: Kallithea + Siete Manantiales (Epta Piges)"
+      }
+    ]
   },
   {
     "day": 19,
-    "date": "11 de Junio de 2027",
-    "title": "Acrópolis de Lindos, Templo de Atenea & Bahía San Pablo",
+    "date": "Viernes 11 de junio de 2027",
+    "title": "Rodas – Acrópolis de Lindos y Bahía de San Pablo",
     "island": "Rodas",
     "islandId": "rodas",
-    "summary": "La postal definitiva del Dodecaneso: la acrópolis fortificada sobre el peñón de 116 m de Lindos y un baño en la piscina natural de San Pablo.",
+    "summary": "La cumbre clásica de Atenea Lindia suspendida sobre el Egeo y descanso en la fotogénica Bahía de San Pablo.",
     "itinerary": {
-      "morning": "Salida temprana (08:00) en coche hacia el sur (48 km | 45 min) para visitar la Acrópolis de Lindos antes de las horas de máximo calor. Templo de Atenea Lindia (siglo IV a.C.) y stoa monumental con vistas al mar.",
-      "afternoon": "Paseo por las callejuelas encaladas de Lindos con suelos de guijarros (chochlakia). Descenso a la Bahía de San Pablo (St. Paul's Bay), una piscina natural circular casi cerrada por rocas. Almuerzo marinero y baño.",
-      "evening": "Regreso a Rodas (48 km | 45 min). Paseo por el Foso de las Murallas medievales de Rodas al caer la tarde. Cena en taberna de la judería antigua."
+      "morning": "Carretera nacional este (48 km | 50 min). Acrópolis de Lindos (20 €/pax, diario 08:00–20:00 h). Templo Dórico de Atenea Lindia y Stoa helenística.",
+      "afternoon": "Opción A: Casas de capitanes y callejones blancos de Lindos. Opción B: Baño en Bahía de San Pablo (St. Paul) o playa de arena de Lindos.",
+      "evening": "Regreso a Rodas ciudad (49 km | 52 min)."
     },
     "options": {
-      "a": "Subida a pie a la cima de la Acrópolis de Lindos y visita al relieve del barco de guerra esculpido en la roca.",
-      "b": "Tarde entera de baño, esnórquel y relax en las aguas mansas de St. Paul's Bay."
+      "a": "Acrópolis de Lindos y arquitectura señorial tradicional del pueblo.",
+      "b": "Mañana/tarde tranquila de baño en Bahía de San Pablo."
     },
     "logistics": {
       "type": "Coche",
@@ -1860,24 +1953,27 @@
         28.2255
       ]
     ],
-    "gmapsUrl": "https://www.google.com/maps/dir/Rhodes+Old+Town/Lindos+Acropolis/St+Paul's+Bay+Lindos"
+    "gmapsUrl": "https://www.google.com/maps/dir/Rhodes+Old+Town/Lindos+Acropolis/St+Paul's+Bay+Lindos",
+    "seniorTag": "junio",
+    "accommodation": "A: Old Town Nest | B (RECOM.): Semiramis City Hotel 4★",
+    "seniorTip": "⚠️ Llegad a Lindos a las 08:00–08:30 h para evitar calor y cruceros. Subida de +116 m por escaleras de piedra pulida muy resbaladiza: calzado antideslizante obligatorio. No recomendamos subir en burro.",
+    "altLinks": []
   },
   {
     "day": 20,
-    "date": "12 de Junio de 2027",
-    "title": "Antigua Kamiros (La Pompeya Griega), Filerimos & Bahía Anthony Quinn",
+    "date": "Sábado 12 de junio de 2027",
+    "title": "Rodas – Antigua Kamiros, Filerimos y Bahía de Anthony Quinn",
     "island": "Rodas",
     "islandId": "rodas",
-    "summary": "Viaje a la Antigüedad Clásica en la costa occidental con el urbanismo intacto de Kamiros, el monasterio de Filerimos entre pavos reales y la cala verde esmeralda de Anthony Quinn (o Termas de Kallithea).",
+    "summary": "La ciudad helenística intacta de Kamiros, el santuario entre cipreses de Filerimos y las aguas esmeralda de la costa este.",
     "itinerary": {
-      "morning": "Coche hacia la costa oeste (33 km | 35 min) hasta el yacimiento de la Antigua Kamiros: trazado urbano helenístico completo, ágora, acrópolis y casas sin edificaciones modernas superpuestas. Almuerzo marinero en Kamiros Skala.",
-      "afternoon": "Subida hacia el Monte Filerimos (22 km | 25 min): Acrópolis de Yáliso, monasterio gótico y camino del Gólgota flanqueado por cipreses. Traslado a la costa este (17 km | 22 min) a la paradisíaca Bahía Anthony Quinn (o Termas de Kallithea) para disfrutar de un baño en aguas esmeralda.",
-      "evening": "Regreso a Rodas (14 km | 18 min). Visita al Museo Arqueológico en el Gran Hospital de los Caballeros (1440) para admirar la Afrodita de Rodas y atardecer en el Monte Smith (Templo de Apolo y Estadio)."
+      "morning": "Opción A: Antigua Kamiros (10 €/pax, verano 08:00–20:00 h). Opción B: Playa arenosa de Tsambika.",
+      "afternoon": "Opción A: Monte Filerimos (10 €/pax, verano 08:00–20:00 h). Opción B: Bahía de Anthony Quinn.",
+      "evening": "Cena en el barrio de La Judería dentro de la Ciudad Medieval."
     },
     "options": {
-      "a": "Itinerario arqueológico detallado por Kamiros y visita completa al Hospital de los Caballeros.",
-      "b": "Tarde relajada de baño y descanso en la cala esmeralda de Anthony Quinn o en los pabellones art-déco de Kallithea Springs.",
-      "mejora_opcional": "🌟 ALTERNATIVA E — Visita a las Termas de Kallithea + Cueva de las Siete Doncellas (Rodas): Las históricas Termas de Kallithea (pabellones art-déco y rotonda de 1929 maravillosamente restaurada con cala de baño de aguas tranquilas) se pueden combinar con la cercana Cueva de las Siete Doncellas (junto a Faliraki), gruta marina de singular interés espeleológico y aguas turquesas ideales para el baño y el snorkel."
+      "a": "Antigua Kamiros (10 €) y Acrópolis/Monasterio de Filerimos (10 €).",
+      "b": "Playa de Tsambika y cala verde esmeralda de Anthony Quinn."
     },
     "logistics": {
       "type": "Coche",
@@ -1967,24 +2063,32 @@
         28.2255
       ]
     ],
-    "gmapsUrl": "https://www.google.com/maps/dir/Rhodes+Old+Town/Ancient+Kamiros/Filerimos+Monastery/Anthony+Quinn+Bay/Rhodes+Old+Town"
+    "gmapsUrl": "https://www.google.com/maps/dir/Rhodes+Old+Town/Ancient+Kamiros/Filerimos+Monastery/Anthony+Quinn+Bay/Rhodes+Old+Town",
+    "seniorTag": "junio",
+    "accommodation": "A: Old Town Nest | B (RECOM.): Semiramis City Hotel 4★",
+    "seniorTip": "En Kamiros hay poca sombra: id temprano con agua y gorra. El sendero de cipreses de Filerimos es muy sombreado y agradable. Llevad escarpines para Anthony Quinn.",
+    "altLinks": [
+      {
+        "id": "alt-card-E",
+        "label": "👉 Ver Alternativa E: Kallithea + Siete Manantiales (Epta Piges)"
+      }
+    ]
   },
   {
     "day": 21,
-    "date": "13 de Junio de 2027",
-    "title": "El Castillo de Monolithos, Valle de Embonas & Cena de Gala en Rodas",
+    "date": "Domingo 13 de junio de 2027",
+    "title": "Rodas – Castillo de Monolithos, Embonas y Cena de Despedida",
     "island": "Rodas",
     "islandId": "rodas",
-    "summary": "Ruta escénica hacia el suroeste salvaje de Rodas: la fortaleza hospitalaria de Monolithos sobre el acantilado marino, cata en el pueblo vinícola de Embonas y cena de despedida en la Ciudad Medieval.",
+    "summary": "Expedición al suroeste salvaje de Rodas, cata de vinos en Embonas y cena de despedida bajo los faroles medievales.",
     "itinerary": {
-      "morning": "10:00 Salida en coche hacia la costa suroeste (68 km | 1h 10 min) hasta el legendario Castillo de Monolithos: fortaleza erigida por los Caballeros de San Juan en 1480 sobre una impresionante aguja de roca a 240 m sobre el Egeo.",
-      "afternoon": "13:30 Almuerzo tradicional en Embonas, pueblo de montaña a los pies del Monte Ataviros, famoso por sus bodegas y cordero a la brasa. 16:00 Tarde de relax en la playa virgen de Fourni o regreso panorámico bordeando la costa.",
-      "evening": "19:30 Regreso a la Ciudad Medieval de Rodas. Paseo crepuscular por las murallas góticas y la Puerta de San Juan. Gran cena de gala de despedida en el patio andalusí-otomano de una taberna histórica con música de laúd."
+      "morning": "Castillo de Monolithos (gratis, risco a 250 m sobre el mar).",
+      "afternoon": "Valle vinícola de Embonas: cata de vinos Athiri y Amorgiano y almuerzo tradicional de cordero al horno.",
+      "evening": "Paseo final por las murallas iluminadas y cena de gala de despedida."
     },
     "options": {
-      "a": "Subida al mirador de Monolithos y visita a la diminuta capilla blanca de San Jorge en la cumbre.",
-      "b": "Tarde de descanso absoluto y baño reposado en las calas de aguas calmas del este de Rodas.",
-      "mejora_opcional": "🌟 ALTERNATIVA C — Sustituir o enriquecer Día 21 con Prasonisi + Monte Ataviros: La punta sur de Rodas (Prasonisi, donde se juntan el Mediterráneo y el Egeo en un brazo de arena espectacular con oleajes contrapuestos) es un espectáculo natural único. El Monte Ataviros (1.215 m, cumbre de Rodas) conserva las ruinas del templo arcaico de Zeus Atabirio. Ambos hitos se integran en el recorrido escénico hacia las bodegas y tabernas tradicionales de Embonas."
+      "a": "Castillo de Monolithos y cata de vinos en bodegas de Embonas.",
+      "b": "Ampliar ruta hacia la lengua de arena llana de Prasonisi (Alt. C)."
     },
     "logistics": {
       "type": "Coche",
@@ -2056,23 +2160,32 @@
         28.2255
       ]
     ],
-    "gmapsUrl": "https://www.google.com/maps/dir/Rhodes+Old+Town/Monolithos+Castle/Embonas/Rhodes+Old+Town"
+    "gmapsUrl": "https://www.google.com/maps/dir/Rhodes+Old+Town/Monolithos+Castle/Embonas/Rhodes+Old+Town",
+    "seniorTag": "junio",
+    "accommodation": "A: Old Town Nest | B (RECOM.): Semiramis City Hotel 4★",
+    "seniorTip": "Jornada de carretera más larga (~153 km | 2h 50m). La escalinata final de Monolithos es empinada: podéis disfrutar de vistas soberbias desde el mirador sin subir hasta la capilla.",
+    "altLinks": [
+      {
+        "id": "alt-card-C",
+        "label": "👉 Ver Alternativa C: Añadir Prasonisi + Monte Ataviros"
+      }
+    ]
   },
   {
     "day": 22,
-    "date": "14 de Junio de 2027",
-    "title": "Despedida de Rodas & Vuelo de Retorno Rodas ➔ Atenas ➔ Madrid",
+    "date": "Lunes 14 de junio de 2027",
+    "title": "Regreso Rodas (RHO) → Atenas (ATH) → Madrid (MAD)",
     "island": "Rodas",
     "islandId": "rodas",
-    "summary": "Desayuno pausado en el patio medieval empedrado, devolución del vehículo en el Aeropuerto de Rodas y cómodo vuelo de retorno a Madrid con escala protegida en Atenas.",
+    "summary": "Último desayuno tranquilo, devolución del coche en el aeropuerto Diágoras y vuelo Open-Jaw de regreso con Aegean Airlines.",
     "itinerary": {
-      "morning": "09:00 Desayuno tranquilo en el patio de Old Town Nest. Paseo matinal final por el foso arbolado y el Palacio del Gran Maestre. 10:15 Traslado en coche al Aeropuerto de Rodas-Diágoras (RHO, 15 km | 20 min). Devolución ágil del vehículo en Enterprise de la terminal. Facturación directa de equipajes con Aegean Airlines hasta Madrid-Barajas.",
-      "afternoon": "12:20 Vuelo Aegean Airlines / Olympic Air A3 205 Rodas (RHO) ➔ 13:15 Atenas (ATH). Escala fluida de 2h 00m en tránsito interno en Eleftherios Venizelos (sin recoger maletas ni repetir control). 15:15 Vuelo Aegean A3 688 Atenas (ATH) ➔ 18:05 Madrid-Barajas (MAD T2).",
-      "evening": "18:05 Llegada a la Terminal T2 de Madrid-Barajas. Recogida directa de equipajes facturados y fin de la Gran Expedición por el Egeo."
+      "morning": "Check-out y trayecto al aeropuerto Diágoras de Rodas (14 km | 20 min). Devolución del coche en Enterprise/Avis.",
+      "afternoon": "Vuelo Aegean Airlines RHO → ATH → MAD T2 (escala cómoda ~2h en Atenas sin recoger equipaje).",
+      "evening": "Llegada a Madrid-Barajas T2. Fin de la Gran Ruta del Egeo v2.0."
     },
     "options": {
-      "a": "Última compra de dulces tradicionales de Rodas (melekouni y aceite de oliva virgen) antes de ir al aeropuerto.",
-      "b": "Mañana de descanso absoluto en la terraza empacando con calma y sin prisas."
+      "a": "Último paseo matinal por Mandraki si el vuelo sale a mediodía.",
+      "b": "Desayuno reposado y traslado temprano sin prisas al aeropuerto."
     },
     "logistics": {
       "type": "Coche + Vuelo internacional con conexión",
@@ -2138,6 +2251,10 @@
         28.0862
       ]
     ],
-    "gmapsUrl": "https://www.google.com/maps/dir/Rhodes+Old+Town/Rhodes+Airport"
+    "gmapsUrl": "https://www.google.com/maps/dir/Rhodes+Old+Town/Rhodes+Airport",
+    "seniorTag": "junio",
+    "accommodation": "Regreso a casa",
+    "seniorTip": "En Aegean Airlines las maletas facturadas (23 kg) viajan directas a Madrid T2. Presentación 1h 45m antes en RHO.",
+    "altLinks": []
   }
 ]
