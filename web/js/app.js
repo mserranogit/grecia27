@@ -367,7 +367,7 @@ function scrollToTarget(targetId) {
   setTimeout(() => {
     const el = document.getElementById(targetId);
     if (el) {
-      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      el.scrollIntoView({ behavior: 'smooth', block: 'center', inline: 'nearest' });
       el.classList.add('row-target-highlight');
       setTimeout(() => el.classList.remove('row-target-highlight'), 2300);
     }
