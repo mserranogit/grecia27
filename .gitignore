@@ -36,9 +36,7 @@ mobile/android/key.properties
 *.jks
 *.keystore
 
-# Audioguías generadas (reproducibles con: python guias/generar_audios.py <isla>)
-guias/*/audio/*.m4a
-guias/*/audio/*.mp3
+# Audioguías copiadas al build móvil (la fuente maestra en guias/*/audio/ SÍ se versiona para la web)
 mobile/assets/audio/*.m4a
 mobile/assets/audio/*.mp3
 

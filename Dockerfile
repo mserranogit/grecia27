@@ -11,8 +11,9 @@ RUN rm -rf /etc/nginx/conf.d/default.conf /usr/share/nginx/html/*
 # Copiar configuración optimizada de Nginx
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 
-# Copiar archivos estáticos de la web
+# Copiar archivos estáticos de la web y guías/audioguías compartidas
 COPY web/ /usr/share/nginx/html/
+COPY guias/ /usr/share/nginx/html/guias/
 
 # Exponer el puerto estándar HTTP
 EXPOSE 80
