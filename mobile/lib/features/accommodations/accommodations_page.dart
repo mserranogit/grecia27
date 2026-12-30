@@ -207,7 +207,7 @@ class _AccommodationsPageState extends ConsumerState<AccommodationsPage> {
 
   Widget _buildMapView(BuildContext context, TripRepository repo) {
     return AegeanOsmMap(
-      title: 'Mapa de las 7 bases de alojamiento',
+      title: 'Mapa de las 5 bases de alojamiento',
       markers: [
         for (final acc in repo.accommodations)
           MapPointMarker(

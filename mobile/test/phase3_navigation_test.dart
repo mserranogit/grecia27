@@ -19,13 +19,13 @@ void main() {
 
   test('computeTodayTripStatus handles before, during and after trip', () {
     final start = DateTime(2027, 5, 24);
-    final end = DateTime(2027, 6, 14);
+    final end = DateTime(2027, 6, 10);
 
     final before = computeTodayTripStatus(
       now: DateTime(2027, 5, 14),
       startDate: start,
       endDate: end,
-      totalDays: 22,
+      totalDays: 18,
     );
     expect(before.phase, TripTimelinePhase.beforeTrip);
     expect(before.daysUntilStart, 10);
@@ -34,25 +34,25 @@ void main() {
       now: DateTime(2027, 5, 25),
       startDate: start,
       endDate: end,
-      totalDays: 22,
+      totalDays: 18,
     );
     expect(day2.phase, TripTimelinePhase.duringTrip);
     expect(day2.currentDayNumber, 2);
 
-    final day22 = computeTodayTripStatus(
-      now: DateTime(2027, 6, 14),
+    final day18 = computeTodayTripStatus(
+      now: DateTime(2027, 6, 10),
       startDate: start,
       endDate: end,
-      totalDays: 22,
+      totalDays: 18,
     );
-    expect(day22.phase, TripTimelinePhase.duringTrip);
-    expect(day22.currentDayNumber, 22);
+    expect(day18.phase, TripTimelinePhase.duringTrip);
+    expect(day18.currentDayNumber, 18);
 
     final after = computeTodayTripStatus(
       now: DateTime(2027, 7, 1),
       startDate: start,
       endDate: end,
-      totalDays: 22,
+      totalDays: 18,
     );
     expect(after.phase, TripTimelinePhase.afterTrip);
   });
@@ -126,6 +126,6 @@ void main() {
 
     await tester.tap(find.byIcon(Icons.chevron_right_rounded).first);
     await tester.pumpAndSettle();
-    expect(find.text('Día 15 · Kos'), findsWidgets);
+    expect(find.text('Día 15 · Milos'), findsWidgets);
   });
 }

@@ -41,7 +41,7 @@ class HomePage extends ConsumerWidget {
               ),
             ),
             Text(
-              '24 Mayo – 14 Junio · 22 días',
+              '24 Mayo – 10 Junio · 18 días',
               style: TextStyle(
                 fontFamily: 'PlusJakartaSans',
                 fontSize: 12,
@@ -178,7 +178,7 @@ class _HomeContent extends ConsumerWidget {
           right: HomeActionTile(
             icon: Icons.landscape_rounded,
             title: 'Islas',
-            subtitle: '7 bases + 2 excursiones',
+            subtitle: '5 bases + 4 excursiones',
             badge: '9 islas',
             onTap: () => context.push('/islands'),
           ),
@@ -225,7 +225,7 @@ class _HomeContent extends ConsumerWidget {
           left: HomeActionTile(
             icon: Icons.star_rounded,
             title: 'Recomendaciones',
-            subtitle: 'Auditoría y mejoras A–E',
+            subtitle: 'Auditoría y planes A–C',
             badge: 'Guía',
             accentColor: egeo.gold,
             isHighlighted: true,
@@ -234,7 +234,7 @@ class _HomeContent extends ConsumerWidget {
           right: HomeActionTile(
             icon: Icons.savings_rounded,
             title: 'Presupuesto',
-            subtitle: 'Consolidado v2.0 A vs B',
+            subtitle: 'Consolidado v3.0 A vs B',
             badge: repo.budget.baseOptionA.totalTwoPax,
             accentColor: egeo.senior,
             onTap: () => context.push('/budget'),
@@ -393,7 +393,7 @@ class _TodayTripCard extends StatelessWidget {
         ),
         const SizedBox(height: 6),
         const Text(
-          'Cícladas y Dodecaneso · 24 mayo – 14 junio 2027. Revisa el Día 1 o consulta la auditoría y consejos.',
+          'Gran Ruta de las Cícladas · 24 mayo – 10 junio 2027. Revisa el Día 1 o consulta la auditoría y consejos.',
           style: TextStyle(
             fontSize: 14,
             color: Color(0xFFE2E8F0),
@@ -535,7 +535,7 @@ class _TodayTripCard extends StatelessWidget {
         ),
         const SizedBox(height: 6),
         const Text(
-          '22 días, 9 islas, 49 monumentos y más de 900 km de ruta entre Cícladas y Dodecaneso.',
+          '18 días, 9 islas cicládicas, 50 sitios y ~580 km de ruta a tu ritmo.',
           style: TextStyle(
             fontSize: 14,
             color: Color(0xFFE2E8F0),
@@ -544,7 +544,7 @@ class _TodayTripCard extends StatelessWidget {
         ),
         const SizedBox(height: 14),
         PrimaryActionButton(
-          label: 'Explorar los 22 días',
+          label: 'Explorar los 18 días',
           icon: Icons.calendar_today_rounded,
           style: PrimaryActionStyle.accent,
           expanded: true,

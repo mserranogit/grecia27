@@ -28,7 +28,7 @@ class _IslandsListPageState extends ConsumerState<IslandsListPage> {
     return Scaffold(
       drawer: const EgeoDrawer(),
       appBar: AppBar(
-        title: const Text('Islas (9 islas · 7 bases)'),
+        title: const Text('Islas (9 islas · 5 bases)'),
         actions: [
           IconButton(
             tooltip: 'Buscador global',

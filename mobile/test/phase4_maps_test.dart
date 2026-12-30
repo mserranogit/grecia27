@@ -89,8 +89,8 @@ void main() {
 
     await tester.tap(find.text('Desplaz.'));
     await tester.pumpAndSettle();
-    expect(find.text('Ferris (7)'), findsOneWidget);
-    expect(find.text('Vuelos (3)'), findsOneWidget);
-    expect(find.text('Alojamientos (7)'), findsOneWidget);
+    expect(find.text('Ferris (8)'), findsOneWidget);
+    expect(find.text('Vuelos (2)'), findsOneWidget);
+    expect(find.text('Alojamientos (5)'), findsOneWidget);
   });
 }

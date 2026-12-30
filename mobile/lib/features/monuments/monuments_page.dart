@@ -11,7 +11,7 @@ import '../drawer/egeo_drawer.dart';
 import '../maps/aegean_osm_map.dart';
 import '../maps/maps_launcher.dart';
 
-/// Catálogo de los 49 monumentos y sitios culturales con filtros por isla y tarifa,
+/// Catálogo de los 50 monumentos y parajes naturales con filtros por isla y tarifa,
 /// y Bottom Navigation Bar contextual: `Tarjetas` · `Tabla` · `Mapa OSM`.
 class MonumentsPage extends ConsumerStatefulWidget {
   const MonumentsPage({super.key});

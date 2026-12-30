@@ -20,7 +20,7 @@ class BudgetPage extends ConsumerWidget {
     return Scaffold(
       drawer: const EgeoDrawer(),
       appBar: AppBar(
-        title: const Text('Presupuesto v2.0'),
+        title: const Text('Presupuesto v3.0'),
         actions: [
           IconButton(
             tooltip: 'Buscador global',

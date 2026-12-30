@@ -1,6 +1,6 @@
-# Grecia 2027 · App Móvil (Flutter · Android) — v1.0.0
+# Grecia 2027 · App Móvil (Flutter · Android) — v1.1.0 (Itinerario v3.0 Cícladas)
 
-Aplicación móvil nativa **100 % offline** para Android del viaje *Gran Ruta del Egeo: Cícladas y Dodecaneso 2027* (24 de mayo – 14 de junio de 2027 · 22 días / 21 noches).
+Aplicación móvil nativa **100 % offline** para Android del viaje *Gran Ruta de las Cícladas 2027* (24 de mayo – 10 de junio de 2027 · **18 días / 17 noches · 9 islas en 5 bases**).
 
 > Plan maestro por fases: [`../documentos/planes/plan-viaje-movil.md`](../documentos/planes/plan-viaje-movil.md)
 
@@ -13,7 +13,7 @@ Aplicación móvil nativa **100 % offline** para Android del viaje *Gran Ruta de
 - **Menú deslizante lateral (Drawer)** con submenús desplegables de los 22 días y 9 islas, selector de tema y acceso al Gestor de Mapas Offline.
 - **Vistas múltiples contextuales (Bottom Navigation Bar):** alterna entre `Tarjetas` / `Tabla compacta` / `Mapa OSM` en Programa Diario, Islas, Alojamientos, Desplazamientos y Monumentos.
 - **Mapas OpenStreetMap (`flutter_map`):** polilíneas reales diferenciadas (coche / a pie / ferry / vuelo), marcadores tipados con *bottom sheet*, **Gestor de descarga offline por isla** y botón directo a **Google Maps** para navegación GPS en coche.
-- **Interconexión total y Buscador Global:** navegación en 1 toque entre días, islas, alojamientos (Opción A/B), vuelos, ferris, coches SCDW (68 años sin recargo), 49 monumentos, presupuesto v2.0, auditoría, alternativas A–E y webs oficiales.
+- **Interconexión total y Buscador Global:** navegación en 1 toque entre 18 días, 9 islas cicládicas, 5 alojamientos (Opción A/B), 2 vuelos Open-Jaw, 8 ferris, 17 días de coche SCDW (68 años sin recargo), 50 monumentos/parajes, presupuesto v3.0 (`4.576 €` base A / `4.967 €` base B), auditoría, alternativas A–C y webs oficiales.
 - **Preparada para Fase 7:** sección y carpeta `assets/audio/` listas para integrar audioguías MP3/M4A offline.
 
 ## Actualizar datos y regenerar el APK (2 comandos)

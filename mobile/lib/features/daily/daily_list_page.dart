@@ -30,7 +30,7 @@ class _DailyListPageState extends ConsumerState<DailyListPage> {
     return Scaffold(
       drawer: const EgeoDrawer(),
       appBar: AppBar(
-        title: const Text('Programa diario (22 días)'),
+        title: const Text('Programa diario (18 días)'),
         actions: [
           IconButton(
             tooltip: 'Buscador global',
@@ -135,7 +135,7 @@ class _DailyListPageState extends ConsumerState<DailyListPage> {
               padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
               color: egeo.surface,
               child: Text(
-                'Días 1–8 (mayo): -50% UE 65+ estatal · Días 9–22 (junio): tarifa general',
+                'Días 1–8 (mayo): -50% UE 65+ estatal · Días 9–18 (junio): tarifa general (solo 40 € total)',
                 style: theme.textTheme.bodySmall?.copyWith(fontWeight: FontWeight.w600),
               ),
             ),
@@ -235,7 +235,7 @@ class _DailyListPageState extends ConsumerState<DailyListPage> {
     ];
 
     return AegeanOsmMap(
-      title: 'Recorrido completo (22 días)',
+      title: 'Recorrido completo (18 días)',
       markers: markers,
       routeSegments: allSegments,
       initialCenter: const GeoPoint(36.95, 26.0),

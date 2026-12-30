@@ -35,7 +35,7 @@ void main() {
   testWidgets('DailyListPage switches between Tarjetas and Tabla views', (tester) async {
     await tester.pumpWidget(wrap(const DailyListPage()));
     await tester.pumpAndSettle();
-    expect(find.text('Programa diario (22 días)'), findsOneWidget);
+    expect(find.text('Programa diario (18 días)'), findsOneWidget);
 
     await tester.tap(find.text('Tabla'));
     await tester.pumpAndSettle();
@@ -57,13 +57,13 @@ void main() {
   testWidgets('TransportPage switches flights, ferries and cars', (tester) async {
     await tester.pumpWidget(wrap(const TransportPage()));
     await tester.pumpAndSettle();
-    expect(find.text('Ferris (7)'), findsOneWidget);
+    expect(find.text('Ferris (8)'), findsOneWidget);
 
-    await tester.tap(find.text('Vuelos (3)'));
+    await tester.tap(find.text('Vuelos (2)'));
     await tester.pumpAndSettle();
     expect(find.textContaining('MAD'), findsWidgets);
 
-    await tester.tap(find.text('Coches (21d)'));
+    await tester.tap(find.text('Coches (17d)'));
     await tester.pumpAndSettle();
     expect(find.textContaining('68 años OK'), findsOneWidget);
   });
@@ -83,8 +83,8 @@ void main() {
   testWidgets('BudgetPage shows both Option A and Option B totals', (tester) async {
     await tester.pumpWidget(wrap(const BudgetPage()));
     await tester.pumpAndSettle();
-    expect(find.text('5.609 €'), findsOneWidget);
-    expect(find.text('5.977 €'), findsOneWidget);
+    expect(find.text('4.576 €'), findsOneWidget);
+    expect(find.text('4.967 €'), findsOneWidget);
   });
 
   testWidgets('RecommendationsPage switches between Auditoría, Alt. A–E and Webs', (tester) async {
@@ -92,7 +92,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Entradas y Descuento UE 65+'), findsOneWidget);
 
-    await tester.tap(find.text('Alt. A–E'));
+    await tester.tap(find.text('Alt. A–C'));
     await tester.pumpAndSettle();
     expect(find.textContaining('Alternativa A'), findsOneWidget);
 

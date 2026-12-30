@@ -16,7 +16,7 @@ const _sampleRows = [
   _SampleDayRow('D1', 'Mykonos', 'Chora y Molinos', '-50%'),
   _SampleDayRow('D2', 'Delos', 'Yacimiento UNESCO', '-50%'),
   _SampleDayRow('D6', 'Paros', 'Ekatontapiliani', '-50%'),
-  _SampleDayRow('D19', 'Rodas', 'Acrópolis de Lindos', 'Jun'),
+  _SampleDayRow('D17', 'Kimolos', 'Chorio y Prassa', 'Jun'),
 ];
 
 /// Catálogo interactivo de componentes de la Fase 1.
@@ -175,7 +175,7 @@ class _DesignCatalogPageState extends State<DesignCatalogPage> {
                   icon: Icons.calendar_today_rounded,
                   title: 'Días',
                   subtitle: 'Programa diario completo',
-                  badge: '22 d',
+                  badge: '18 d',
                   onTap: () => _notify('Pulsado: Días'),
                 ),
               ),

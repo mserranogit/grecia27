@@ -26,7 +26,7 @@ class _GlobalSearchPageState extends ConsumerState<GlobalSearchPage> {
     'Naoussa',
     'Avis',
     'Blue Star',
-    'Lindos',
+    'Kimolos',
     'Antíparos',
     'Booking',
   ];
@@ -121,7 +121,7 @@ class _GlobalSearchPageState extends ConsumerState<GlobalSearchPage> {
                     ),
                     const SizedBox(height: 22),
                     Text(
-                      'Encuentra en 1 toque cualquiera de los 22 días, 9 islas, 7 alojamientos (A y B), 3 vuelos, 7 ferris, 7 alquileres de coche, 49 monumentos o webs oficiales. Funciona 100 % sin conexión y no distingue tildes.',
+                      'Encuentra en 1 toque cualquiera de los 18 días, 9 islas cicládicas, 5 alojamientos (A y B), 2 vuelos, 8 ferris, 5 alquileres de coche, 50 monumentos/parajes o webs oficiales. Funciona 100 % sin conexión y no distingue tildes.',
                       style: theme.textTheme.bodyMedium?.copyWith(color: egeo.textMuted),
                     ),
                   ],

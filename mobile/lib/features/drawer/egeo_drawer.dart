@@ -81,7 +81,7 @@ class EgeoDrawer extends ConsumerWidget {
                             ),
                           ),
                           Text(
-                            '24 Mayo – 14 Junio · 22 días',
+                            '24 Mayo – 10 Junio · 18 días',
                             style: TextStyle(
                               fontSize: 12.5,
                               color: Color(0xFFE2E8F0),
@@ -157,7 +157,7 @@ class EgeoDrawer extends ConsumerWidget {
                     childrenPadding: const EdgeInsets.only(left: 14, right: 10, bottom: 6),
                     children: [
                       _DrawerSubTile(
-                        label: 'Ver resumen (22 días)',
+                        label: 'Ver resumen (18 días)',
                         onTap: () => _navigate(context, '/days'),
                       ),
                       if (repo != null)
@@ -207,25 +207,25 @@ class EgeoDrawer extends ConsumerWidget {
                 _DrawerTile(
                   icon: Icons.hotel_rounded,
                   label: 'Alojamientos (A/B)',
-                  badge: '7 bases',
+                  badge: '5 bases',
                   onTap: () => _navigate(context, '/accommodations'),
                 ),
                 _DrawerTile(
                   icon: Icons.flight_takeoff_rounded,
                   label: 'Vuelos',
-                  badge: '3',
+                  badge: '2',
                   onTap: () => _navigate(context, '/transport?tab=flights'),
                 ),
                 _DrawerTile(
                   icon: Icons.directions_boat_rounded,
                   label: 'Ferris',
-                  badge: '7',
+                  badge: '8',
                   onTap: () => _navigate(context, '/transport?tab=ferries'),
                 ),
                 _DrawerTile(
                   icon: Icons.directions_car_rounded,
                   label: 'Coches de alquiler',
-                  badge: '21 d',
+                  badge: '17 d',
                   onTap: () => _navigate(context, '/transport?tab=cars'),
                 ),
 
@@ -239,7 +239,7 @@ class EgeoDrawer extends ConsumerWidget {
                 _DrawerTile(
                   icon: Icons.account_balance_rounded,
                   label: 'Monumentos y Guías',
-                  badge: '${repo?.allMonuments.length ?? 49}',
+                  badge: '${repo?.allMonuments.length ?? 50}',
                   onTap: () => _navigate(context, '/monuments'),
                 ),
                 _DrawerTile(
@@ -252,8 +252,8 @@ class EgeoDrawer extends ConsumerWidget {
                 const _DrawerSectionTitle('CONTROL Y FINANZAS'),
                 _DrawerTile(
                   icon: Icons.savings_rounded,
-                  label: 'Presupuesto v2.0',
-                  badge: '5.609 €',
+                  label: 'Presupuesto v3.0',
+                  badge: '4.576 €',
                   onTap: () => _navigate(context, '/budget'),
                 ),
                 _DrawerTile(

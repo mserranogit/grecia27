@@ -369,9 +369,9 @@ class _MapsHubPageState extends ConsumerState<MapsHubPage> {
           child: Row(
             children: [
               for (final (id, label) in const [
-                ('ferries', 'Ferris (7)'),
-                ('flights', 'Vuelos (3)'),
-                ('hotels', 'Alojamientos (7)'),
+                ('ferries', 'Ferris (8)'),
+                ('flights', 'Vuelos (2)'),
+                ('hotels', 'Alojamientos (5)'),
               ])
                 Expanded(
                   child: Padding(

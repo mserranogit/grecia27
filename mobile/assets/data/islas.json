@@ -3,12 +3,22 @@
     "id": "mykonos",
     "name": "Mykonos",
     "daysCount": "3 días / 3 noches (Días 1–3)",
-    "mapCenter": [37.45, 25.35],
+    "mapCenter": [
+      37.45,
+      25.35
+    ],
     "zoom": 12,
     "totalKm": "~45 km",
     "totalDrivingTime": "1h 45 min",
     "description": "Puerta de entrada (24–27 mayo). Chora, molinos, base hacia Delos (UNESCO), Museo Arqueológico, Ano Mera, Museo Marítimo y atardecer en Kapari.",
-    "highlights": ["Chora & Little Venice", "Panagia Paraportiani", "Delos UNESCO (Mar 25/05)", "Faro Armenistis", "Museo Arqueológico & Ano Mera", "Museo Marítimo & Kapari"],
+    "highlights": [
+      "Chora & Little Venice",
+      "Panagia Paraportiani",
+      "Delos UNESCO (Mar 25/05)",
+      "Faro Armenistis",
+      "Museo Arqueológico & Ano Mera",
+      "Museo Marítimo & Kapari"
+    ],
     "hotel": "Opción A: Alexandra Suites (Tourlos) | Opción B: Olia Hotel 3★",
     "carRent": "Avis Mykonos (Cat. B, 3 días — sin tope edad)",
     "gmapsQuery": "https://www.google.com/maps/dir/Mykonos+Airport/Tourlos/Armenistis+Lighthouse/Ano+Mera/Agios+Sostis+Beach/Mykonos+Chora",
@@ -26,12 +36,21 @@
     "id": "delos",
     "name": "Delos (UNESCO)",
     "daysCount": "Excursión Día 2 (Mar 25/05)",
-    "mapCenter": [37.3995, 25.2678],
+    "mapCenter": [
+      37.3995,
+      25.2678
+    ],
     "zoom": 15,
     "totalKm": "0 km (isla peatonal)",
     "totalDrivingTime": "30 min en barco por sentido",
     "description": "Isla sagrada de Apolo y Artemisa. Visita el martes 25 de mayo (abre martes, cierra lunes) aprovechando el 50% UE 65+ (10 € en vez de 20 €).",
-    "highlights": ["Terraza de los Leones", "Santuario de Apolo", "Casas de los Mosaicos", "Teatro Antiguo", "Museo Arqueológico"],
+    "highlights": [
+      "Terraza de los Leones",
+      "Santuario de Apolo",
+      "Casas de los Mosaicos",
+      "Teatro Antiguo",
+      "Museo Arqueológico"
+    ],
     "hotel": "Base en Mykonos (Alexandra Suites / Olia Hotel)",
     "carRent": "No aplicable (isla protegida)",
     "gmapsQuery": "https://www.google.com/maps/search/?api=1&query=Delos+Archaeological+Site",
@@ -49,12 +68,22 @@
     "id": "syros",
     "name": "Syros",
     "daysCount": "2 días / 2 noches (Días 4–5)",
-    "mapCenter": [37.445, 24.92],
+    "mapCenter": [
+      37.445,
+      24.92
+    ],
     "zoom": 12,
     "totalKm": "~65 km",
     "totalDrivingTime": "1h 45 min",
     "description": "Capital neoclásica de las Cícladas (27–29 mayo). Ermoupoli, Teatro Apolo, Vaporia, Ano Syros medieval y yacimiento prehistórico de Kastri.",
-    "highlights": ["Teatro Apolo", "Museo Arq. (Ayuntamiento Ziller)", "Barrio de Vaporia", "Ano Syros Medieval", "Kastri (2800 a.C.)", "Kini & Galissas"],
+    "highlights": [
+      "Teatro Apolo",
+      "Museo Arq. (Ayuntamiento Ziller)",
+      "Barrio de Vaporia",
+      "Ano Syros Medieval",
+      "Kastri (2800 a.C.)",
+      "Kini & Galissas"
+    ],
     "hotel": "Opción A: AVALON Suites | Opción B: Hermes Hotel 3★ (-4 €)",
     "carRent": "Avance (máx. 75) / Hertz (2 días)",
     "gmapsQuery": "https://www.google.com/maps/dir/Ermoupoli/Ano+Syros/Chalandriani/Kini+Beach/Galissas+Beach/Ermoupoli",
@@ -71,116 +100,165 @@
   {
     "id": "paros",
     "name": "Paros y Antíparos",
-    "daysCount": "3 días / 3 noches (Días 6–8)",
-    "mapCenter": [37.06, 25.14],
+    "daysCount": "4 días / 4 noches (Días 6–9)",
+    "mapCenter": [
+      37.06,
+      25.14
+    ],
     "zoom": 11,
-    "totalKm": "~105 km (incluye Antíparos)",
-    "totalDrivingTime": "2h 40 min",
-    "description": "Tierra del mármol clásico (29 mayo – 1 junio). Ekatontapiliani, Naoussa, Lefkes, canteras de Marathi y día íntegro en Antíparos (Cueva 6 €).",
-    "highlights": ["Ekatontapiliani (s. IV)", "Museo Arq. Paros", "Antíparos & Gran Cueva (411 escalones)", "Lefkes & Senda Bizantina", "Canteras Marathi", "Kolymbithres & Santa Maria"],
+    "totalKm": "~157 km (incluye Antíparos y día extra)",
+    "totalDrivingTime": "3h 55 min",
+    "description": "Tierra del mármol clásico (29 mayo – 2 junio). Ekatontapiliani, Naoussa, Lefkes, canteras de Marathi, Antíparos y día extra en Parque Ambiental de Paros, pueblos del este y playas del sur.",
+    "highlights": [
+      "Ekatontapiliani (s. IV)",
+      "Museo Arq. Paros",
+      "Antíparos & Gran Cueva (411 escalones)",
+      "Lefkes & Canteras Marathi",
+      "Parque Ambiental & Cala Monastiri",
+      "Prodromos, Marpissa & Golden Beach"
+    ],
     "hotel": "Opción A: Zoumis Residence | Opción B: Kalypso Hotel 3★ (desay. incl.)",
-    "carRent": "Avis Paros (3 días reales — confirmar permiso ferry Antíparos)",
+    "carRent": "Avis Paros (Cat. B, 4 días — sin tope edad)",
     "gmapsQuery": "https://www.google.com/maps/dir/Parikia/Marathi+Marble+Quarries/Naoussa/Kolymbithres+Beach/Pounda+Port/Cave+of+Antiparos",
     "justification": {
-      "badge": "3 noches (D6–D8)",
-      "days": 3,
-      "nights": 3,
+      "badge": "4 noches (D6–D9)",
+      "days": 4,
+      "nights": 4,
       "monuments": "Ekatontapiliani (iglesia gratis / museo 3 €), Museo Arq. Paros (5 € / 2,50 € mayo), Marathi (gratis), Cueva de Antíparos (6 €, 10–16h), Kastro Antíparos (gratis).",
       "beaches": "Kolymbithres, Santa Maria, Piso Livadi/Molos, Soros y Agios Georgios (Antíparos).",
       "activities": "Ferry local Pounta↔Antíparos (7 min, pago a bordo); Senda Bizantina suave; última jornada de mayo (-50% UE 65+).",
-      "whyDays": "3 noches evitan prisas: D6 Parikia/Naoussa, D7 Antíparos completo, D8 Lefkes/Marathi/playas."
+      "whyDays": "El día extra (D9, martes 1 junio) es 100% gratuito y sin museos cerrados: Parque Ambiental, pueblos del este y playas abrigadas."
     }
   },
   {
     "id": "naxos",
     "name": "Naxos",
-    "daysCount": "3 días / 3 noches (Días 9–11)",
-    "mapCenter": [37.065, 25.46],
+    "daysCount": "4 días / 4 noches (Días 10–13)",
+    "mapCenter": [
+      37.065,
+      25.46
+    ],
     "zoom": 11,
-    "totalKm": "~155 km",
-    "totalDrivingTime": "3h 50 min",
-    "description": "La isla más grande de las Cícladas (1–4 junio). Portara, Templo de Deméter, Halki, Apeiranthos, Kouros colosales y playas de Plaka y Aliko.",
-    "highlights": ["Portara de Apolo", "Templo de Deméter (efectivo)", "Apeiranthos & Halki", "Panagia Drosiani (s. VI)", "Kouros Melanes & Apollonas", "Plaka & Aliko"],
+    "totalKm": "~140 km (188 km si Opción B coche D13)",
+    "totalDrivingTime": "3h 30 min",
+    "description": "La mayor y más fértil de las Cícladas (2–6 junio). Portara, Museo temporal (abierto miércoles), Deméter, Halki, Kouros, Apeiranthos y día extra a Koufonisia (o Alyko + Yria en coche).",
+    "highlights": [
+      "La Portara & Kastro",
+      "Museo Arq. (Saint Ursula, gratis)",
+      "Templo de Deméter & Halki",
+      "Kouros & Apeiranthos",
+      "Excursión a Koufonisia (D13)",
+      "Alt. coche: Yria, Bazeos & Alyko"
+    ],
     "hotel": "Opción A: Galazia Boutique Apts | Opción B: Galaxy Hotel 3★ (parking+desay.)",
-    "carRent": "Avis / Enterprise Naxos (3 días — sin tope edad)",
+    "carRent": "Avis / Enterprise (Cat. B, 4 días — sin tope)",
     "gmapsQuery": "https://www.google.com/maps/dir/Naxos+Chora/Sangri+Temple+of+Demeter/Chalkio/Apeiranthos/Apollonas/Aliko+Beach/Portara",
     "justification": {
-      "badge": "3 noches (D9–D11)",
-      "days": 3,
-      "nights": 3,
+      "badge": "4 noches (D10–D13)",
+      "days": 4,
+      "nights": 4,
       "monuments": "Portara (gratis), Deméter (5 € efectivo — junio tarifa general), Museo Arq. (EN REFORMA; exp. temp. Saint Ursula GRATIS, cierra martes 1 jun), Kouros (gratis), Panagia Drosiani (gratis).",
       "beaches": "Agios Prokopios, Plaka, Agia Anna, Aliko y Hawaii Beach.",
       "activities": "Valle de Tragea, destilería Kitron en Halki y mirador de Apeiranthos.",
-      "whyDays": "Distancias mayores que otras Cícladas; 3 noches aseguran ritmo tranquilo."
+      "whyDays": "Llegada en miércoles (museo abierto). El día extra permite elegir entre el paraíso turquesa de Koufonisia o Yria + Torre Bazeos + Bosque de Cedros de Alyko."
+    }
+  },
+  {
+    "id": "koufonisia",
+    "name": "Koufonisia (Excursión)",
+    "daysCount": "Excursión Día 13 (Sáb 05/06)",
+    "mapCenter": [
+      36.9383,
+      25.605
+    ],
+    "zoom": 13,
+    "totalKm": "0 km (isla peatonal)",
+    "totalDrivingTime": "35 min – 1h 20m ferry rápido / barco excursión",
+    "description": "Pequeñas Cícladas: la isla plana y peatonal de las aguas más turquesas del Egeo. Ideal para baño, cuevas marinas y paz total (sin ruinas arqueológicas).",
+    "highlights": [
+      "Playa de Pori",
+      "Piscina Natural (rock pool)",
+      "Cuevas Xylobatis y Ojo del Diablo",
+      "Finikas, Fanos e Italida",
+      "Barquitos-taxi locales"
+    ],
+    "hotel": "Base en Naxos (Galazia Boutique / Galaxy Hotel)",
+    "carRent": "No aplicable (isla peatonal)",
+    "gmapsQuery": "https://www.google.com/maps/search/?api=1&query=Ano+Koufonisi+Pori+Beach",
+    "justification": {
+      "badge": "Excursión (sin pernocta)",
+      "days": 1,
+      "nights": 0,
+      "monuments": "No tiene grandes ruinas ni museos. Pequeño pueblo pesquero blanco de Chora.",
+      "beaches": "Pori, Fanos, Italida, Finikas, Piscina natural y cuevas Xylobatis.",
+      "activities": "Barco turístico desde Naxos/Agia Anna (~50–70 €/pax) o ferry rápido de mañana. Opcional en coche en Naxos: Yria + Torre Bazeos + Bosque de Cedros de Alyko.",
+      "whyDays": "Contraste total de naturaleza marina y cero coches. El Express Skopelitis suele salir por la tarde (~14:00)."
     }
   },
   {
     "id": "milos",
     "name": "Milos",
-    "daysCount": "3 días / 3 noches (Días 12–14)",
-    "mapCenter": [36.72, 24.44],
+    "daysCount": "4 días / 4 noches (Días 14–17)",
+    "mapCenter": [
+      36.72,
+      24.44
+    ],
     "zoom": 11,
-    "totalKm": "~55 km",
-    "totalDrivingTime": "1h 40 min",
-    "description": "Isla volcánica de paisajes lunares (4–7 junio). Sarakiniko, Teatro Romano (gratis), Catacumbas (10 €), Klima y barco a Kleftiko.",
-    "highlights": ["Sarakiniko lunar", "Teatro Romano (gratis)", "Catacumbas (10 €)", "Venus de Milo & Klima", "Excursión barco Kleftiko"],
+    "totalKm": "~50 km (86 km si Opción B coche D17)",
+    "totalDrivingTime": "1h 25 min",
+    "description": "La isla volcánica (6–10 junio). Plaka, Catacumbas, Teatro Romano, Sarakiniko, crucero a Kleftiko (martes D16) y escapada a Kimolos (D17) o playas sur/norte en coche.",
+    "highlights": [
+      "Plaka & Museo Arqueológico",
+      "Catacumbas & Teatro Romano",
+      "Sarakiniko & Klima",
+      "Crucero Kleftiko (Mar D16)",
+      "Escapada a Kimolos (Mié D17)",
+      "Alt. coche: Paleochori, Mandrakia, Firopotamos"
+    ],
     "hotel": "Opción A: Anais Milos Suites (9,8/10, desay. incl.) | Opción B: Santa Maria Village 4★",
-    "carRent": "Avance (máx. 75) / Avis (3 días)",
+    "carRent": "Avance (máx. 75) / Avis (4 días)",
     "gmapsQuery": "https://www.google.com/maps/dir/Adamas/Sarakiniko+Beach/Klima/Catacombs+of+Milos/Plaka/Firiplaka+Beach",
     "justification": {
-      "badge": "3 noches (D12–D14)",
-      "days": 3,
-      "nights": 3,
+      "badge": "4 noches (D14–D17)",
+      "days": 4,
+      "nights": 4,
       "monuments": "Teatro Romano (gratis), Venus de Milo (gratis), Catacumbas (10 €, junio), Museo Arq. Plaka (5 €, junio), Kastro Plaka (gratis).",
       "beaches": "Sarakiniko, Pollonia, Firiplaka (evitar cuerda de Tsigrado), Paleochori y Provatas.",
       "activities": "Ferry SeaJets desde Naxos tarda 3h 40m–4h 00m. Excursión Kleftiko: velero ~280–410 € (2 pax) o barco tradicional ~160–200 €.",
-      "whyDays": "Imprescindible 3 noches para combinar la costa lunar, Tripiti y la jornada completa de navegación a Kleftiko."
+      "whyDays": "Kleftiko cae el martes (cuando cierran museos y catacumbas) y el día extra suma Kimolos sin prisas antes del vuelo conectado a Madrid."
     }
   },
   {
-    "id": "kos",
-    "name": "Kos",
-    "daysCount": "3 días / 3 noches (Días 15–17)",
-    "mapCenter": [36.83, 27.15],
-    "zoom": 11,
-    "totalKm": "~155 km",
-    "totalDrivingTime": "3h 15 min",
-    "description": "Cuna de Hipócrates (7–10 junio). Asklepieion (abierto martes!), Casa Romana y Neratzia (cerrados martes → Lun/Mié), Therma, Agios Stefanos y Zia.",
-    "highlights": ["Asklepieion (abierto martes)", "Casa Romana (10 €) & Neratzia (5 €)", "Therma Beach", "Paleo Pyli & Agios Stefanos", "Atardecer en Zia"],
-    "hotel": "Opción A: Orpheus Studios (9,5/10) | Opción B: Maritina Hotel 3★",
-    "carRent": "Avis / Hertz Kos (3 días — sin tope edad)",
-    "gmapsQuery": "https://www.google.com/maps/dir/Kos+Airport/Kos+Town/Asklepieion/Empros+Thermi/Pyli/Agios+Stefanos+Basilica",
+    "id": "kimolos",
+    "name": "Kimolos (Excursión)",
+    "daysCount": "Excursión Día 17 (Mié 09/06)",
+    "mapCenter": [
+      36.7944,
+      24.576
+    ],
+    "zoom": 13,
+    "totalKm": "Bus/taxi local (o coche opcional)",
+    "totalDrivingTime": "20–30 min ferry local desde Pollonia",
+    "description": "Hermana pequeña y virgen de Milos: mezcla íntima de historia, pueblo blanco medieval, geología única y playa blanca sin masificación.",
+    "highlights": [
+      "Chorio y Kastro medieval",
+      "Museo Arqueológico (suelo de cristal)",
+      "Museo Folclórico y Marítimo",
+      "Ciudad sumergida de Ellinika",
+      "Roca gigante Skiadi",
+      "Playa blanca de Prassa"
+    ],
+    "hotel": "Base en Milos (Anais Milos Suites / Santa Maria Village)",
+    "carRent": "Opcional (bus/taxi desde Psathi o cruzar coche)",
+    "gmapsQuery": "https://www.google.com/maps/dir/Psathi+Kimolos/Chorio+Kimolos/Prassa+Beach+Kimolos",
     "justification": {
-      "badge": "3 noches (D15–D17)",
-      "days": 3,
-      "nights": 3,
-      "monuments": "Asklepieion (8–15 €, posible bono 3d 15 €), Casa Romana (10 €, cierra martes), Castillo Neratzia (5 €, cierra martes), Ágora/Odeón/Paleo Pyli/Agios Stefanos (gratis).",
-      "beaches": "Lambi/Tigaki, Marmari, Therma Beach y Agios Stefanos.",
-      "activities": "Optimización martes 8 jun: Asklepieion hoy; Casa Romana/Neratzia el Lun 7 o Mié 9. Alternativas B (Bodrum c/pasaporte) y D (Nisyros).",
-      "whyDays": "3 noches dan margen para el vuelo inter-archipiélago y recorrer la isla sin estrés."
-    }
-  },
-  {
-    "id": "rodas",
-    "name": "Rodas",
-    "daysCount": "5 días / 4 noches (Días 18–22)",
-    "mapCenter": [36.3, 28.1],
-    "zoom": 10,
-    "totalKm": "~355 km",
-    "totalDrivingTime": "6h 50 min",
-    "description": "Broche final UNESCO (10–14 junio). Ciudad Medieval, Lindos, Kamiros, Filerimos, Monolithos, Embonas y regreso Open-Jaw a Madrid.",
-    "highlights": ["Palacio del Gran Maestre (20 €)", "Acrópolis de Lindos (20 €)", "Kamiros (10 €) & Filerimos (10 €)", "Monolithos & Embonas", "Kallithea Springs (5 €)"],
-    "hotel": "Opción A: Old Town Nest | Opción B (RECOM.): Semiramis City Hotel 4★ (+12 €, ascensor + parking + desay.)",
-    "carRent": "Enterprise / Avis Rodas (4 días — sin tope edad)",
-    "gmapsQuery": "https://www.google.com/maps/dir/Rhodes+Port/Lindos+Acropolis/Kamiros/Monolithos+Castle/Kallithea+Springs/Rhodes+Airport",
-    "justification": {
-      "badge": "4 noches (D18–D22)",
-      "days": 5,
-      "nights": 4,
-      "monuments": "Gran Maestre (20 €), Museo Arq. (10 €), Lindos (20 € — +116 m resbaladizo), Kamiros (10 €), Filerimos (10 €), Monte Smith y Monolithos (gratis). Sin ticket combinado.",
-      "beaches": "Bahía de San Pablo, Tsambika, Anthony Quinn y Kallithea Springs (5 €).",
-      "activities": "Alternativa C (Prasonisi + Ataviros) y E (Kallithea + Siete Manantiales / Epta Piges).",
-      "whyDays": "4 noches permiten visitar Rodas con calma antes del regreso RHO → ATH → MAD."
+      "badge": "Excursión (sin pernocta)",
+      "days": 1,
+      "nights": 0,
+      "monuments": "Kastro medieval, Museo Arqueológico (tumba bajo suelo de cristal), Museo Folclórico/Marítimo y ciudad sumergida de Ellinika.",
+      "beaches": "Playa de arena blanca Prassa (aguas turquesa y termales suaves).",
+      "activities": "Ferry local Panagia Faneromeni Pollonia ↔ Psathi (~12 € 2 pax I/V a pie). Visita a Skiadi (roca en forma de hongo). Opcional coche en Milos: Paleochori, Firiplaka, Mandrakia y Firopotamos.",
+      "whyDays": "A solo 25 min de Milos, sabor auténtico de Cícladas de hace 30 años con equilibrio real entre cultura, geología y playa."
     }
   }
 ]

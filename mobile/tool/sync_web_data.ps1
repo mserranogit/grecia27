@@ -92,8 +92,8 @@ Write-Host "`n=== Validación de integridad ===" -ForegroundColor Cyan
 if ($Parsed.ContainsKey("itinerario.json")) {
     $Days = $Parsed["itinerario.json"]
     Write-Host "  Días en itinerario.json   : $($Days.Count)"
-    if ($Days.Count -ne 22) {
-        $Errors += "Se esperaban 22 días en itinerario.json y hay $($Days.Count)"
+    if ($Days.Count -ne 18) {
+        $Errors += "Se esperaban 18 días en itinerario.json y hay $($Days.Count)"
     }
     foreach ($Day in $Days) {
         $DayNum = $Day.day
@@ -126,8 +126,8 @@ if ($Parsed.ContainsKey("islas.json")) {
 if ($Parsed.ContainsKey("alojamientos.json")) {
     $Accs = $Parsed["alojamientos.json"]
     Write-Host "  Alojamientos              : $($Accs.Count)"
-    if ($Accs.Count -ne 7) {
-        $Errors += "Se esperaban 7 alojamientos y hay $($Accs.Count)"
+    if ($Accs.Count -ne 5) {
+        $Errors += "Se esperaban 5 alojamientos y hay $($Accs.Count)"
     }
     foreach ($Acc in $Accs) {
         Test-Coords -Coords $Acc.coords -Context "alojamiento '$($Acc.id)'"
@@ -177,7 +177,7 @@ if ($Parsed.ContainsKey("monumentos.json")) {
 }
 
 if ($Parsed.ContainsKey("presupuesto.json")) {
-    Write-Host "  Presupuesto v2.0          : OK ($($Parsed['presupuesto.json'].resumen.presupuestoBase.totalDosPersonas) base Opción A)"
+    Write-Host "  Presupuesto v3.0          : OK ($($Parsed['presupuesto.json'].resumen.presupuestoBase.totalDosPersonas) base Opción A)"
 }
 
 if ($Warnings.Count -gt 0) {

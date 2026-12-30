@@ -1,7 +1,7 @@
 name: grecia2027_mobile
 description: "App móvil offline (Flutter · Android) para el viaje Grecia 2027: Islas Cícladas y Dodecaneso."
 publish_to: 'none'
-version: 1.0.0+1
+version: 1.1.0+2
 
 environment:
   sdk: ^3.14.4

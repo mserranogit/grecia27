@@ -35,7 +35,7 @@ USER_AGENT = "Grecia2027MobileRouteBuilder/1.0"
 # Distancia máxima (km) entre dos paradas consecutivas antes de asumir cruce marítimo o aéreo.
 MAX_ROAD_JUMP_KM = 90.0
 # En islas pequeñas, paradas muy cercanas (<2.5 km) con tipo paseo/monumento se pueden marcar a pie.
-WALKING_ISLAND_IDS = {"delos"}
+WALKING_ISLAND_IDS = {"delos", "koufonisia"}
 
 
 def haversine_km(lat1: float, lng1: float, lat2: float, lng2: float) -> float:
@@ -150,6 +150,12 @@ def classify_segment(
     if t1 == "port" and t2 == "port" and dist > 2.0:
         return "sea"
     if ("delos" in n1) != ("delos" in n2) and dist > 1.5:
+        return "sea"
+    if ("koufonisi" in n1 or "koufonisia" in n1) != ("koufonisi" in n2 or "koufonisia" in n2) and dist > 2.0:
+        return "sea"
+    if ("kimolos" in n1 or "psathi" in n1 or "ellinika" in n1 or "skiadi" in n1 or "prassa" in n1) != (
+        "kimolos" in n2 or "psathi" in n2 or "ellinika" in n2 or "skiadi" in n2 or "prassa" in n2
+    ) and dist > 2.0:
         return "sea"
     is_pounta_1 = "pounta" in n1 or "pounda" in n1
     is_pounta_2 = "pounta" in n2 or "pounda" in n2

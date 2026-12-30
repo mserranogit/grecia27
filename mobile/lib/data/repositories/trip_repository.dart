@@ -112,15 +112,13 @@ class TripRepository {
   late final Map<int, List<Flight>> _flightsByDay;
   late final Map<int, List<Ferry>> _ferriesByDay;
 
-  /// Mapa de las 21 pernoctas oficiales (Días 1–21) a su isla base de alojamiento.
+  /// Mapa de las 17 pernoctas oficiales v3.0 (Días 1–17) a su isla base de alojamiento.
   static const Map<String, List<int>> _accommodationNightsByIsland = {
     'mykonos': [1, 2, 3],
     'syros': [4, 5],
-    'paros': [6, 7, 8],
-    'naxos': [9, 10, 11],
-    'milos': [12, 13, 14],
-    'kos': [15, 16, 17],
-    'rodas': [18, 19, 20, 21],
+    'paros': [6, 7, 8, 9],
+    'naxos': [10, 11, 12, 13],
+    'milos': [14, 15, 16, 17],
   };
 
   void _buildIndexes() {
@@ -195,8 +193,13 @@ class TripRepository {
   Accommodation? getAccommodation(String accId) => _accById[accId];
 
   Accommodation? getAccommodationForIsland(String islandId) {
-    // Excursión Día 2 (Delos) duerme en la base de Mykonos.
-    final resolved = islandId == 'delos' ? 'mykonos' : islandId;
+    // Las excursiones de día duermen en su isla base.
+    final resolved = switch (islandId) {
+      'delos' => 'mykonos',
+      'koufonisia' => 'naxos',
+      'kimolos' => 'milos',
+      _ => islandId,
+    };
     return _accByIslandId[resolved];
   }
 
@@ -270,7 +273,12 @@ class TripRepository {
 
   // ---- Consultas de transporte ----
   CarRental? getCarRentalForIsland(String islandId) {
-    final resolved = islandId == 'delos' ? 'mykonos' : islandId;
+    final resolved = switch (islandId) {
+      'delos' => 'mykonos',
+      'koufonisia' => 'naxos',
+      'kimolos' => 'milos',
+      _ => islandId,
+    };
     return _carByIslandId[resolved];
   }
 

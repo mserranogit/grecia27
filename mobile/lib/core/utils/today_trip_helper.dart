@@ -20,7 +20,7 @@ class TodayTripStatus {
   final int? currentDayNumber;
 }
 
-/// Calcula si estamos antes, durante o después del viaje (24 mayo – 14 junio 2027).
+/// Calcula si estamos antes, durante o después del viaje (24 mayo – 10 junio 2027).
 TodayTripStatus computeTodayTripStatus({
   required DateTime now,
   required DateTime startDate,

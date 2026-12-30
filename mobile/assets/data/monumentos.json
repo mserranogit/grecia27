@@ -6,7 +6,10 @@
         "name": "Iglesia de Panagia Paraportiani",
         "desc": "Complejo de 5 iglesias blancas superpuestas (s. XV–XVII). Icono máximo de la arquitectura cicládica.",
         "location": "Barrio de Kastro, Chora de Mykonos",
-        "coords": [37.4471, 25.3256],
+        "coords": [
+          37.4471,
+          25.3256
+        ],
         "hours": "Exterior visible 24h",
         "priceGeneral": "Gratis",
         "priceSenior": "Gratis",
@@ -18,7 +21,10 @@
         "name": "Museo Arqueológico de Mykonos",
         "desc": "Pithos del s. VII a.C. con el relieve más antiguo del Caballo de Troya y ajuares de Rinia. Confirmar localmente posibles salas en rotación por obras.",
         "location": "Paseo del Puerto Viejo, Chora",
-        "coords": [37.4498, 25.3292],
+        "coords": [
+          37.4498,
+          25.3292
+        ],
         "hours": "09:00 – 16:00 (Martes cerrado)",
         "priceGeneral": "5,00 €",
         "priceSenior": "2,50 € (-50% UE mayo)",
@@ -30,7 +36,10 @@
         "name": "Faro Armenistis (1891)",
         "desc": "Faro histórico octogonal sobre el acantilado noroeste con vistas hacia Tinos.",
         "location": "Cabo Armenistis (Noroeste)",
-        "coords": [37.4925, 25.3155],
+        "coords": [
+          37.4925,
+          25.3155
+        ],
         "hours": "Acceso libre 24h",
         "priceGeneral": "Gratis",
         "priceSenior": "Gratis",
@@ -42,7 +51,10 @@
         "name": "Acrópolis Micénica de Paleokastro",
         "desc": "Restos de muralla del s. XIV a.C. y fortaleza medieval sobre colina.",
         "location": "Ano Mera (Colina Norte)",
-        "coords": [37.4582, 25.3945],
+        "coords": [
+          37.4582,
+          25.3945
+        ],
         "hours": "Acceso libre diurno",
         "priceGeneral": "Gratis",
         "priceSenior": "Gratis",
@@ -54,7 +66,10 @@
         "name": "Monasterio de Panagia Tourliani (1542)",
         "desc": "Campanario esculpido en mármol y retablo barroco florentino del siglo XVIII.",
         "location": "Plaza Central de Ano Mera",
-        "coords": [37.4485, 25.3925],
+        "coords": [
+          37.4485,
+          25.3925
+        ],
         "hours": "09:00 – 13:00 y 15:30 – 19:00",
         "priceGeneral": "2,00 € (museo donativo)",
         "priceSenior": "2,00 € (donativo)",
@@ -66,7 +81,10 @@
         "name": "Molinos de Viento de Kato Mili",
         "desc": "Los 5 molinos venecianos del siglo XVI alineados frente al mar.",
         "location": "Kato Mili, Chora",
-        "coords": [37.4435, 25.3255],
+        "coords": [
+          37.4435,
+          25.3255
+        ],
         "hours": "Exterior visible 24h",
         "priceGeneral": "Gratis",
         "priceSenior": "Gratis",
@@ -78,7 +96,10 @@
         "name": "Museo Marítimo del Egeo",
         "desc": "Maquetas navales desde la civilización minoica y mecanismo óptico original del Faro Armenistis.",
         "location": "Tria Pigadia, Chora",
-        "coords": [37.4452, 25.3298],
+        "coords": [
+          37.4452,
+          25.3298
+        ],
         "hours": "10:30 – 13:00 y 18:00 – 21:00",
         "priceGeneral": "4,00 – 5,00 €",
         "priceSenior": "2,00 – 2,50 €",
@@ -90,7 +111,10 @@
         "name": "Casa Tradicional de Lena",
         "desc": "Residencia burguesa del s. XIX anexa al Museo Folclórico con mobiliario original.",
         "location": "Tria Pigadia, Chora",
-        "coords": [37.4450, 25.3302],
+        "coords": [
+          37.445,
+          25.3302
+        ],
         "hours": "18:00 – 21:00 (cierra domingo)",
         "priceGeneral": "2,00 €",
         "priceSenior": "1,00 €",
@@ -107,7 +131,10 @@
         "name": "Santuario de Apolo y Artemisa",
         "desc": "Corazón sagrado de la Grecia Clásica. Templo de los Delios, Pórtico de Filipo V y Altar de los Cuernos. Sin apenas sombra ni bares: llevar 1,5 L agua/pax.",
         "location": "Yacimiento Arqueológico de Delos (Mar 25/05)",
-        "coords": [37.3998, 25.2672],
+        "coords": [
+          37.3998,
+          25.2672
+        ],
         "hours": "08:00 – 15:00 (Cierra lunes; SÍ abre martes)",
         "priceGeneral": "20,00 € (yacimiento + museo)",
         "priceSenior": "10,00 € (-50% UE mayo)",
@@ -119,7 +146,10 @@
         "name": "Terraza de los Leones de Mármol",
         "desc": "Leones arcaicos de mármol de Naxos (600 a.C.) junto al Lago Sagrado.",
         "location": "Sector Norte de la Vía Sacra",
-        "coords": [37.4022, 25.2678],
+        "coords": [
+          37.4022,
+          25.2678
+        ],
         "hours": "Incluido en horario de Delos",
         "priceGeneral": "Incluido (20,00 €)",
         "priceSenior": "Incluido (10,00 € mayo)",
@@ -131,7 +161,10 @@
         "name": "Barrio del Teatro y Casas de los Mosaicos",
         "desc": "Casas helenísticas con mosaicos intactos (Dioniso, Delfines, Máscaras).",
         "location": "Ladera Sur del Yacimiento",
-        "coords": [37.3975, 25.2695],
+        "coords": [
+          37.3975,
+          25.2695
+        ],
         "hours": "Incluido en horario de Delos",
         "priceGeneral": "Incluido (20,00 €)",
         "priceSenior": "Incluido (10,00 € mayo)",
@@ -143,7 +176,10 @@
         "name": "Museo Arqueológico de Delos",
         "desc": "Custodia los leones originales de mármol, estatuas votivas y frescos.",
         "location": "Interior del recinto arqueológico",
-        "coords": [37.4010, 25.2705],
+        "coords": [
+          37.401,
+          25.2705
+        ],
         "hours": "Incluido en horario de Delos",
         "priceGeneral": "Incluido (20,00 €)",
         "priceSenior": "Incluido (10,00 € mayo)",
@@ -155,7 +191,10 @@
         "name": "Monte Kynthos (113 m)",
         "desc": "Vista 360° de las Cícladas. Opcional: escaleras irregulares sin barandilla.",
         "location": "Cumbre meridional de Delos",
-        "coords": [37.3948, 25.2725],
+        "coords": [
+          37.3948,
+          25.2725
+        ],
         "hours": "Incluido en horario de Delos",
         "priceGeneral": "Incluido (20,00 €)",
         "priceSenior": "Incluido (10,00 € mayo)",
@@ -172,7 +211,10 @@
         "name": "Yacimiento de Kastri y Chalandriani (2800 a.C.)",
         "desc": "Fortaleza prehistórica cicládica (Keros-Syros) con necrópolis. Acceso por pista y sendero pedregoso con desnivel.",
         "location": "Meseta norte de Chalandriani",
-        "coords": [37.4952, 24.9355],
+        "coords": [
+          37.4952,
+          24.9355
+        ],
         "hours": "Acceso libre diurno",
         "priceGeneral": "Gratis",
         "priceSenior": "Gratis",
@@ -184,7 +226,10 @@
         "name": "Teatro Municipal Apolo (1864)",
         "desc": "Joya neoclásica inspirada en La Scala de Milán.",
         "location": "Plaza Vardaka, Ermoupoli",
-        "coords": [37.4445, 24.9435],
+        "coords": [
+          37.4445,
+          24.9435
+        ],
         "hours": "10:00 – 14:00 y 18:00 – 21:00 (cierra dom.)",
         "priceGeneral": "4,00 €",
         "priceSenior": "2,00 € (reducida)",
@@ -196,7 +241,10 @@
         "name": "Museo Arqueológico de Syros",
         "desc": "En el Ayuntamiento de Ernst Ziller: ídolos cicládicos y 'sartenes cicládicas'.",
         "location": "Plaza Miaouli, Ermoupoli",
-        "coords": [37.4448, 24.9422],
+        "coords": [
+          37.4448,
+          24.9422
+        ],
         "hours": "08:30 – 15:30 (Martes cerrado)",
         "priceGeneral": "5,00 €",
         "priceSenior": "2,50 € (-50% UE mayo)",
@@ -208,7 +256,10 @@
         "name": "Ciudadela Medieval de Ano Syros",
         "desc": "Burgo fortificado veneciano del s. XIII. Se puede subir en coche hasta la parte alta.",
         "location": "Ano Syros (Colina Norte)",
-        "coords": [37.4525, 24.9362],
+        "coords": [
+          37.4525,
+          24.9362
+        ],
         "hours": "Calles 24h; templos 10–13 / 17–20",
         "priceGeneral": "Gratis",
         "priceSenior": "Gratis",
@@ -225,7 +276,10 @@
         "name": "Basílica Panagia Ekatontapiliani",
         "desc": "Iglesia bizantina del s. IV fundada por Santa Elena, con baptisterio cruciforme intacto.",
         "location": "Parikia (200 m del puerto)",
-        "coords": [37.0845, 25.1525],
+        "coords": [
+          37.0845,
+          25.1525
+        ],
         "hours": "08:00 – 21:30 (Museo 09:30–14 / 18–21)",
         "priceGeneral": "Iglesia gratis / Museo 3,00 €",
         "priceSenior": "Iglesia gratis / Museo 2,00 €",
@@ -237,7 +291,10 @@
         "name": "Museo Arqueológico de Paros",
         "desc": "Nike Alada de Paros (470 a.C.), Gorgona y fragmento original del Marmor Parium.",
         "location": "Parikia",
-        "coords": [37.0852, 25.1542],
+        "coords": [
+          37.0852,
+          25.1542
+        ],
         "hours": "08:30 – 15:30 (Martes cerrado)",
         "priceGeneral": "5,00 €",
         "priceSenior": "2,50 € (-50% UE mayo)",
@@ -249,7 +306,10 @@
         "name": "Canteras Antiguas de Mármol de Marathi",
         "desc": "Exterior de las canteras del famoso mármol pario translúcido. No entrar a galerías oscuras sin guía.",
         "location": "Valle de Marathi",
-        "coords": [37.0695, 25.1835],
+        "coords": [
+          37.0695,
+          25.1835
+        ],
         "hours": "Acceso exterior libre diurno",
         "priceGeneral": "Gratis",
         "priceSenior": "Gratis",
@@ -261,13 +321,46 @@
         "name": "Kastro Veneciano de Naoussa",
         "desc": "Torre vigía veneciana del s. XV en la bocana del puerto.",
         "location": "Puerto de Naoussa",
-        "coords": [37.1255, 25.2415],
+        "coords": [
+          37.1255,
+          25.2415
+        ],
         "hours": "Exterior visible 24h",
         "priceGeneral": "Gratis",
         "priceSenior": "Gratis",
         "seasonBadge": "Gratis todo el año",
         "accessibility": "easy",
         "link": "https://paros.gr/"
+      },
+      {
+        "name": "Parque Ambiental de Paros y Cala Monastiri",
+        "desc": "Península protegida de Agios Ioannis Detis con senderos costeros suaves, rocas esculpidas, faro de Cabo Korakas y cala abrigada del viento.",
+        "location": "Península de Agios Ioannis Detis (frente a Naoussa)",
+        "coords": [
+          37.1525,
+          25.2312
+        ],
+        "hours": "Acceso libre 24h",
+        "priceGeneral": "Gratis",
+        "priceSenior": "Gratis",
+        "seasonBadge": "Gratis todo el año",
+        "accessibility": "easy",
+        "link": "https://www.parospark.com/"
+      },
+      {
+        "name": "Pueblos de Prodromos y Marpissa",
+        "desc": "Arquitectura tradicional cicládica con arcos blancos, molinos y silencio en el este de Paros, junto a las playas del sur (Golden Beach y Aliki).",
+        "location": "Este de Paros",
+        "coords": [
+          37.0537,
+          25.2528
+        ],
+        "hours": "Acceso libre 24h",
+        "priceGeneral": "Gratis",
+        "priceSenior": "Gratis",
+        "seasonBadge": "Gratis todo el año",
+        "accessibility": "easy",
+        "link": "https://www.paros.gr/"
       }
     ]
   },
@@ -278,7 +371,10 @@
         "name": "Gran Cueva de Antíparos (San Juan)",
         "desc": "Cavidad de 85 m con 411 escalones húmedos. Incluye Museo Histórico y Folclórico en Chora. No recomendada con problemas cardíacos, respiratorios o de rodilla.",
         "location": "Colina de Agios Ioannis (Dom 30/05)",
-        "coords": [37.0092, 25.0745],
+        "coords": [
+          37.0092,
+          25.0745
+        ],
         "hours": "10:00 – 16:00 (última entrada 15:30)",
         "priceGeneral": "6,00 €",
         "priceSenior": "6,00 € (municipal, sin dto. listado)",
@@ -290,7 +386,10 @@
         "name": "Kastro Veneciano de Chora",
         "desc": "Fortificación residencial de 1440, terreno llano y muy fotogénico.",
         "location": "Centro de Chora Antíparos",
-        "coords": [37.0402, 25.0805],
+        "coords": [
+          37.0402,
+          25.0805
+        ],
         "hours": "Acceso libre 24h",
         "priceGeneral": "Gratis",
         "priceSenior": "Gratis",
@@ -302,7 +401,10 @@
         "name": "Santuario Arcaico de Apolo en Despotiko",
         "desc": "Islote deshabitado frente a Agios Georgios con santuario del s. VI a.C.",
         "location": "Despotiko (barca local)",
-        "coords": [36.9698, 25.0215],
+        "coords": [
+          36.9698,
+          25.0215
+        ],
         "hours": "Mañanas (sujeto a mar)",
         "priceGeneral": "Yacimiento gratis / barca ~10–12 €",
         "priceSenior": "Yacimiento gratis / barca ~10–12 €",
@@ -319,7 +421,10 @@
         "name": "Portara de Apolo (Islote Palatia)",
         "desc": "Colosal puerta de mármol del 530 a.C., símbolo de Naxos. Cuidado con ráfagas de viento lateral.",
         "location": "Chora de Naxos",
-        "coords": [37.1105, 25.3722],
+        "coords": [
+          37.1105,
+          25.3722
+        ],
         "hours": "Acceso libre 24h",
         "priceGeneral": "Gratis",
         "priceSenior": "Gratis",
@@ -331,7 +436,10 @@
         "name": "Templo de Deméter en Sangri (Gyroulas)",
         "desc": "Santuario jónico de mármol (530 a.C.) con museo de sitio. Llevar efectivo (a menudo no hay datáfono).",
         "location": "Gyroulas / Sangri (Mié 02/06)",
-        "coords": [37.0295, 25.4312],
+        "coords": [
+          37.0295,
+          25.4312
+        ],
         "hours": "08:30 – 15:30 (Martes cerrado)",
         "priceGeneral": "5,00 €",
         "priceSenior": "5,00 € (junio: sin dto. 65+)",
@@ -343,7 +451,10 @@
         "name": "Kouros de Melanes (Flerio)",
         "desc": "Estatua inacabada de 6 m en jardín sombreado de limoneros y olivos.",
         "location": "Flerio / Melanes",
-        "coords": [37.0895, 25.4395],
+        "coords": [
+          37.0895,
+          25.4395
+        ],
         "hours": "Acceso libre diurno",
         "priceGeneral": "Gratis",
         "priceSenior": "Gratis",
@@ -355,7 +466,10 @@
         "name": "Kouros de Apollonas",
         "desc": "Gigante inacabado de 10,7 m y 80 toneladas aún unido a la roca madre.",
         "location": "Apollonas (Costa Norte)",
-        "coords": [37.1795, 25.5535],
+        "coords": [
+          37.1795,
+          25.5535
+        ],
         "hours": "Acceso libre diurno",
         "priceGeneral": "Gratis",
         "priceSenior": "Gratis",
@@ -367,7 +481,10 @@
         "name": "Museo Arqueológico (Exposición Temporal Saint Ursula)",
         "desc": "El edificio histórico del Kastro está CERRADO por renovación integral. La exposición temporal se visita en el Centro Cultural Saint Ursula (antiguo convento de las Ursulinas).",
         "location": "Chora (Kastro) — cerrado martes",
-        "coords": [37.1055, 25.3775],
+        "coords": [
+          37.1055,
+          25.3775
+        ],
         "hours": "09:00 – 14:00 (Martes cerrado)",
         "priceGeneral": "Gratis (exp. temporal)",
         "priceSenior": "Gratis",
@@ -379,13 +496,96 @@
         "name": "Iglesia Bizantina de Panagia Drosiani (s. VI)",
         "desc": "Una de las iglesias más antiguas de los Balcanes con frescos únicos paleocristianos.",
         "location": "Cerca de Moni / Halki (Valle de Tragea)",
-        "coords": [37.0782, 25.4955],
+        "coords": [
+          37.0782,
+          25.4955
+        ],
         "hours": "10:00 – 17:00",
         "priceGeneral": "Gratis (donativo voluntario)",
         "priceSenior": "Gratis",
         "seasonBadge": "Gratis todo el año",
         "accessibility": "easy",
         "link": "https://naxos.gr/"
+      },
+      {
+        "name": "Santuario de Dioniso en Yria",
+        "desc": "Templo arcaico de Dioniso rodeado de campos fértiles a 4 km de Chora (Opción B Día 13 en coche).",
+        "location": "Yria, oeste de Naxos",
+        "coords": [
+          37.0686,
+          25.3886
+        ],
+        "hours": "Acceso libre exterior",
+        "priceGeneral": "Gratis",
+        "priceSenior": "Gratis",
+        "seasonBadge": "Gratis todo el año",
+        "accessibility": "easy",
+        "link": "https://www.naxos.gr/"
+      },
+      {
+        "name": "Torre Bazeos (Monasterio de la Santa Cruz)",
+        "desc": "Torre fortificada del s. XVII que acoge exposiciones culturales y festivales de verano (Opción B Día 13).",
+        "location": "Interior de Naxos (camino a Halki)",
+        "coords": [
+          37.0528,
+          25.4303
+        ],
+        "hours": "10:00 – 17:00 (confirmar temporada)",
+        "priceGeneral": "4,00 € (opcional)",
+        "priceSenior": "4,00 € (opcional)",
+        "seasonBadge": "Opcional",
+        "accessibility": "easy",
+        "link": "https://www.bazeostower.gr/"
+      },
+      {
+        "name": "Bosque de Cedros de Alyko",
+        "desc": "Paraje natural protegido con enebros/cedros centenarios y dunas junto al mar frente a Hawaii Beach (Opción B Día 13).",
+        "location": "Península de Alyko, suroeste de Naxos",
+        "coords": [
+          36.9794,
+          25.3917
+        ],
+        "hours": "Acceso libre 24h",
+        "priceGeneral": "Gratis",
+        "priceSenior": "Gratis",
+        "seasonBadge": "Naturaleza gratis",
+        "accessibility": "easy",
+        "link": "https://www.naxos.gr/"
+      }
+    ]
+  },
+  {
+    "island": "Koufonisia",
+    "sites": [
+      {
+        "name": "Playa de Pori y Piscina Natural",
+        "desc": "Bahía turquesa y piscina excavada en la roca volcánica (acceso llano a pie o en barquito-taxi desde el puerto).",
+        "location": "Noreste de Ano Koufonisi",
+        "coords": [
+          36.9408,
+          25.6228
+        ],
+        "hours": "Acceso libre 24h",
+        "priceGeneral": "Gratis",
+        "priceSenior": "Gratis",
+        "seasonBadge": "Naturaleza gratis",
+        "accessibility": "easy",
+        "link": "https://www.koufonisia.gr/"
+      },
+      {
+        "name": "Cuevas Marinas Xylobatis y Ojo del Diablo",
+        "desc": "Formaciones marinas esculpidas por el Egeo en la costa oriental, muy accesibles en excursión en barco.",
+        "location": "Costa este de Ano Koufonisi",
+        "coords": [
+          36.9327,
+          25.6194
+        ],
+        "hours": "Acceso en barco / costa",
+        "priceGeneral": "Gratis",
+        "priceSenior": "Gratis",
+        "seasonBadge": "Naturaleza gratis",
+        "accessibility": "easy",
+        "link": "https://www.koufonisia.gr/"
       }
     ]
   },
@@ -396,7 +596,10 @@
         "name": "Teatro Romano de Milos",
         "desc": "Gradas de mármol blanco sobre la bahía de Klima. Recinto exterior gratuito.",
         "location": "Tripiti (Sáb 05/06)",
-        "coords": [36.7385, 24.4442],
+        "coords": [
+          36.7385,
+          24.4442
+        ],
         "hours": "Acceso libre diurno",
         "priceGeneral": "Gratis",
         "priceSenior": "Gratis",
@@ -408,7 +611,10 @@
         "name": "Catacumbas Paleocristianas de Milos",
         "desc": "Galerías subterráneas excavadas en toba volcánica (s. I–V d.C.). Escalones y luz tenue.",
         "location": "Tripiti (Sáb 05/06)",
-        "coords": [36.7395, 24.4415],
+        "coords": [
+          36.7395,
+          24.4415
+        ],
         "hours": "08:30 – 15:30 (Martes cerrado)",
         "priceGeneral": "10,00 €",
         "priceSenior": "10,00 € (junio: sin dto. 65+)",
@@ -420,7 +626,10 @@
         "name": "Lugar del Hallazgo de la Venus de Milo",
         "desc": "Emplazamiento exacto en olivar aterrazado donde apareció en 1820.",
         "location": "Entre Tripiti y el Teatro Romano",
-        "coords": [36.7390, 24.4435],
+        "coords": [
+          36.739,
+          24.4435
+        ],
         "hours": "Acceso libre 24h",
         "priceGeneral": "Gratis",
         "priceSenior": "Gratis",
@@ -432,7 +641,10 @@
         "name": "Museo Arqueológico de Milos (Plaka)",
         "desc": "Edificio neoclásico con réplica oficial en yeso de la Venus de Milo del Louvre.",
         "location": "Plaza principal de Plaka (Vie 04/06)",
-        "coords": [36.7442, 24.4215],
+        "coords": [
+          36.7442,
+          24.4215
+        ],
         "hours": "08:30 – 15:30 (Martes cerrado)",
         "priceGeneral": "5,00 €",
         "priceSenior": "5,00 € (junio: sin dto. 65+)",
@@ -444,191 +656,141 @@
         "name": "Kastro Veneciano de Plaka",
         "desc": "Cima volcánica con vistas 360° al atardecer. Subida con escaleras.",
         "location": "Plaka",
-        "coords": [36.7455, 24.4202],
+        "coords": [
+          36.7455,
+          24.4202
+        ],
         "hours": "Acceso libre 24h",
         "priceGeneral": "Gratis",
         "priceSenior": "Gratis",
         "seasonBadge": "Gratis todo el año",
         "accessibility": "demanding",
         "link": "https://milos.gr/"
-      }
-    ]
-  },
-  {
-    "island": "Kos",
-    "sites": [
-      {
-        "name": "Santuario del Asklepieion de Hipócrates",
-        "desc": "Tres terrazas monumentales del s. IV a.C. SÍ abre martes en verano. Preguntad por el bono 3 días (15 € con Casa Romana + Museo Arq. Kos).",
-        "location": "Platani, 4 km de Kos (Mar 08/06)",
-        "coords": [36.8775, 27.2565],
-        "hours": "08:00 – 20:00 (diario en verano)",
-        "priceGeneral": "8,00 – 15,00 € (presup. 15 € prudente)",
-        "priceSenior": "8,00 – 15,00 € (junio: sin dto. 65+)",
-        "seasonBadge": "🟡 Junio • Abierto martes",
-        "accessibility": "moderate",
-        "link": "https://tickets.hh.gr/"
       },
       {
-        "name": "Castillo de Neratzia (Caballeros)",
-        "desc": "Fortaleza reabierta tras las obras del sismo de 2017. ¡Cierra los martes! Visitar Lun 07 tarde (si hora) o Mié 09 mañana.",
-        "location": "Puerto de Kos Town",
-        "coords": [36.8975, 27.2905],
-        "hours": "08:30 – 15:30 (Martes cerrado)",
-        "priceGeneral": "5,00 €",
-        "priceSenior": "5,00 € (junio: sin dto. 65+)",
-        "seasonBadge": "🟡 Junio • Cierra martes",
-        "accessibility": "moderate",
-        "link": "https://tickets.hh.gr/"
-      },
-      {
-        "name": "Casa Romana de Kos",
-        "desc": "Domus del s. III d.C. con 36 salas y mosaicos. ¡Cierra los martes! Programada Lun 07 tarde o Mié 09.",
-        "location": "Av. Grigoriou V, Kos Town",
-        "coords": [36.8905, 27.2875],
-        "hours": "08:00 – 19:30 (Martes cerrado)",
-        "priceGeneral": "10,00 €",
-        "priceSenior": "10,00 € (junio: sin dto. 65+)",
-        "seasonBadge": "🟡 Junio • Cierra martes",
-        "accessibility": "easy",
-        "link": "https://tickets.hh.gr/"
-      },
-      {
-        "name": "Ágora Antigua de Kos",
-        "desc": "Extenso recinto urbano al aire libre con columnatas y basílicas.",
-        "location": "Centro de Kos Town",
-        "coords": [36.8935, 27.2895],
-        "hours": "08:00 – 20:00",
+        "name": "Playa Geotermal de Paleochori y Firiplaka",
+        "desc": "Costa volcánica sur con aguas templadas submarinas y tabernas que cocinan en la arena volcánica (Opción B Día 17).",
+        "location": "Costa sur de Milos",
+        "coords": [
+          36.6789,
+          24.518
+        ],
+        "hours": "Acceso libre 24h",
         "priceGeneral": "Gratis",
         "priceSenior": "Gratis",
-        "seasonBadge": "Gratis todo el año",
+        "seasonBadge": "Naturaleza gratis",
         "accessibility": "easy",
-        "link": "http://odysseus.culture.gr/"
+        "link": "https://www.milos.gr/"
       },
       {
-        "name": "Odeón Romano de Kos",
-        "desc": "Pequeño teatro del s. II d.C. con 14 filas de gradas de mármol.",
-        "location": "Kos Town",
-        "coords": [36.8895, 27.2855],
-        "hours": "08:30 – 15:30",
-        "priceGeneral": "Gratis",
-        "priceSenior": "Gratis",
-        "seasonBadge": "Gratis todo el año",
-        "accessibility": "easy",
-        "link": "http://odysseus.culture.gr/"
-      },
-      {
-        "name": "Fortaleza Medieval de Paleo Pyli",
-        "desc": "Ciudadela bizantina en roca. Subida pedregosa exigente (opcional solo mirador).",
-        "location": "Montes Dikaios (Pyli)",
-        "coords": [36.8435, 27.1895],
-        "hours": "Acceso libre diurno",
-        "priceGeneral": "Gratis",
-        "priceSenior": "Gratis",
-        "seasonBadge": "Gratis todo el año",
-        "accessibility": "demanding",
-        "link": "https://kos.gr/"
-      },
-      {
-        "name": "Basílica Paleocristiana de Agios Stefanos",
-        "desc": "Columnas del s. V d.C. literalmente al borde de la playa frente al islote de Kastri.",
-        "location": "Kefalos, Kos",
-        "coords": [36.7455, 26.9745],
+        "name": "Aldeas Pesqueras de Mandrakia y Firopotamos",
+        "desc": "Pequeños puertos con casitas tradicionales syrmata de colores excavadas en la roca volcánica (Opción B Día 17).",
+        "location": "Costa norte de Milos",
+        "coords": [
+          36.7525,
+          24.4488
+        ],
         "hours": "Acceso libre 24h",
         "priceGeneral": "Gratis",
         "priceSenior": "Gratis",
         "seasonBadge": "Gratis todo el año",
         "accessibility": "easy",
-        "link": "http://odysseus.culture.gr/"
+        "link": "https://www.milos.gr/"
       }
     ]
   },
   {
-    "island": "Rodas",
+    "island": "Kimolos",
     "sites": [
       {
-        "name": "Acrópolis de Lindos y Templo de Atenea",
-        "desc": "Fortaleza sobre roca de 116 m. Escalera de piedra pulida muy resbaladiza — ir a las 08:00 con calzado de agarre. No subir en burro.",
-        "location": "Lindos (Vie 11/06)",
-        "coords": [36.0915, 28.0875],
-        "hours": "08:00 – 20:00 (diario en verano)",
-        "priceGeneral": "20,00 €",
-        "priceSenior": "20,00 € (junio: sin dto. 65+)",
-        "seasonBadge": "🟡 Junio: tarifa general",
-        "accessibility": "demanding",
-        "link": "https://tickets.hh.gr/"
-      },
-      {
-        "name": "Palacio del Gran Maestre de los Caballeros",
-        "desc": "Colosal palacio gótico del s. XIV (UNESCO). Reforma 2025: sin ticket combinado antiguo.",
-        "location": "Ciudad Medieval (Jue 10/06)",
-        "coords": [36.4455, 28.2238],
-        "hours": "08:00 – 20:00 (diario en verano)",
-        "priceGeneral": "20,00 €",
-        "priceSenior": "20,00 € (junio: sin dto. 65+)",
-        "seasonBadge": "🟡 Junio: tarifa general",
-        "accessibility": "moderate",
-        "link": "https://tickets.hh.gr/"
-      },
-      {
-        "name": "Museo Arqueológico (Hospital de los Caballeros)",
-        "desc": "Edificio gótico con la Afrodita de Rodas y estelas funerarias.",
-        "location": "Plaza del Museo, Ciudad Medieval",
-        "coords": [36.4445, 28.2268],
-        "hours": "08:00 – 20:00 (diario en verano)",
-        "priceGeneral": "10,00 €",
-        "priceSenior": "10,00 € (junio: sin dto. 65+)",
-        "seasonBadge": "🟡 Junio: tarifa general",
-        "accessibility": "easy",
-        "link": "https://tickets.hh.gr/"
-      },
-      {
-        "name": "Yacimiento de la Antigua Kamiros",
-        "desc": "Urbe helenística completa sobre colina; poca sombra, ir temprano.",
-        "location": "Costa noroeste (Sáb 12/06)",
-        "coords": [36.3355, 27.9225],
-        "hours": "08:00 – 20:00 (verano)",
-        "priceGeneral": "10,00 €",
-        "priceSenior": "10,00 € (junio: sin dto. 65+)",
-        "seasonBadge": "🟡 Junio: tarifa general",
-        "accessibility": "moderate",
-        "link": "https://tickets.hh.gr/"
-      },
-      {
-        "name": "Acrópolis de Rodas (Monte Smith)",
-        "desc": "Estadio helenístico de 200 m, odeón y columnas del Templo de Apolo Pitio.",
-        "location": "Colina Monte Smith",
-        "coords": [36.4395, 28.2115],
-        "hours": "Acceso libre diurno",
+        "name": "Chorio y Kastro Medieval de Kimolos",
+        "desc": "Pueblo blanco laberíntico y silencioso en torno a una fortaleza veneciana intacta.",
+        "location": "Chorio, Kimolos",
+        "coords": [
+          36.7944,
+          24.576
+        ],
+        "hours": "Exterior libre 24h",
         "priceGeneral": "Gratis",
         "priceSenior": "Gratis",
         "seasonBadge": "Gratis todo el año",
         "accessibility": "easy",
-        "link": "http://odysseus.culture.gr/"
+        "link": "https://www.kimolos.gr/"
       },
       {
-        "name": "Acrópolis y Monasterio de Filerimos",
-        "desc": "Acropolis de Ialysos y paseo sombreado de cipreses con cruz panorámica.",
-        "location": "Monte Filerimos (Sáb 12/06)",
-        "coords": [36.3995, 28.1435],
-        "hours": "08:00 – 20:00 (verano)",
-        "priceGeneral": "10,00 €",
-        "priceSenior": "10,00 € (junio: sin dto. 65+)",
-        "seasonBadge": "🟡 Junio: tarifa general",
-        "accessibility": "moderate",
-        "link": "https://tickets.hh.gr/"
-      },
-      {
-        "name": "Termas de Kallithea Springs (opcional)",
-        "desc": "Pabellones art-déco italianos de 1929 sobre cala protegida. Muy accesible y agradable.",
-        "location": "Kallithea (9 km de Rodas)",
-        "coords": [36.3775, 28.2365],
-        "hours": "08:00 – 20:00 (mayo–octubre)",
-        "priceGeneral": "5,00 € (opcional)",
-        "priceSenior": "5,00 €",
-        "seasonBadge": "Opcional • Alt. E",
+        "name": "Museo Arqueológico de Kimolos",
+        "desc": "Mansión del s. XIX frente a Panagia Odigitria con piezas de Ellinika y suelo de cristal sobre una tumba antigua reconstruida.",
+        "location": "Chorio, Kimolos",
+        "coords": [
+          36.7948,
+          24.5767
+        ],
+        "hours": "Confirmar horario local",
+        "priceGeneral": "Confirmar en destino",
+        "priceSenior": "Confirmar en destino",
+        "seasonBadge": "Cultura íntima",
         "accessibility": "easy",
-        "link": "https://www.kallitheasprings.com/"
+        "link": "https://www.kimolos.gr/"
+      },
+      {
+        "name": "Museo Folclórico y Marítimo de Kimolos",
+        "desc": "Dentro de las murallas del Kastro: mobiliario del s. XIX, telares y tradición marinera local.",
+        "location": "Kastro de Chorio, Kimolos",
+        "coords": [
+          36.7942,
+          24.5756
+        ],
+        "hours": "Confirmar horario local",
+        "priceGeneral": "Donativo / confirmar",
+        "priceSenior": "Donativo / confirmar",
+        "seasonBadge": "Cultura íntima",
+        "accessibility": "easy",
+        "link": "https://www.kimolos.gr/"
+      },
+      {
+        "name": "Ciudad Antigua Sumergida de Ellinika",
+        "desc": "Restos parcialmente sumergidos y tumbas excavadas en la roca junto a la orilla frente al islote de Daskaleio.",
+        "location": "Costa suroeste de Kimolos",
+        "coords": [
+          36.7852,
+          24.5453
+        ],
+        "hours": "Acceso libre 24h",
+        "priceGeneral": "Gratis",
+        "priceSenior": "Gratis",
+        "seasonBadge": "Gratis todo el año",
+        "accessibility": "easy",
+        "link": "https://www.kimolos.gr/"
+      },
+      {
+        "name": "Roca Volcánica de Skiadi",
+        "desc": "Monumento natural protegido: roca gigante en forma de hongo esculpida por el viento (taxi + paseo).",
+        "location": "Interior oeste de Kimolos",
+        "coords": [
+          36.795,
+          24.5446
+        ],
+        "hours": "Acceso libre diurno",
+        "priceGeneral": "Gratis",
+        "priceSenior": "Gratis",
+        "seasonBadge": "Naturaleza gratis",
+        "accessibility": "moderate",
+        "link": "https://www.kimolos.gr/"
+      },
+      {
+        "name": "Playa de Prassa",
+        "desc": "Arena blanca finísima de caliza y aguas turquesas poco profundas con manantial termal suave en un extremo.",
+        "location": "Noreste de Kimolos",
+        "coords": [
+          36.8091,
+          24.5974
+        ],
+        "hours": "Acceso libre 24h",
+        "priceGeneral": "Gratis",
+        "priceSenior": "Gratis",
+        "seasonBadge": "Playa gratis",
+        "accessibility": "easy",
+        "link": "https://www.kimolos.gr/"
       }
     ]
   }

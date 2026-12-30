@@ -16,17 +16,17 @@ void main() {
     searchEngine = GlobalSearchEngine(repo);
   });
 
-  test('Loads all 10 offline datasets with expected counts', () {
-    expect(repo.days.length, 22);
+  test('Loads all 10 offline datasets v3.0 with expected counts', () {
+    expect(repo.days.length, 18);
     expect(repo.islands.length, 8);
-    expect(repo.accommodations.length, 7);
-    expect(repo.flights.length, 3);
-    expect(repo.ferries.length, 7);
-    expect(repo.carRentalData.rentals.length, 7);
+    expect(repo.accommodations.length, 5);
+    expect(repo.flights.length, 2);
+    expect(repo.ferries.length, 8);
+    expect(repo.carRentalData.rentals.length, 5);
     expect(repo.monumentGroups.length, 9);
-    expect(repo.allMonuments.length, 49);
-    expect(repo.budget.baseOptionA.totalTwoPax, '5.609 €');
-    expect(repo.routes.osrmSegmentsTotal, 144);
+    expect(repo.allMonuments.length, 50);
+    expect(repo.budget.baseOptionA.totalTwoPax, '4.576 €');
+    expect(repo.budget.baseOptionB.totalTwoPax, '4.967 €');
     expect(repo.routes.fallbackSegmentsTotal, 0);
   });
 
@@ -37,18 +37,23 @@ void main() {
     expect(repo.getTransportsForDay(2).carRental?.islandId, 'mykonos');
     expect(repo.getTransportsForDay(2).ferries, isNotEmpty);
 
-    // Exactamente 21 pernoctas mapeadas (Días 1..21) y Día 22 de regreso sin pernocta
-    for (var d = 1; d <= 21; d++) {
+    // Día 13 es excursión a Koufonisia durmiendo en Naxos
+    expect(repo.getIslandForDay(13)?.id, 'koufonisia');
+    expect(repo.getAccommodationForDay(13)?.id, 'acc-4');
+    expect(repo.getTransportsForDay(13).carRental?.islandId, 'naxos');
+
+    // Día 17 es excursión a Kimolos durmiendo en Milos
+    expect(repo.getIslandForDay(17)?.id, 'kimolos');
+    expect(repo.getAccommodationForDay(17)?.id, 'acc-5');
+    expect(repo.getTransportsForDay(17).carRental?.islandId, 'milos');
+
+    // Exactamente 17 pernoctas mapeadas (Días 1..17) y Día 18 de regreso sin pernocta
+    for (var d = 1; d <= 17; d++) {
       expect(repo.getAccommodationForDay(d), isNotNull, reason: 'Día $d sin alojamiento');
     }
-    expect(repo.getAccommodationForDay(22), isNull);
-    expect(repo.getTransportsForDay(22).flights, isNotEmpty);
-
-    // Día 15 tiene vuelo conectado MLO -> ATH -> KGS y coche en Kos
-    final d15 = repo.getTransportsForDay(15);
-    expect(d15.flights.length, 1);
-    expect(d15.flights.first.layover?.code, 'ATH');
-    expect(d15.carRental?.islandId, 'kos');
+    expect(repo.getAccommodationForDay(18), isNull);
+    expect(repo.getTransportsForDay(18).flights, isNotEmpty);
+    expect(repo.getTransportsForDay(18).flights.first.layover?.code, 'ATH');
 
     // Polilínea OSRM de Día 7 (Chora Antíparos -> Playa de Soros) se decodifica correctamente
     final d7Route = repo.getRouteForDay(7);
@@ -65,27 +70,14 @@ void main() {
     expect(repo.getDaysForMonument(delosMonuments.first.id).map((d) => d.day), contains(2));
   });
 
-  test('Global search is accent-insensitive and groups relevant results', () {
-    // Buscar sin tildes debe encontrar "Antíparos" / "Día 15" / "Ekatontapiliani"
-    final antiparosHits = searchEngine.search('antiparos');
-    expect(antiparosHits, isNotEmpty);
-    expect(
-      antiparosHits.any((r) => r.category == SearchCategory.monument),
-      isTrue,
-    );
-
-    final day15 = searchEngine.search('dia 15');
-    expect(day15.first.routePath, '/days/15');
-
-    final avisGrouped = searchEngine.searchGrouped('avis');
-    expect(avisGrouped[SearchCategory.transport], isNotEmpty);
-
-    final blueStar = searchEngine.search('blue star');
-    expect(blueStar.any((r) => r.title.contains('Ferry')), isTrue);
-
-    final naoussa = searchEngine.search('naoussa');
-    expect(naoussa.any((r) => r.category == SearchCategory.accommodation), isTrue);
-
+  test('Global search is accent-insensitive and finds new v3.0 islands', () {
+    expect(searchEngine.search('antiparos').any((r) => r.category == SearchCategory.monument), isTrue);
+    expect(searchEngine.search('koufonisia'), isNotEmpty);
+    expect(searchEngine.search('kimolos'), isNotEmpty);
+    expect(searchEngine.search('dia 13').first.routePath, '/days/13');
+    expect(searchEngine.searchGrouped('avis')[SearchCategory.transport], isNotEmpty);
+    expect(searchEngine.search('blue star').any((r) => r.title.contains('Ferry')), isTrue);
+    expect(searchEngine.search('naoussa').any((r) => r.category == SearchCategory.accommodation), isTrue);
     expect(searchEngine.search('   '), isEmpty);
   });
 }

@@ -63,9 +63,9 @@ class _TransportPageState extends ConsumerState<TransportPage> {
             child: Row(
               children: [
                 for (final (id, label, icon) in const [
-                  ('flights', 'Vuelos (3)', Icons.flight_takeoff_rounded),
-                  ('ferries', 'Ferris (7)', Icons.directions_boat_rounded),
-                  ('cars', 'Coches (21d)', Icons.directions_car_rounded),
+                  ('flights', 'Vuelos (2)', Icons.flight_takeoff_rounded),
+                  ('ferries', 'Ferris (8)', Icons.directions_boat_rounded),
+                  ('cars', 'Coches (17d)', Icons.directions_car_rounded),
                 ])
                   Expanded(
                     child: Padding(

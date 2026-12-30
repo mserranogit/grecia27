@@ -331,7 +331,5 @@ String _carIslandToId(String name) {
   if (n.contains('paros')) return 'paros';
   if (n.contains('naxos')) return 'naxos';
   if (n.contains('milos')) return 'milos';
-  if (n.contains('kos')) return 'kos';
-  if (n.contains('rodas')) return 'rodas';
   return n.trim();
 }
