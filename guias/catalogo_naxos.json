@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "islandId": "naxos",
+  "islandName": "Naxos",
+  "language": "es-ES",
+  "updatedAt": "2026-12-30",
+  "totalTracks": 10,
+  "estimatedTotalMinutes": 12.57,
+  "tracks": [
+    {
+      "trackId": "naxos_00_historia",
+      "order": 0,
+      "type": "history",
+      "monumentId": null,
+      "dayNumbers": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "title": "Historia general de Naxos: la isla fértil de Dioniso, Ariadna y el mármol eterno",
+      "estimatedMinutes": 1.96,
+      "scriptPath": "guias/naxos/texto/00_historia_general_naxos.md",
+      "audioFile": "naxos_00_historia.m4a",
+      "audioPath": "guias/naxos/audio/naxos_00_historia.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 117.5,
+      "sizeBytes": 1413807,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "naxos_01_portara",
+      "order": 1,
+      "type": "monument",
+      "monumentId": "naxos_0",
+      "dayNumbers": [
+        10
+      ],
+      "title": "Portara de Apolo (Islote Palatia)",
+      "estimatedMinutes": 1.36,
+      "scriptPath": "guias/naxos/texto/01_portara_de_apolo.md",
+      "audioFile": "naxos_01_portara.m4a",
+      "audioPath": "guias/naxos/audio/naxos_01_portara.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 81.7,
+      "sizeBytes": 961321,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "naxos_02_demeter_sangri",
+      "order": 2,
+      "type": "monument",
+      "monumentId": "naxos_1",
+      "dayNumbers": [
+        11
+      ],
+      "title": "Templo de Deméter en Sangri (Gyroulas)",
+      "estimatedMinutes": 1.27,
+      "scriptPath": "guias/naxos/texto/02_templo_demeter_sangri.md",
+      "audioFile": "naxos_02_demeter_sangri.m4a",
+      "audioPath": "guias/naxos/audio/naxos_02_demeter_sangri.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 76.2,
+      "sizeBytes": 922182,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "naxos_03_kouros_melanes",
+      "order": 3,
+      "type": "monument",
+      "monumentId": "naxos_2",
+      "dayNumbers": [
+        12
+      ],
+      "title": "Kouros de Melanes (Flerio)",
+      "estimatedMinutes": 1.13,
+      "scriptPath": "guias/naxos/texto/03_kouros_de_melanes.md",
+      "audioFile": "naxos_03_kouros_melanes.m4a",
+      "audioPath": "guias/naxos/audio/naxos_03_kouros_melanes.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 68.0,
+      "sizeBytes": 813344,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "naxos_04_kouros_apollonas",
+      "order": 4,
+      "type": "monument",
+      "monumentId": "naxos_3",
+      "dayNumbers": [
+        12
+      ],
+      "title": "Kouros de Apollonas",
+      "estimatedMinutes": 1.14,
+      "scriptPath": "guias/naxos/texto/04_kouros_de_apollonas.md",
+      "audioFile": "naxos_04_kouros_apollonas.m4a",
+      "audioPath": "guias/naxos/audio/naxos_04_kouros_apollonas.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 68.2,
+      "sizeBytes": 822363,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "naxos_05_museo_arqueologico",
+      "order": 5,
+      "type": "monument",
+      "monumentId": "naxos_4",
+      "dayNumbers": [
+        10
+      ],
+      "title": "Museo Arqueológico de Naxos (Exposición Temporal Saint Ursula)",
+      "estimatedMinutes": 1.17,
+      "scriptPath": "guias/naxos/texto/05_museo_arqueologico_naxos.md",
+      "audioFile": "naxos_05_museo_arqueologico.m4a",
+      "audioPath": "guias/naxos/audio/naxos_05_museo_arqueologico.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 70.2,
+      "sizeBytes": 842503,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "naxos_06_panagia_drosiani",
+      "order": 6,
+      "type": "monument",
+      "monumentId": "naxos_5",
+      "dayNumbers": [
+        11
+      ],
+      "title": "Iglesia Bizantina de Panagia Drosiani (s. VI)",
+      "estimatedMinutes": 1.23,
+      "scriptPath": "guias/naxos/texto/06_panagia_drosiani.md",
+      "audioFile": "naxos_06_panagia_drosiani.m4a",
+      "audioPath": "guias/naxos/audio/naxos_06_panagia_drosiani.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 74.0,
+      "sizeBytes": 887320,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "naxos_07_santuario_yria",
+      "order": 7,
+      "type": "monument",
+      "monumentId": "naxos_6",
+      "dayNumbers": [
+        13
+      ],
+      "title": "Santuario de Dioniso en Yria",
+      "estimatedMinutes": 1.12,
+      "scriptPath": "guias/naxos/texto/07_santuario_yria.md",
+      "audioFile": "naxos_07_santuario_yria.m4a",
+      "audioPath": "guias/naxos/audio/naxos_07_santuario_yria.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 67.2,
+      "sizeBytes": 793384,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "naxos_08_torre_bazeos",
+      "order": 8,
+      "type": "monument",
+      "monumentId": "naxos_7",
+      "dayNumbers": [
+        13
+      ],
+      "title": "Torre Bazeos (Monasterio de la Santa Cruz)",
+      "estimatedMinutes": 1.06,
+      "scriptPath": "guias/naxos/texto/08_torre_bazeos.md",
+      "audioFile": "naxos_08_torre_bazeos.m4a",
+      "audioPath": "guias/naxos/audio/naxos_08_torre_bazeos.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 63.4,
+      "sizeBytes": 763246,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "naxos_09_bosque_alyko",
+      "order": 9,
+      "type": "monument",
+      "monumentId": "naxos_8",
+      "dayNumbers": [
+        13
+      ],
+      "title": "Bosque de Cedros de Alyko",
+      "estimatedMinutes": 1.13,
+      "scriptPath": "guias/naxos/texto/09_bosque_cedros_alyko.md",
+      "audioFile": "naxos_09_bosque_alyko.m4a",
+      "audioPath": "guias/naxos/audio/naxos_09_bosque_alyko.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 68.0,
+      "sizeBytes": 802048,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    }
+  ],
+  "totalDurationSeconds": 754.4,
+  "totalSizeBytes": 9021518,
+  "voice": "es-ES-ElviraNeural",
+  "rate": "-5%",
+  "format": "m4a (AAC 96 kbps, 44.1 kHz, mono, -16 LUFS)"
+}

@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "islandId": "milos",
+  "islandName": "Milos",
+  "language": "es-ES",
+  "updatedAt": "2026-12-30",
+  "totalTracks": 8,
+  "estimatedTotalMinutes": 9.58,
+  "tracks": [
+    {
+      "trackId": "milos_00_historia",
+      "order": 0,
+      "type": "history",
+      "monumentId": null,
+      "dayNumbers": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "title": "Historia general de Milos: la isla de los mil colores volcánicos y la Venus",
+      "estimatedMinutes": 1.8,
+      "scriptPath": "guias/milos/texto/00_historia_general_milos.md",
+      "audioFile": "milos_00_historia.m4a",
+      "audioPath": "guias/milos/audio/milos_00_historia.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 107.8,
+      "sizeBytes": 1291149,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "milos_01_teatro_romano",
+      "order": 1,
+      "type": "monument",
+      "monumentId": "milos_0",
+      "dayNumbers": [
+        15
+      ],
+      "title": "Teatro Romano de Milos",
+      "estimatedMinutes": 1.06,
+      "scriptPath": "guias/milos/texto/01_teatro_romano_milos.md",
+      "audioFile": "milos_01_teatro_romano.m4a",
+      "audioPath": "guias/milos/audio/milos_01_teatro_romano.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 63.5,
+      "sizeBytes": 765814,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "milos_02_catacumbas",
+      "order": 2,
+      "type": "monument",
+      "monumentId": "milos_1",
+      "dayNumbers": [
+        15
+      ],
+      "title": "Catacumbas Paleocristianas de Milos",
+      "estimatedMinutes": 1.26,
+      "scriptPath": "guias/milos/texto/02_catacumbas_milos.md",
+      "audioFile": "milos_02_catacumbas.m4a",
+      "audioPath": "guias/milos/audio/milos_02_catacumbas.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 75.6,
+      "sizeBytes": 907954,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "milos_03_hallazgo_venus",
+      "order": 3,
+      "type": "monument",
+      "monumentId": "milos_2",
+      "dayNumbers": [
+        15
+      ],
+      "title": "Lugar del Hallazgo de la Venus de Milo",
+      "estimatedMinutes": 1.36,
+      "scriptPath": "guias/milos/texto/03_hallazgo_venus_de_milo.md",
+      "audioFile": "milos_03_hallazgo_venus.m4a",
+      "audioPath": "guias/milos/audio/milos_03_hallazgo_venus.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 81.5,
+      "sizeBytes": 971553,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "milos_04_museo_arqueologico",
+      "order": 4,
+      "type": "monument",
+      "monumentId": "milos_3",
+      "dayNumbers": [
+        14
+      ],
+      "title": "Museo Arqueológico de Milos (Plaka)",
+      "estimatedMinutes": 1.09,
+      "scriptPath": "guias/milos/texto/04_museo_arqueologico_milos.md",
+      "audioFile": "milos_04_museo_arqueologico.m4a",
+      "audioPath": "guias/milos/audio/milos_04_museo_arqueologico.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 65.4,
+      "sizeBytes": 778636,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "milos_05_kastro_plaka",
+      "order": 5,
+      "type": "monument",
+      "monumentId": "milos_4",
+      "dayNumbers": [
+        14
+      ],
+      "title": "Kastro Veneciano de Plaka",
+      "estimatedMinutes": 0.93,
+      "scriptPath": "guias/milos/texto/05_kastro_plaka.md",
+      "audioFile": "milos_05_kastro_plaka.m4a",
+      "audioPath": "guias/milos/audio/milos_05_kastro_plaka.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 55.6,
+      "sizeBytes": 666803,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "milos_06_paleochori_firiplaka",
+      "order": 6,
+      "type": "monument",
+      "monumentId": "milos_5",
+      "dayNumbers": [
+        17
+      ],
+      "title": "Playa Geotermal de Paleochori y Firiplaka",
+      "estimatedMinutes": 1.04,
+      "scriptPath": "guias/milos/texto/06_paleochori_y_firiplaka.md",
+      "audioFile": "milos_06_paleochori_firiplaka.m4a",
+      "audioPath": "guias/milos/audio/milos_06_paleochori_firiplaka.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 62.5,
+      "sizeBytes": 740731,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "milos_07_mandrakia_firopotamos",
+      "order": 7,
+      "type": "monument",
+      "monumentId": "milos_6",
+      "dayNumbers": [
+        17
+      ],
+      "title": "Aldeas Pesqueras de Mandrakia y Firopotamos",
+      "estimatedMinutes": 1.05,
+      "scriptPath": "guias/milos/texto/07_mandrakia_y_firopotamos.md",
+      "audioFile": "milos_07_mandrakia_firopotamos.m4a",
+      "audioPath": "guias/milos/audio/milos_07_mandrakia_firopotamos.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 62.8,
+      "sizeBytes": 745179,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    }
+  ],
+  "totalDurationSeconds": 574.7,
+  "totalSizeBytes": 6867819,
+  "voice": "es-ES-ElviraNeural",
+  "rate": "-5%",
+  "format": "m4a (AAC 96 kbps, 44.1 kHz, mono, -16 LUFS)"
+}

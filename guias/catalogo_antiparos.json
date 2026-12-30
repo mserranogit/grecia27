@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "islandId": "antiparos",
+  "islandName": "Antíparos",
+  "language": "es-ES",
+  "updatedAt": "2026-12-30",
+  "totalTracks": 4,
+  "estimatedTotalMinutes": 5.43,
+  "tracks": [
+    {
+      "trackId": "antiparos_00_historia",
+      "order": 0,
+      "type": "history",
+      "monumentId": null,
+      "dayNumbers": [
+        7
+      ],
+      "title": "Historia general de Antíparos: la hermana serena de Paros",
+      "estimatedMinutes": 1.42,
+      "scriptPath": "guias/antiparos/texto/00_historia_general_antiparos.md",
+      "audioFile": "antiparos_00_historia.m4a",
+      "audioPath": "guias/antiparos/audio/antiparos_00_historia.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 85.4,
+      "sizeBytes": 1025463,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "antiparos_01_cueva",
+      "order": 1,
+      "type": "monument",
+      "monumentId": "antiparos_0",
+      "dayNumbers": [
+        7
+      ],
+      "title": "Gran Cueva de Antíparos (San Juan)",
+      "estimatedMinutes": 1.55,
+      "scriptPath": "guias/antiparos/texto/01_gran_cueva_antiparos.md",
+      "audioFile": "antiparos_01_cueva.m4a",
+      "audioPath": "guias/antiparos/audio/antiparos_01_cueva.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 92.9,
+      "sizeBytes": 1092481,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "antiparos_02_kastro_chora",
+      "order": 2,
+      "type": "monument",
+      "monumentId": "antiparos_1",
+      "dayNumbers": [
+        7
+      ],
+      "title": "Kastro Veneciano de Chora",
+      "estimatedMinutes": 1.2,
+      "scriptPath": "guias/antiparos/texto/02_kastro_chora_antiparos.md",
+      "audioFile": "antiparos_02_kastro_chora.m4a",
+      "audioPath": "guias/antiparos/audio/antiparos_02_kastro_chora.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 71.8,
+      "sizeBytes": 836685,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "antiparos_03_despotiko",
+      "order": 3,
+      "type": "monument",
+      "monumentId": "antiparos_2",
+      "dayNumbers": [
+        7
+      ],
+      "title": "Santuario Arcaico de Apolo en Despotiko",
+      "estimatedMinutes": 1.26,
+      "scriptPath": "guias/antiparos/texto/03_santuario_despotiko.md",
+      "audioFile": "antiparos_03_despotiko.m4a",
+      "audioPath": "guias/antiparos/audio/antiparos_03_despotiko.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 75.7,
+      "sizeBytes": 898687,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    }
+  ],
+  "totalDurationSeconds": 325.8,
+  "totalSizeBytes": 3853316,
+  "voice": "es-ES-ElviraNeural",
+  "rate": "-5%",
+  "format": "m4a (AAC 96 kbps, 44.1 kHz, mono, -16 LUFS)"
+}

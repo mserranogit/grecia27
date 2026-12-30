@@ -2,48 +2,42 @@
 
 Carpeta maestra **compartida entre la versión web (`web/`) y la aplicación móvil Flutter (`mobile/`)**.
 
+## Resumen completado (Itinerario v3.0 — 9 islas cicládicas)
+
+- **Total de pistas:** 61 (9 historias generales + 50 monumentos/parajes, con 2 piezas divididas en parte 1/2 y 2/2).
+- **Cobertura de monumentos:** 50 / 50 (100%).
+- **Duración total:** 100,75 min (~1 h 41 min).
+- **Tamaño total:** 68,81 MB.
+- **Voz y formato:** `es-ES-ElviraNeural`, ritmo `-5%`, **M4A (AAC 96 kbps, 44,1 kHz, mono, `-16 LUFS`, `+faststart`)**.
+
+| Isla | Catálogo | Pistas | Duración | Tamaño | Carpeta |
+|---|---|---|---|---|---|
+| **Mykonos** | `catalogo_mykonos.json` | 10 | 24,29 min | 16,59 MB | `guias/mykonos/` |
+| **Delos (UNESCO)** | `catalogo_delos.json` | 7 | 17,02 min | 11,63 MB | `guias/delos/` |
+| **Syros** | `catalogo_syros.json` | 5 | 11,13 min | 7,59 MB | `guias/syros/` |
+| **Paros** | `catalogo_paros.json` | 7 | 11,01 min | 7,50 MB | `guias/paros/` |
+| **Antíparos** | `catalogo_antiparos.json` | 4 | 5,43 min | 3,67 MB | `guias/antiparos/` |
+| **Naxos** | `catalogo_naxos.json` | 10 | 12,57 min | 8,60 MB | `guias/naxos/` |
+| **Koufonisia** | `catalogo_koufonisia.json` | 3 | 3,09 min | 2,12 MB | `guias/koufonisia/` |
+| **Milos** | `catalogo_milos.json` | 8 | 9,58 min | 6,55 MB | `guias/milos/` |
+| **Kimolos** | `catalogo_kimolos.json` | 7 | 6,62 min | 4,55 MB | `guias/kimolos/` |
+| **TOTAL** | **9 catálogos** | **61** | **100,75 min** | **68,81 MB** | — |
+
 ## Convención de organización
 
 ```text
 guias/
 ├── README.md
-├── catalogo_mykonos.json          # Índice estructurado de pistas (vinculadas a monumentId)
-├── catalogo_delos.json            # Índice estructurado de pistas de Delos (UNESCO)
-├── mykonos/
-│   ├── texto/                     # Guiones en Markdown listos para leer o narrar
-│   │   ├── 00_historia_general_mykonos.md
-│   │   ├── 01_panagia_paraportiani.md
-│   │   ├── 02a_museo_arqueologico_historia_rinia.md
-│   │   ├── 02b_museo_arqueologico_pithos_troya.md
-│   │   ├── 03_faro_armenistis.md
-│   │   ├── 04_paleokastro_ano_mera.md
-│   │   ├── 05_monasterio_panagia_tourliani.md
-│   │   ├── 06_molinos_kato_mili_y_little_venice.md
-│   │   ├── 07_museo_maritimo_del_egeo.md
-│   │   └── 08_casa_tradicional_de_lena.md
-│   └── audio/                     # Audios generados (.m4a)
-└── delos/
-    ├── texto/
-    │   ├── 00_historia_general_delos.md
-    │   ├── 01_santuario_apolo_y_artemisa.md
-    │   ├── 02_terraza_de_los_leones.md
-    │   ├── 03a_teatro_y_gran_cisterna.md
-    │   ├── 03b_casas_de_los_mosaicos.md
-    │   ├── 04_museo_arqueologico_delos.md
-    │   └── 05_monte_kynthos.md
-    └── audio/                     # Audios generados (.m4a)
+├── generar_audios.py              # Script generador (edge-tts + ffmpeg loudnorm + mutagen)
+├── catalogo_<isla>.json           # Índice estructurado vinculado a monumentId y días
+└── <isla>/
+    ├── texto/                     # Guiones en Markdown (guion limpio + notas prácticas)
+    └── audio/                     # Audios M4A normalizados servidos en /guias/<isla>/audio/
 ```
 
-## Estructura de cada guion (`.md`)
+## Integración web
 
-1. **Metadatos** (ID de pista, `monumentId`, duración estimada, momento recomendado).
-2. **Sección `## Guion de narración`**: texto limpio y conversacional en español, listo para leer en voz alta o convertir directamente a audio **M4A/MP3** con voz IA natural (sin URLs ni listas robóticas).
-3. **Sección `## Notas prácticas (no narrar)`**: horarios, tarifas UE 65+ y accesibilidad, separada del guion hablado para que el generador de voz no la lea.
-
-## Estado por isla (Itinerario v3.0 — solo Cícladas)
-- [x] Mykonos (10 pistas, 24,29 min)
-- [x] Delos (UNESCO) (7 pistas, 17,02 min)
-- [ ] Syros
-- [ ] Paros y Antíparos
-- [ ] Naxos y Koufonisia
-- [ ] Milos y Kimolos
+La web (`web/`) carga dinámicamente los 9 catálogos desde `./guias/catalogo_<isla>.json` mediante `web/js/audioguides.js` + `web/css/audioguides.css`, e incluye:
+- Sección dedicada **🎧 Audioguías** en el menú lateral (`CULTURA`) con pestañas por isla, buscador, lector de guiones y descarga M4A.
+- **Reproductor persistente inferior** (play/pausa, anterior/siguiente, `-15s / +15s`, barra de progreso, velocidad `0.9×–1.25×` y botón de guion).
+- Botones de escucha integrados en **Monumentos**, **Programa por isla** y **Programa diario**.

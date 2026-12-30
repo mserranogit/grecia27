@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "islandId": "koufonisia",
+  "islandName": "Koufonisia",
+  "language": "es-ES",
+  "updatedAt": "2026-12-30",
+  "totalTracks": 3,
+  "estimatedTotalMinutes": 3.09,
+  "tracks": [
+    {
+      "trackId": "koufonisia_00_historia",
+      "order": 0,
+      "type": "history",
+      "monumentId": null,
+      "dayNumbers": [
+        13
+      ],
+      "title": "Historia general de Koufonisia: la joya diminuta de las Pequeñas Cícladas",
+      "estimatedMinutes": 1.26,
+      "scriptPath": "guias/koufonisia/texto/00_historia_general_koufonisia.md",
+      "audioFile": "koufonisia_00_historia.m4a",
+      "audioPath": "guias/koufonisia/audio/koufonisia_00_historia.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 75.8,
+      "sizeBytes": 916556,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "koufonisia_01_pori_piscina",
+      "order": 1,
+      "type": "monument",
+      "monumentId": "koufonisia_0",
+      "dayNumbers": [
+        13
+      ],
+      "title": "Playa de Pori y Piscina Natural",
+      "estimatedMinutes": 0.88,
+      "scriptPath": "guias/koufonisia/texto/01_playa_pori_y_piscina_natural.md",
+      "audioFile": "koufonisia_01_pori_piscina.m4a",
+      "audioPath": "guias/koufonisia/audio/koufonisia_01_pori_piscina.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 52.6,
+      "sizeBytes": 625093,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "koufonisia_02_cuevas_marinas",
+      "order": 2,
+      "type": "monument",
+      "monumentId": "koufonisia_1",
+      "dayNumbers": [
+        13
+      ],
+      "title": "Cuevas Marinas Xylobatis y Ojo del Diablo",
+      "estimatedMinutes": 0.95,
+      "scriptPath": "guias/koufonisia/texto/02_cuevas_xylobatis_y_ojo_diablo.md",
+      "audioFile": "koufonisia_02_cuevas_marinas.m4a",
+      "audioPath": "guias/koufonisia/audio/koufonisia_02_cuevas_marinas.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 57.3,
+      "sizeBytes": 679876,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    }
+  ],
+  "totalDurationSeconds": 185.7,
+  "totalSizeBytes": 2221525,
+  "voice": "es-ES-ElviraNeural",
+  "rate": "-5%",
+  "format": "m4a (AAC 96 kbps, 44.1 kHz, mono, -16 LUFS)"
+}

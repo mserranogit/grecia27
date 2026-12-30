@@ -16,9 +16,14 @@ const AppState = {
 
 // Inicialización de la aplicación (espera carga modular de datos si procede)
 async function startApp() {
+  const loaders = [];
   if (typeof loadGreciaData === 'function') {
-    await loadGreciaData();
+    loaders.push(loadGreciaData());
   }
+  if (window.AudioGuide && typeof window.AudioGuide.loadCatalogs === 'function') {
+    loaders.push(window.AudioGuide.loadCatalogs());
+  }
+  await Promise.all(loaders);
   initNavigation();
   renderView('daily');
 }
@@ -443,6 +448,12 @@ function renderView(viewName) {
       if (pageTitle) pageTitle.textContent = "Monumentos y Sitios Arqueológicos";
       renderMonumentsView(contentArea);
       break;
+    case 'audioguides':
+      if (pageTitle) pageTitle.textContent = "Audioguías en Español";
+      if (window.AudioGuide && typeof window.AudioGuide.renderView === 'function') {
+        window.AudioGuide.renderView(contentArea);
+      }
+      break;
     case 'budget':
       if (pageTitle) pageTitle.textContent = "Presupuesto Consolidado";
       renderBudgetView(contentArea);
@@ -551,6 +562,7 @@ function renderDailyView(container) {
 
         <h2 class="day-title">Día ${dayData.day}: ${dayData.title}</h2>
         <p class="day-summary">${dayData.summary}</p>
+        ${window.AudioGuide ? window.AudioGuide.renderDayAudioStrip(dayData.day) : ''}
 
         <!-- Bloques de tiempo -->
         <div class="time-slot morning">
@@ -694,6 +706,7 @@ function renderDailyView(container) {
 
   // Inicializar mapa de Leaflet
   initLeafletMap('day-map', dayData.mapCenter, dayData.zoom, dayData.waypoints, dayData.routeCoords);
+  if (window.AudioGuide) window.AudioGuide.bindAudioEvents(container);
 }
 
 /* ==========================================================================
@@ -804,6 +817,7 @@ function renderIslandsView(container) {
             <li><span style="color:var(--color-accent)">✓</span> ${h}</li>
           `).join('')}
         </ul>
+        ${window.AudioGuide ? window.AudioGuide.renderIslandHistoryBanner(islandData.id) : ''}
       </div>
 
       <!-- Columna Derecha: Mapa Completo de la Isla -->
@@ -869,6 +883,7 @@ function renderIslandsView(container) {
 
   // Inicializar mapa de la isla
   initLeafletMap('island-map', islandData.mapCenter, islandData.zoom, combinedWaypoints, combinedRoutes[0] || null);
+  if (window.AudioGuide) window.AudioGuide.bindAudioEvents(container);
 }
 
 /* ==========================================================================
@@ -1250,11 +1265,11 @@ function renderMonumentsView(container) {
   let filteredMonuments = [];
   allIslands.forEach(isl => {
     if (AppState.monumentFilterIsland === 'all' || AppState.monumentFilterIsland === isl.island) {
-      isl.sites.forEach(site => {
+      isl.sites.forEach((site, siteIndex) => {
         if (!AppState.monumentSearchText || 
             site.name.toLowerCase().includes(AppState.monumentSearchText.toLowerCase()) ||
             site.desc.toLowerCase().includes(AppState.monumentSearchText.toLowerCase())) {
-          filteredMonuments.push({ ...site, islandName: isl.island });
+          filteredMonuments.push({ ...site, islandName: isl.island, siteIndex });
         }
       });
     }
@@ -1333,6 +1348,7 @@ function renderMonumentsView(container) {
               Web Oficial / tickets.hh.gr ↗
             </a>
           </div>
+          ${window.AudioGuide ? window.AudioGuide.renderMonumentAudioButtons(m.islandName, m.siteIndex) : ''}
         </div>
       `;}).join('')}
     </div>
@@ -1357,6 +1373,8 @@ function renderMonumentsView(container) {
       renderMonumentsView(container);
     });
   }
+
+  if (window.AudioGuide) window.AudioGuide.bindAudioEvents(container);
 }
 
 /* ==========================================================================
