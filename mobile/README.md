@@ -1,20 +1,20 @@
-# Grecia 2027 · App Móvil (Flutter · Android) — v1.1.0 (Itinerario v3.0 Cícladas)
+# Grecia 2027 · App Móvil (Flutter · Android) — v1.2.0 (Itinerario v3.0 + Audioguías)
 
 Aplicación móvil nativa **100 % offline** para Android del viaje *Gran Ruta de las Cícladas 2027* (24 de mayo – 10 de junio de 2027 · **18 días / 17 noches · 9 islas en 5 bases**).
 
 > Plan maestro por fases: [`../documentos/planes/plan-viaje-movil.md`](../documentos/planes/plan-viaje-movil.md)
 
-## Características incluidas (Fases 0–6)
+## Características incluidas (Fases 0–7)
 
 - **Identidad visual «Egeo Premium»** con 3 modos instantáneos: **Egeo Claro**, **Modo Sol (Alto Contraste AAA)** y **Oscuro Azul Noche**.
 - **Fuentes offline:** `Outfit` y `Plus Jakarta Sans` empaquetadas localmente en `assets/fonts/`.
 - **Datos 100 % empaquetados offline:** los 9 JSON sincronizados desde `../web/data/` + `assets/data/rutas_osrm.json` (`144` tramos reales por carretera y a pie vía OSRM + `7` trazados marítimos).
 - **Inicio (Home Premium):** tarjeta inteligente **«Hoy en el viaje»** (cuenta atrás / día actual / resumen), barra de búsqueda en 1 toque y cuadrícula de botones grandes táctiles (`≥ 48–54 dp`).
-- **Menú deslizante lateral (Drawer)** con submenús desplegables de los 22 días y 9 islas, selector de tema y acceso al Gestor de Mapas Offline.
+- **Menú deslizante lateral (Drawer)** con submenús desplegables de los 18 días y 9 islas, selector de tema y acceso al Gestor de Mapas Offline.
 - **Vistas múltiples contextuales (Bottom Navigation Bar):** alterna entre `Tarjetas` / `Tabla compacta` / `Mapa OSM` en Programa Diario, Islas, Alojamientos, Desplazamientos y Monumentos.
 - **Mapas OpenStreetMap (`flutter_map`):** polilíneas reales diferenciadas (coche / a pie / ferry / vuelo), marcadores tipados con *bottom sheet*, **Gestor de descarga offline por isla** y botón directo a **Google Maps** para navegación GPS en coche.
 - **Interconexión total y Buscador Global:** navegación en 1 toque entre 18 días, 9 islas cicládicas, 5 alojamientos (Opción A/B), 2 vuelos Open-Jaw, 8 ferris, 17 días de coche SCDW (68 años sin recargo), 50 monumentos/parajes, presupuesto v3.0 (`4.576 €` base A / `4.967 €` base B), auditoría, alternativas A–C y webs oficiales.
-- **Preparada para Fase 7:** sección y carpeta `assets/audio/` listas para integrar audioguías MP3/M4A offline.
+- **Audioguías en Español (Fase 7):** 9 catálogos y **61 pistas** (`50/50` monumentos + 9 historias generales, `100,75 min`, `68,81 MB` M4A). Todos los guiones se incluyen **100 % offline** (`assets/guias/`, ~176 KB). El reproductor `just_audio` ofrece streaming desde GitHub (o URL propia de Coolify configurable), **descarga offline por isla/pista**, **mini-player persistente**, **reproductor completo** (`-15s/+15s`, velocidad `0.9×–1.25×`, lector de guion) y accesos directos desde **Home**, **Drawer**, **Monumentos**, **Islas** y **Días**.
 
 ## Actualizar datos y regenerar el APK (2 comandos)
 

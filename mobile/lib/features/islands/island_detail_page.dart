@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../app/providers.dart';
 import '../../app/theme/egeo_tokens.dart';
 import '../../core/widgets/egeo_widgets.dart';
+import '../audioguides/audio_inline_cards.dart';
 import '../drawer/egeo_drawer.dart';
 import '../maps/aegean_osm_map.dart';
 import '../maps/maps_launcher.dart';
@@ -122,7 +123,9 @@ class _IslandDetailPageState extends ConsumerState<IslandDetailPage> {
                         ),
                     ],
                   ),
-                  const SizedBox(height: 16),
+                  const SizedBox(height: 14),
+                  IslandAudioGuideBanner(islandId: island.id),
+                  const SizedBox(height: 14),
                   ExpandableSummaryCard(
                     title: 'Por qué esta estancia',
                     summary: '${island.totalKm} · ${island.totalDrivingTime}',

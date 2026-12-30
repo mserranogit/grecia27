@@ -7,6 +7,7 @@ import '../../app/theme/egeo_tokens.dart';
 import '../../core/widgets/egeo_widgets.dart';
 import '../../data/models/models.dart';
 import '../../data/repositories/trip_repository.dart';
+import '../audioguides/audio_inline_cards.dart';
 import '../drawer/egeo_drawer.dart';
 import '../maps/aegean_osm_map.dart';
 import '../maps/maps_launcher.dart';
@@ -195,7 +196,9 @@ class _DayDetailPageState extends ConsumerState<DayDetailPage> {
             ),
           ],
         ),
-        const SizedBox(height: 16),
+        const SizedBox(height: 14),
+        DayAudioGuideStrip(dayNumber: day.day),
+        const SizedBox(height: 14),
 
         // Bloques horarios (Mañana / Tarde / Noche) en resumen desplegable
         ExpandableSummaryCard(

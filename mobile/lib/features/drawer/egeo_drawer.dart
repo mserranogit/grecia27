@@ -245,7 +245,7 @@ class EgeoDrawer extends ConsumerWidget {
                 _DrawerTile(
                   icon: Icons.headphones_rounded,
                   label: 'Audioguías',
-                  badge: 'Fase 7',
+                  badge: '61',
                   onTap: () => _navigate(context, '/audioguides'),
                 ),
 

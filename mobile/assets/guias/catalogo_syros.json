@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "islandId": "syros",
+  "islandName": "Syros",
+  "language": "es-ES",
+  "updatedAt": "2026-12-30",
+  "totalTracks": 5,
+  "estimatedTotalMinutes": 11.13,
+  "tracks": [
+    {
+      "trackId": "syros_00_historia",
+      "order": 0,
+      "type": "history",
+      "monumentId": null,
+      "dayNumbers": [
+        4,
+        5
+      ],
+      "title": "Historia general de Syros: la señora neoclásica de las Cícladas",
+      "estimatedMinutes": 2.82,
+      "scriptPath": "guias/syros/texto/00_historia_general_syros.md",
+      "audioFile": "syros_00_historia.m4a",
+      "audioPath": "guias/syros/audio/syros_00_historia.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 169.2,
+      "sizeBytes": 2032081,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "syros_01_kastri_chalandriani",
+      "order": 1,
+      "type": "monument",
+      "monumentId": "syros_0",
+      "dayNumbers": [
+        5
+      ],
+      "title": "Yacimiento de Kastri y Chalandriani (2800 a.C.)",
+      "estimatedMinutes": 2.19,
+      "scriptPath": "guias/syros/texto/01_kastri_y_chalandriani.md",
+      "audioFile": "syros_01_kastri_chalandriani.m4a",
+      "audioPath": "guias/syros/audio/syros_01_kastri_chalandriani.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 131.3,
+      "sizeBytes": 1549907,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "syros_02_teatro_apolo",
+      "order": 2,
+      "type": "monument",
+      "monumentId": "syros_1",
+      "dayNumbers": [
+        4
+      ],
+      "title": "Teatro Municipal Apolo (1864)",
+      "estimatedMinutes": 2.15,
+      "scriptPath": "guias/syros/texto/02_teatro_apolo.md",
+      "audioFile": "syros_02_teatro_apolo.m4a",
+      "audioPath": "guias/syros/audio/syros_02_teatro_apolo.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 129.0,
+      "sizeBytes": 1547310,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "syros_03_museo_arqueologico",
+      "order": 3,
+      "type": "monument",
+      "monumentId": "syros_2",
+      "dayNumbers": [
+        4
+      ],
+      "title": "Museo Arqueológico de Syros",
+      "estimatedMinutes": 1.85,
+      "scriptPath": "guias/syros/texto/03_museo_arqueologico_syros.md",
+      "audioFile": "syros_03_museo_arqueologico.m4a",
+      "audioPath": "guias/syros/audio/syros_03_museo_arqueologico.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 110.8,
+      "sizeBytes": 1315438,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "syros_04_ano_syros",
+      "order": 4,
+      "type": "monument",
+      "monumentId": "syros_3",
+      "dayNumbers": [
+        4
+      ],
+      "title": "Ciudadela Medieval de Ano Syros",
+      "estimatedMinutes": 2.13,
+      "scriptPath": "guias/syros/texto/04_ciudadela_ano_syros.md",
+      "audioFile": "syros_04_ano_syros.m4a",
+      "audioPath": "guias/syros/audio/syros_04_ano_syros.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 127.8,
+      "sizeBytes": 1515690,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    }
+  ],
+  "totalDurationSeconds": 668.1,
+  "totalSizeBytes": 7960426,
+  "voice": "es-ES-ElviraNeural",
+  "rate": "-5%",
+  "format": "m4a (AAC 96 kbps, 44.1 kHz, mono, -16 LUFS)"
+}

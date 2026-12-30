@@ -1,10 +1,9 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
-import 'package:material_ui/material_ui.dart';
 
-import '../core/widgets/section_placeholder_page.dart';
 import '../features/accommodations/accommodation_detail_page.dart';
 import '../features/accommodations/accommodations_page.dart';
+import '../features/audioguides/audioguides_page.dart';
 import '../features/budget/budget_page.dart';
 import '../features/daily/daily_list_page.dart';
 import '../features/daily/day_detail_page.dart';
@@ -146,16 +145,10 @@ final appRouterProvider = Provider<GoRouter>((ref) {
       ),
       GoRoute(
         path: '/audioguides',
-        builder: (context, state) => const SectionPlaceholderPage(
-          title: 'Audioguías Offline',
-          subtitle: 'Módulo posterior con audioguías MP3/M4A en español y mini-player flotante.',
-          phaseBadge: 'Fase 7',
-          icon: Icons.headphones_rounded,
-          summaryLines: [
-            'Arquitectura de assets preparada en mobile/assets/audio/.',
-            'Funcionará 100 % offline con controles en pantalla de bloqueo.',
-          ],
-        ),
+        builder: (context, state) {
+          final island = state.uri.queryParameters['island'];
+          return AudioguidesPage(initialIslandId: island);
+        },
       ),
       GoRoute(
         path: '/design-catalog',

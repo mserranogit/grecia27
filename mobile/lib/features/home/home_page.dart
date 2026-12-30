@@ -279,10 +279,10 @@ class _HomeContent extends ConsumerWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text('Audioguías Offline', style: theme.textTheme.titleLarge),
+                        Text('Audioguías en Español', style: theme.textTheme.titleLarge),
                         const SizedBox(height: 2),
                         Text(
-                          'Audios MP3/M4A narrados para los monumentos clave',
+                          '61 pistas · 9 islas · guiones offline y descarga M4A',
                           style: theme.textTheme.bodySmall?.copyWith(color: egeo.textMuted),
                         ),
                       ],
@@ -290,8 +290,8 @@ class _HomeContent extends ConsumerWidget {
                   ),
                   const SizedBox(width: 8),
                   const SeniorBadge(
-                    label: 'Fase 7',
-                    variant: SeniorBadgeVariant.info,
+                    label: '61 audios',
+                    variant: SeniorBadgeVariant.seniorDiscount,
                     compact: true,
                   ),
                 ],

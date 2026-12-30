@@ -6,6 +6,7 @@ import '../../app/providers.dart';
 import '../../app/theme/egeo_tokens.dart';
 import '../../core/utils/external_launcher.dart';
 import '../../core/widgets/egeo_widgets.dart';
+import '../audioguides/audio_inline_cards.dart';
 import '../drawer/egeo_drawer.dart';
 import '../maps/aegean_osm_map.dart';
 import '../maps/maps_launcher.dart';
@@ -129,31 +130,8 @@ class MonumentDetailPage extends ConsumerWidget {
               ),
               const SizedBox(height: 14),
 
-              // Espacio preparado para Audioguía (Fase 7)
-              Container(
-                padding: const EdgeInsets.all(14),
-                decoration: BoxDecoration(
-                  color: egeo.surface,
-                  borderRadius: BorderRadius.circular(EgeoMetrics.radiusMd),
-                  border: Border.all(color: egeo.turquoise.withValues(alpha: 0.45)),
-                ),
-                child: Row(
-                  children: [
-                    Icon(Icons.headphones_rounded, color: egeo.turquoise, size: 28),
-                    const SizedBox(width: 12),
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text('Audioguía offline de este sitio', style: theme.textTheme.titleSmall),
-                          Text('Se activará en la Fase 7 (audio M4A en español).', style: theme.textTheme.bodySmall),
-                        ],
-                      ),
-                    ),
-                    const SeniorBadge(label: 'Fase 7', compact: true),
-                  ],
-                ),
-              ),
+              // Audioguía(s) reales del monumento (streaming o descarga offline + guion)
+              MonumentAudioGuideBox(monumentId: m.id),
               const SizedBox(height: 14),
 
               ExpandableSummaryCard(

@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "islandId": "paros",
+  "islandName": "Paros",
+  "language": "es-ES",
+  "updatedAt": "2026-12-30",
+  "totalTracks": 7,
+  "estimatedTotalMinutes": 11.01,
+  "tracks": [
+    {
+      "trackId": "paros_00_historia",
+      "order": 0,
+      "type": "history",
+      "monumentId": null,
+      "dayNumbers": [
+        6,
+        8,
+        9
+      ],
+      "title": "Historia general de Paros: la isla del mármol que brilla desde dentro",
+      "estimatedMinutes": 2.0,
+      "scriptPath": "guias/paros/texto/00_historia_general_paros.md",
+      "audioFile": "paros_00_historia.m4a",
+      "audioPath": "guias/paros/audio/paros_00_historia.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 120.0,
+      "sizeBytes": 1417086,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "paros_01_ekatontapiliani",
+      "order": 1,
+      "type": "monument",
+      "monumentId": "paros_0",
+      "dayNumbers": [
+        6
+      ],
+      "title": "Basílica de Panagia Ekatontapiliani",
+      "estimatedMinutes": 1.93,
+      "scriptPath": "guias/paros/texto/01_basilica_panagia_ekatontapiliani.md",
+      "audioFile": "paros_01_ekatontapiliani.m4a",
+      "audioPath": "guias/paros/audio/paros_01_ekatontapiliani.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 116.1,
+      "sizeBytes": 1355776,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "paros_02_museo_arqueologico",
+      "order": 2,
+      "type": "monument",
+      "monumentId": "paros_1",
+      "dayNumbers": [
+        6
+      ],
+      "title": "Museo Arqueológico de Paros",
+      "estimatedMinutes": 1.64,
+      "scriptPath": "guias/paros/texto/02_museo_arqueologico_paros.md",
+      "audioFile": "paros_02_museo_arqueologico.m4a",
+      "audioPath": "guias/paros/audio/paros_02_museo_arqueologico.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 98.5,
+      "sizeBytes": 1199437,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "paros_03_canteras_marathi",
+      "order": 3,
+      "type": "monument",
+      "monumentId": "paros_2",
+      "dayNumbers": [
+        8
+      ],
+      "title": "Canteras Antiguas de Mármol de Marathi",
+      "estimatedMinutes": 1.54,
+      "scriptPath": "guias/paros/texto/03_canteras_marathi.md",
+      "audioFile": "paros_03_canteras_marathi.m4a",
+      "audioPath": "guias/paros/audio/paros_03_canteras_marathi.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 92.3,
+      "sizeBytes": 1110413,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "paros_04_kastro_naoussa",
+      "order": 4,
+      "type": "monument",
+      "monumentId": "paros_3",
+      "dayNumbers": [
+        6
+      ],
+      "title": "Kastro Veneciano de Naoussa",
+      "estimatedMinutes": 1.3,
+      "scriptPath": "guias/paros/texto/04_kastro_naoussa.md",
+      "audioFile": "paros_04_kastro_naoussa.m4a",
+      "audioPath": "guias/paros/audio/paros_04_kastro_naoussa.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 78.1,
+      "sizeBytes": 929904,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "paros_05_parque_ambiental",
+      "order": 5,
+      "type": "monument",
+      "monumentId": "paros_4",
+      "dayNumbers": [
+        9
+      ],
+      "title": "Parque Ambiental de Paros y Cala Monastiri",
+      "estimatedMinutes": 1.25,
+      "scriptPath": "guias/paros/texto/05_parque_ambiental_y_monastiri.md",
+      "audioFile": "paros_05_parque_ambiental.m4a",
+      "audioPath": "guias/paros/audio/paros_05_parque_ambiental.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 75.0,
+      "sizeBytes": 891210,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "paros_06_prodromos_y_marpissa",
+      "order": 6,
+      "type": "monument",
+      "monumentId": "paros_5",
+      "dayNumbers": [
+        9
+      ],
+      "title": "Pueblos de Prodromos y Marpissa",
+      "estimatedMinutes": 1.34,
+      "scriptPath": "guias/paros/texto/06_prodromos_y_marpissa.md",
+      "audioFile": "paros_06_prodromos_y_marpissa.m4a",
+      "audioPath": "guias/paros/audio/paros_06_prodromos_y_marpissa.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 80.7,
+      "sizeBytes": 962680,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    }
+  ],
+  "totalDurationSeconds": 660.7,
+  "totalSizeBytes": 7866506,
+  "voice": "es-ES-ElviraNeural",
+  "rate": "-5%",
+  "format": "m4a (AAC 96 kbps, 44.1 kHz, mono, -16 LUFS)"
+}

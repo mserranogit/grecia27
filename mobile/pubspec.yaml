@@ -1,7 +1,7 @@
 name: grecia2027_mobile
-description: "App móvil offline (Flutter · Android) para el viaje Grecia 2027: Islas Cícladas y Dodecaneso."
+description: "App móvil offline (Flutter · Android) para el viaje Grecia 2027: Islas Cícladas (v3.0) y Audioguías."
 publish_to: 'none'
-version: 1.1.0+2
+version: 1.2.0+3
 
 environment:
   sdk: ^3.14.4
@@ -20,6 +20,7 @@ dependencies:
   path_provider: ^2.1.7
   http: ^1.7.0
   flutter_map_marker_cluster: ^8.4.4
+  just_audio: ^0.10.6
 
 dev_dependencies:
   flutter_test:
@@ -33,6 +34,16 @@ flutter:
     - assets/data/
     - assets/icons/
     - assets/audio/
+    - assets/guias/
+    - assets/guias/mykonos/texto/
+    - assets/guias/delos/texto/
+    - assets/guias/syros/texto/
+    - assets/guias/paros/texto/
+    - assets/guias/antiparos/texto/
+    - assets/guias/naxos/texto/
+    - assets/guias/koufonisia/texto/
+    - assets/guias/milos/texto/
+    - assets/guias/kimolos/texto/
 
   fonts:
     - family: Outfit

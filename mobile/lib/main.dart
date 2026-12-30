@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import 'app/providers.dart';
 import 'app/router.dart';
 import 'app/theme/egeo_theme.dart';
+import 'features/audioguides/audio_mini_player.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
@@ -27,6 +28,14 @@ class Grecia2027App extends ConsumerWidget {
       debugShowCheckedModeBanner: false,
       theme: EgeoTheme.fromMode(themeMode),
       routerConfig: router,
+      builder: (context, child) {
+        return Column(
+          children: [
+            Expanded(child: child ?? const SizedBox.shrink()),
+            const AudioMiniPlayer(),
+          ],
+        );
+      },
     );
   }
 }
