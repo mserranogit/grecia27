@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "islandId": "delos",
+  "islandName": "Delos (UNESCO)",
+  "language": "es-ES",
+  "updatedAt": "2026-12-30",
+  "totalTracks": 7,
+  "estimatedTotalMinutes": 17.02,
+  "tracks": [
+    {
+      "trackId": "delos_00_historia",
+      "order": 0,
+      "type": "history",
+      "monumentId": null,
+      "dayNumbers": [
+        2
+      ],
+      "title": "Historia general de Delos: la isla sagrada que nunca vio nacer ni morir a un mortal",
+      "estimatedMinutes": 3.78,
+      "scriptPath": "guias/delos/texto/00_historia_general_delos.md",
+      "audioFile": "delos_00_historia.m4a",
+      "audioPath": "guias/delos/audio/delos_00_historia.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 226.6,
+      "sizeBytes": 2684428,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "delos_01_santuario_apolo",
+      "order": 1,
+      "type": "monument",
+      "monumentId": "delos_0",
+      "dayNumbers": [
+        2
+      ],
+      "title": "Santuario de Apolo y Artemisa",
+      "estimatedMinutes": 2.57,
+      "scriptPath": "guias/delos/texto/01_santuario_apolo_y_artemisa.md",
+      "audioFile": "delos_01_santuario_apolo.m4a",
+      "audioPath": "guias/delos/audio/delos_01_santuario_apolo.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 154.2,
+      "sizeBytes": 1846023,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "delos_02_terraza_leones",
+      "order": 2,
+      "type": "monument",
+      "monumentId": "delos_1",
+      "dayNumbers": [
+        2
+      ],
+      "title": "Terraza de los Leones de Mármol",
+      "estimatedMinutes": 2.37,
+      "scriptPath": "guias/delos/texto/02_terraza_de_los_leones.md",
+      "audioFile": "delos_02_terraza_leones.m4a",
+      "audioPath": "guias/delos/audio/delos_02_terraza_leones.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 142.4,
+      "sizeBytes": 1722767,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "delos_03a_teatro_cisterna",
+      "order": 3,
+      "type": "monument",
+      "monumentId": "delos_2",
+      "part": "1/2",
+      "dayNumbers": [
+        2
+      ],
+      "title": "Barrio del Teatro (1/2): el gran teatro y la cisterna de los delios",
+      "estimatedMinutes": 2.15,
+      "scriptPath": "guias/delos/texto/03a_teatro_y_gran_cisterna.md",
+      "audioFile": "delos_03a_teatro_cisterna.m4a",
+      "audioPath": "guias/delos/audio/delos_03a_teatro_cisterna.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 128.8,
+      "sizeBytes": 1526860,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "delos_03b_casas_mosaicos",
+      "order": 4,
+      "type": "monument",
+      "monumentId": "delos_2",
+      "part": "2/2",
+      "dayNumbers": [
+        2
+      ],
+      "title": "Barrio del Teatro (2/2): las casas de los mosaicos",
+      "estimatedMinutes": 2.45,
+      "scriptPath": "guias/delos/texto/03b_casas_de_los_mosaicos.md",
+      "audioFile": "delos_03b_casas_mosaicos.m4a",
+      "audioPath": "guias/delos/audio/delos_03b_casas_mosaicos.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 146.8,
+      "sizeBytes": 1752638,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "delos_04_museo_arqueologico",
+      "order": 5,
+      "type": "monument",
+      "monumentId": "delos_3",
+      "dayNumbers": [
+        2
+      ],
+      "title": "Museo Arqueológico de Delos",
+      "estimatedMinutes": 1.96,
+      "scriptPath": "guias/delos/texto/04_museo_arqueologico_delos.md",
+      "audioFile": "delos_04_museo_arqueologico.m4a",
+      "audioPath": "guias/delos/audio/delos_04_museo_arqueologico.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 117.8,
+      "sizeBytes": 1397017,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    },
+    {
+      "trackId": "delos_05_monte_kynthos",
+      "order": 6,
+      "type": "monument",
+      "monumentId": "delos_4",
+      "dayNumbers": [
+        2
+      ],
+      "title": "Monte Kynthos (113 m)",
+      "estimatedMinutes": 1.74,
+      "scriptPath": "guias/delos/texto/05_monte_kynthos.md",
+      "audioFile": "delos_05_monte_kynthos.m4a",
+      "audioPath": "guias/delos/audio/delos_05_monte_kynthos.m4a",
+      "status": "audio_ready",
+      "durationSeconds": 104.6,
+      "sizeBytes": 1265712,
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-5%"
+    }
+  ],
+  "totalDurationSeconds": 1021.2,
+  "totalSizeBytes": 12195445,
+  "voice": "es-ES-ElviraNeural",
+  "rate": "-5%",
+  "format": "m4a (AAC 96 kbps, 44.1 kHz, mono, -16 LUFS)"
+}
