@@ -305,14 +305,14 @@ function initNavigation() {
   const budgetSubmenu = document.getElementById('budget-submenu');
   if (budgetSubmenuToggle && budgetSubmenu) {
     const budgetParts = [
-      { label: "📋 Resumen v2.0 (A/B)", target: "audit-cuadro-8", cost: "5.609 €" },
-      { label: "✈️ Vuelos (3 tramos)", target: "budget-row-flights", cost: "1.240 €" },
-      { label: "⛴️ Ferris (7 rutas)", target: "budget-row-ferries", cost: "419 €" },
-      { label: "🏨 Alojamientos (21n A/B)", target: "budget-row-hotels", cost: "2.505 €" },
-      { label: "🌡️ Tasa climática", target: "budget-row-tax", cost: "42 €/140 €" },
-      { label: "🚗 Coches SCDW (21d)", target: "budget-row-cars", cost: "963 €" },
-      { label: "⛽ Combustible (~935 km)", target: "budget-row-fuel", cost: "135 €" },
-      { label: "🏛️ Monumentos (May/Jun)", target: "budget-row-monuments", cost: "305 €" }
+      { label: "📋 Resumen v3.0 (A/B)", target: "audit-cuadro-8", cost: "4.576 €" },
+      { label: "✈️ Vuelos (2 tramos)", target: "budget-row-flights", cost: "900 €" },
+      { label: "⛴️ Ferris (8 rutas)", target: "budget-row-ferries", cost: "385 €" },
+      { label: "🏨 Alojamientos (17n A/B)", target: "budget-row-hotels", cost: "2.255 €" },
+      { label: "🌡️ Tasa climática", target: "budget-row-tax", cost: "34 €/105 €" },
+      { label: "🚗 Coches SCDW (17d)", target: "budget-row-cars", cost: "812 €" },
+      { label: "⛽ Combustible (~580 km)", target: "budget-row-fuel", cost: "85 €" },
+      { label: "🏛️ Monumentos (May/Jun)", target: "budget-row-monuments", cost: "105 €" }
     ];
 
     budgetSubmenu.innerHTML = budgetParts.map(bp => `
@@ -455,19 +455,19 @@ function renderView(viewName) {
 }
 
 /* ==========================================================================
-   0. VISTA: RESUMEN (Lista rápida de los 22 días)
+   0. VISTA: RESUMEN (Lista rápida de los 18 días)
    ========================================================================== */
 function renderSummaryView(container) {
   const days = ITINERARY_DATA.days || [];
 
   const html = `
     <div class="section-hero">
-      <h2>🗒️ Resumen de los 22 Días del Viaje</h2>
-      <p>Vista rápida de todo el itinerario (24 de mayo – 14 de junio de 2027). Pulsa en cualquier día para abrir su ficha completa con horarios, mapa, opciones A/B y notas senior.</p>
+      <h2>🗒️ Resumen de los 18 Días del Viaje (v3.0 — Cícladas)</h2>
+      <p>Vista rápida de todo el itinerario (24 de mayo – 10 de junio de 2027). Pulsa en cualquier día para abrir su ficha completa con horarios, mapa, opciones A/B y notas senior.</p>
       <div class="section-hero-stats">
-        <div class="hero-stat-pill">📅 <strong>22 días / 21 noches</strong></div>
-        <div class="hero-stat-pill">🏝️ <strong>9 islas</strong> (7 bases + Delos y Antíparos)</div>
-        <div class="hero-stat-pill">🟢 D1–D8 Mayo (-50% UE 65+) • 🟡 D9–D22 Junio</div>
+        <div class="hero-stat-pill">📅 <strong>18 días / 17 noches</strong></div>
+        <div class="hero-stat-pill">🏝️ <strong>9 islas cicládicas</strong> (5 bases + 4 excursiones)</div>
+        <div class="hero-stat-pill">🟢 D1–D8 Mayo (-50% UE 65+) • 🟡 D9–D18 Junio</div>
       </div>
     </div>
 
@@ -753,12 +753,12 @@ function renderIslandsView(container) {
     </div>
 
     <div class="section-hero" style="margin-top:1.25rem;">
-      <h2>🏝️ Programa y Rutas por Isla (9 Islas — v2.0)</h2>
-      <p>Visión global de las 7 islas base con pernocta más Delos y Antíparos (excursiones de día). Distancias, horarios de cierre en martes y opciones de alojamiento actualizadas a diciembre de 2026.</p>
+      <h2>🏝️ Programa y Rutas por Isla (9 Islas Cicládicas — v3.0)</h2>
+      <p>Visión global de las 5 islas base con pernocta (Mykonos, Syros, Paros, Naxos y Milos) más 4 excursiones de día (Delos, Antíparos, Koufonisia y Kimolos). Actualizado a 30 de diciembre de 2026.</p>
       <div class="section-hero-stats">
-        <div class="hero-stat-pill">📍 <strong>9 Islas</strong> (7 bases + 2 excursiones)</div>
-        <div class="hero-stat-pill">🚗 <strong>~935 km</strong> acumulados estimados</div>
-        <div class="hero-stat-pill">⛽ ~135 € gasolina (~2,10 €/L)</div>
+        <div class="hero-stat-pill">📍 <strong>9 Islas</strong> (5 bases + 4 excursiones)</div>
+        <div class="hero-stat-pill">🚗 <strong>~580 km</strong> acumulados estimados</div>
+        <div class="hero-stat-pill">⛽ ~85 € gasolina (~2,10 €/L)</div>
       </div>
     </div>
 
@@ -877,12 +877,12 @@ function renderIslandsView(container) {
 function renderFlightsView(container) {
   const html = `
     <div class="section-hero">
-      <h2>✈️ Vuelos Internacionales y Domésticos (Ruta Open-Jaw — v2.0)</h2>
-      <p>Entrada por Mykonos, salto inter-archipiélago Milos → Atenas → Kos y regreso Rodas → Atenas → Madrid con Aegean Airlines. <em>Aviso mayo 2027:</em> comprobar si el lunes 24/05 opera vuelo directo MAD→JMK o escala corta en Atenas.</p>
+      <h2>✈️ Vuelos Internacionales Open-Jaw (v3.0 — Solo Cícladas)</h2>
+      <p>Entrada por Mykonos (MAD → JMK, lunes 24/05) y regreso en billete único conectado Milos → Atenas → Madrid (MLO → ATH → MAD, jueves 10/06) con Aegean Airlines / Olympic Air.</p>
       <div class="section-hero-stats">
-        <div class="hero-stat-pill">💶 <strong>1.240 €</strong> base (2 pers.) • rango 1.120–1.520 €</div>
+        <div class="hero-stat-pill">💶 <strong>900 €</strong> base (2 pers.) • rango 810–1.100 €</div>
         <div class="hero-stat-pill">🧳 Precomprar maleta 23 kg online (evita recargo en aeropuerto)</div>
-        <div class="hero-stat-pill">⏱️ Ahorro de ~14h de barco entre archipiélagos</div>
+        <div class="hero-stat-pill">🛡️ Billete único MLO→ATH→MAD protege frente a retrasos</div>
       </div>
     </div>
 
@@ -969,12 +969,12 @@ function renderFlightsView(container) {
 function renderFerriesView(container) {
   const html = `
     <div class="section-hero">
-      <h2>⛴️ Ferris y Barcos de Pasaje (v2.0)</h2>
-      <p>Las 7 travesías marítimas actualizadas. <strong>Nota Senior 68 años:</strong> Blue Star y SeaJets no dan descuento general 65+ en rutas nacionales, y Dodekanisos solo desde 75 años. Daos de alta gratis en <strong>Seasmiles</strong> (Attica Group / Blue Star) para ahorrar hasta un 10% en rutas elegibles.</p>
+      <h2>⛴️ Ferris y Barcos de Pasaje (v3.0 — 8 Rutas Cicládicas)</h2>
+      <p>Las 8 travesías marítimas actualizadas en las Cícladas (incluyendo excursiones a <strong>Koufonisia</strong> y <strong>Kimolos</strong>). <strong>Nota Senior 68 años:</strong> Blue Star y SeaJets no dan descuento general 65+ nacional. Daos de alta gratis en <strong>Seasmiles</strong> (Blue Star).</p>
       <div class="section-hero-stats">
-        <div class="hero-stat-pill">💶 <strong>419 €</strong> total (2 pers.) / 209,50 € pers.</div>
+        <div class="hero-stat-pill">💶 <strong>385 €</strong> total (2 pers.) / 192,50 € pers.</div>
         <div class="hero-stat-pill">⏱️ Naxos → Milos real: <strong>3h 40m – 4h</strong></div>
-        <div class="hero-stat-pill">⚓ Opción ahorro Kos→Rodas: Blue Star (~40–60 €)</div>
+        <div class="hero-stat-pill">🏝️ Sin Koufonisia/Kimolos: 329 € (Op. B coche 0 €)</div>
       </div>
     </div>
 
@@ -1029,32 +1029,6 @@ function renderFerriesView(container) {
                   </div>
                 </td>
               </tr>
-              ${fer.id === 'ferry-6' ? `
-              <tr id="ferry-air-bridge" style="background:#f5f3ff;">
-                <td data-label="Día" class="cell-primary"><strong>Día 15 (Lun 7 de junio)</strong></td>
-                <td data-label="Trayecto" class="cell-highlight">
-                  <span class="route-highlight" style="color:#6d28d9;">✈️ Milos (MLO) ➔ Atenas (ATH) ➔ Kos (KGS)</span>
-                  <div class="cell-subtext">Salto en <strong>AVIÓN</strong> (no hay ferry directo Cícladas–Dodecaneso; por mar serían ~14h vía El Pireo o Santorini)</div>
-                </td>
-                <td data-label="Transporte"><span class="badge-tag purple">Enlace Aéreo (Sky Express / Olympic)</span></td>
-                <td data-label="Duración">~3h 30m – 4h 00m<div class="cell-subtext">(con escala ATH)</div></td>
-                <td data-label="Coste (2 pax)"><span class="price-pill" style="color:#6d28d9;">340 € (en Vuelos)</span></td>
-                <td data-label="Aeropuertos">
-                  <div style="font-size:0.85rem;">
-                    <div><strong>Origen:</strong> Aeropuerto de Milos (MLO)</div>
-                    <div><strong>Destino:</strong> Aeropuerto de Kos (KGS)</div>
-                    <div class="cell-subtext">Incluido en el presupuesto de Vuelos, no en el de Ferris.</div>
-                  </div>
-                </td>
-                <td data-label="Detalle" class="cell-actions">
-                  <div class="action-btn-group">
-                    <button type="button" class="btn-action-link" id="btn-jump-mlo-kgs" style="cursor:pointer;background:#6d28d9;color:#ffffff;border-color:#6d28d9;">
-                      ✈️ Ver en Vuelos ➔
-                    </button>
-                  </div>
-                </td>
-              </tr>
-              ` : ''}
             `).join('')}
           </tbody>
         </table>
@@ -1095,9 +1069,9 @@ function renderHotelsView(container) {
       <h2>🏨 Alojamientos Comparados: Opción A (Apartamento) vs. Opción B (Hotel)</h2>
       <p>Dos opciones verificadas por isla (diciembre 2026) incluyendo la <strong>Tasa de Resiliencia Climática</strong> (temporada alta abr–oct): 2 €/n en apartamentos estándar* (8 €/n si alquiler vacacional &lt;80 m²) y 5–10 €/n en hoteles 3–4★.</p>
       <div class="section-hero-stats">
-        <div class="hero-stat-pill">🏠 <strong>Opción A (21n):</strong> 2.505 € + 42 € tasa* = <strong>2.547 €</strong></div>
-        <div class="hero-stat-pill">🏨 <strong>Opción B (21n):</strong> 2.775 € + 140 € tasa = <strong>2.915 €</strong> (+368 €)</div>
-        <div class="hero-stat-pill">⭐ Veredicto clave: en <strong>Rodas (+12 €)</strong> y <strong>Syros (−4 €)</strong> el hotel compensa mucho</div>
+        <div class="hero-stat-pill">🏠 <strong>Opción A (17n):</strong> 2.255 € + 34 € tasa* = <strong>2.289 €</strong></div>
+        <div class="hero-stat-pill">🏨 <strong>Opción B (17n):</strong> 2.575 € + 105 € tasa = <strong>2.680 €</strong> (+391 €)</div>
+        <div class="hero-stat-pill">⭐ Veredicto clave: en <strong>Syros (−4 €)</strong> y <strong>Paros/Naxos</strong> el hotel es muy competitivo; en <strong>Milos</strong> gana Anais (−232 €)</div>
       </div>
     </div>
 
@@ -1172,10 +1146,10 @@ function renderCarsView(container) {
 
   const html = `
     <div class="section-hero">
-      <h2>🚗 Coches de Alquiler (21 Días Reales) &amp; Conductor de 68 Años</h2>
-      <p>Alquiler compacto independiente en las 7 islas (3+2+3+3+3+3+4 = <strong>21 días reales</strong>, corregido desde v1) con <strong>Seguro a Todo Riesgo Sin Franquicia (SCDW)</strong> y verificación de edad para 68 años sin recargos.</p>
+      <h2>🚗 Coches de Alquiler (17 Días Reales) &amp; Conductor de 68 Años</h2>
+      <p>Alquiler compacto independiente en las 5 islas (3+2+4+4+4 = <strong>17 días reales</strong>) con <strong>Seguro a Todo Riesgo Sin Franquicia (SCDW)</strong> y verificación de edad para 68 años sin recargos.</p>
       <div class="section-hero-stats">
-        <div class="hero-stat-pill">💶 <strong>963 €</strong> alquileres (705 € base + 258 € SCDW) + <strong>135 €</strong> gas = <strong>1.098 €</strong></div>
+        <div class="hero-stat-pill">💶 <strong>812 €</strong> alquileres (598 € base + 214 € SCDW) + <strong>85 €</strong> gas = <strong>897 €</strong></div>
         <div class="hero-stat-pill" style="background:rgba(22,163,74,0.3);border-color:#86efac;color:#86efac;">
           🛡️ <strong>SCDW Cero Franquicia INCLUIDO</strong>
         </div>
@@ -1256,8 +1230,8 @@ function renderCarsView(container) {
     </div>
 
     <div style="background:#ffffff;border-radius:var(--radius-lg);padding:1.5rem;border:1px solid var(--color-border);margin-top:1rem;">
-      <h4 style="font-size:1.1rem;margin-bottom:0.5rem;color:var(--color-primary);">⛽ Combustible Estimado (v2.0):</h4>
-      <p style="font-size:0.9rem;color:var(--color-text-muted);">Cálculo realista para <strong>~935 km</strong> totales (gasolina Sin Plomo 95 insular ~2,10 €/L, consumo medio 6,5 L/100 km): <strong>~135 €</strong> para todo el viaje.</p>
+      <h4 style="font-size:1.1rem;margin-bottom:0.5rem;color:var(--color-primary);">⛽ Combustible Estimado (v3.0):</h4>
+      <p style="font-size:0.9rem;color:var(--color-text-muted);">Cálculo realista para <strong>~580 km</strong> totales en Cícladas (gasolina Sin Plomo 95 insular ~2,10 €/L, consumo medio 6,5 L/100 km): <strong>~85 €</strong> para todo el viaje.</p>
     </div>
   `;
 
@@ -1289,11 +1263,11 @@ function renderMonumentsView(container) {
   const html = `
     <div class="section-hero">
       <h2>🏛️ Catálogo de Monumentos y Yacimientos (Reforma Abril 2025)</h2>
-      <p>Precios y horarios actualizados a diciembre de 2026. <strong>Regla Senior UE 65+ vigente:</strong> el descuento del 50% solo aplica <strong>del 24 al 31 de mayo</strong> (Días 1–8: ahorro real 47 €). <strong>Del 1 al 14 de junio</strong> (Días 9–22) se paga tarifa general completa. Portal oficial: <strong>tickets.hh.gr</strong>.</p>
+      <p>Precios y horarios actualizados a diciembre de 2026. <strong>Regla Senior UE 65+ vigente:</strong> el descuento del 50% solo aplica <strong>del 24 al 31 de mayo</strong> (Días 1–8: ahorro real 47 €). <strong>Del 1 al 10 de junio</strong> (Días 9–18) se paga tarifa general completa (solo 40 € total en Naxos y Milos). Portal oficial: <strong>tickets.hh.gr</strong>.</p>
       <div class="section-hero-stats">
         <div class="hero-stat-pill">🟢 <strong>Mayo (D1–D8):</strong> -50% UE 65+ (65 € los 2)</div>
-        <div class="hero-stat-pill">🟡 <strong>Junio (D9–D22):</strong> Tarifa general (240 € los 2)</div>
-        <div class="hero-stat-pill">🏛️ <strong>${totalCatalog} Sitios</strong> • Total entradas: <strong>305 €</strong> (2 pax)</div>
+        <div class="hero-stat-pill">🟡 <strong>Junio (D9–D18):</strong> Tarifa general (40 € los 2)</div>
+        <div class="hero-stat-pill">🏛️ <strong>${totalCatalog} Sitios</strong> • Total entradas: <strong>105 €</strong> (2 pax)</div>
       </div>
     </div>
 
@@ -1390,14 +1364,14 @@ function renderMonumentsView(container) {
    ========================================================================== */
 function renderBudgetView(container) {
   const c8 = ITINERARY_DATA.auditCuadro8 || {
-    totalTwoPax: "5.609 €",
-    totalPerPax: "2.804,50 €",
-    totalOpcionBTwoPax: "5.977 €",
-    totalOpcionBPerPax: "2.988,50 €",
-    budgetTotalEstimado: "~7.849 €",
-    budgetTotalPerPax: "~3.924,50 €",
-    budgetTotalOpcionB: "~8.067 €",
-    budgetTotalOpcionBPerPax: "~4.033,50 €",
+    totalTwoPax: "4.576 €",
+    totalPerPax: "2.288,00 €",
+    totalOpcionBTwoPax: "4.967 €",
+    totalOpcionBPerPax: "2.483,50 €",
+    budgetTotalEstimado: "~6.466 €",
+    budgetTotalPerPax: "~3.233,00 €",
+    budgetTotalOpcionB: "~6.737 €",
+    budgetTotalOpcionBPerPax: "~3.368,50 €",
     items: []
   };
 
@@ -1415,8 +1389,8 @@ function renderBudgetView(container) {
 
   const html = `
     <div class="section-hero" id="budget-summary-hero">
-      <h2>💰 Presupuesto Global Consolidado — v2.0 (Diciembre 2026)</h2>
-      <p>Comparativa completa entre <strong>Opción A (apartamentos/estudios)</strong> y <strong>Opción B (hoteles, mayoría con desayuno incluido)</strong> para 2 personas jubiladas (68 años), incorporando la reforma de tarifas de abril de 2025, la tasa de resiliencia climática, 21 días reales de coche SCDW y gastos reales.</p>
+      <h2>💰 Presupuesto Global Consolidado — v3.0 (Solo Cícladas)</h2>
+      <p>Comparativa completa entre <strong>Opción A (apartamentos/estudios)</strong> y <strong>Opción B (hoteles, mayoría con desayuno incluido)</strong> para 2 personas jubiladas (68 años), <strong>18 días / 17 noches en 5 bases</strong>, 17 días reales de coche SCDW y gastos reales estimados.</p>
       <div class="section-hero-stats">
         <div class="hero-stat-pill" style="background:rgba(2,132,199,0.25);border-color:#38bdf8;color:#0284c7;">
           🏠 <strong>Base Opción A:</strong> ${c8.totalTwoPax} (${c8.totalPerPax} / pax)
@@ -1434,8 +1408,8 @@ function renderBudgetView(container) {
       <div class="table-view-header" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #ffffff; padding: 1.25rem 1.5rem; border-radius: var(--radius-md) var(--radius-md) 0 0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
         <div>
           <div style="display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.35rem;">
-            <span style="background: #38bdf8; color: #0f172a; font-size: 0.72rem; font-weight: 800; padding: 0.2rem 0.55rem; border-radius: var(--radius-full); text-transform: uppercase;">v2.0 Auditada</span>
-            <span style="color: #93c5fd; font-size: 0.85rem; font-weight: 600;">24 Mayo – 14 Junio 2027</span>
+            <span style="background: #38bdf8; color: #0f172a; font-size: 0.72rem; font-weight: 800; padding: 0.2rem 0.55rem; border-radius: var(--radius-full); text-transform: uppercase;">v3.0 Cícladas</span>
+            <span style="color: #93c5fd; font-size: 0.85rem; font-weight: 600;">24 Mayo – 10 Junio 2027</span>
           </div>
           <h3 style="color: #ffffff; font-size: 1.3rem; margin: 0; font-family: 'Outfit', sans-serif;">📋 ${c8.title}</h3>
           <p style="color: #cbd5e1; font-size: 0.86rem; margin: 0.35rem 0 0 0;">Incluye partidas base (1–7) y previsiones reales adicionales (8–11). Todas las sumas verificadas al céntimo.</p>
@@ -1486,8 +1460,9 @@ function renderBudgetView(container) {
       <div style="background: #f8fafc; padding: 1.1rem 1.35rem; border-top: 1px solid var(--color-border); font-size: 0.88rem; color: #334155; display: flex; align-items: flex-start; gap: 0.85rem; line-height: 1.55;">
         <span style="font-size: 1.3rem; line-height: 1;">📌</span>
         <div>
-          <strong>Nota importante tasa climática (*):</strong> Si algún apartamento de la Opción A estuviera registrado como alquiler vacacional de corta estancia (&lt;80 m²) en lugar de estudio turístico estándar, la tasa pasaría de 2 €/n a 8 €/n (hasta <strong>+126 €</strong> en 21 noches). Confirmadlo por mensaje con cada anfitrión en Booking.com.<br>
-          <strong>Nota entradas culturales:</strong> Ahorro real UE 65+ en mayo = <strong>47 €</strong> (65 € pagados frente a 112 € general). En junio se paga tarifa general completa (240 €). Si en Kos sigue activo el bono 3 días de 15 €, se ahorrarían <strong>20 €</strong> adicionales.
+          <strong>Nota importante tasa climática (*):</strong> Si algún apartamento de la Opción A estuviera registrado como alquiler vacacional de corta estancia (&lt;80 m²) en lugar de estudio turístico estándar, la tasa pasaría de 2 €/n a 8 €/n (hasta <strong>+102 €</strong> en 17 noches). Confirmadlo por mensaje con cada anfitrión en Booking.com.<br>
+          <strong>Nota entradas culturales:</strong> Ahorro real UE 65+ en mayo = <strong>47 €</strong> (65 € pagados frente a 112 € general). En junio solo hay 3 entradas de pago (40 € total en Naxos y Milos).<br>
+          <strong>Nota Koufonisia (Día 13):</strong> Si elegís barco turístico organizado en lugar de ferry rápido de mañana (44 €), sumad <strong>+60–96 €</strong> los dos.
         </div>
       </div>
     </div>
@@ -1510,7 +1485,7 @@ function renderAuditView(container) {
       <div class="section-hero-stats">
         <div class="hero-stat-pill">🏛️ 50% Arqueología / 🏖️ 50% Playas</div>
         <div class="hero-stat-pill">🛡️ Seguro Cero Franquicia en todas las islas</div>
-        <div class="hero-stat-pill">✈️ Ruta Open-Jaw: Salida desde Rodas</div>
+        <div class="hero-stat-pill">✈️ Ruta Open-Jaw: Salida desde Milos (billete único)</div>
       </div>
     </div>
 
@@ -1536,14 +1511,14 @@ function renderAuditView(container) {
           <span class="audit-status-badge">Actualizado dic. 2026</span>
         </div>
         <div class="audit-card-body">
-          Con la reforma de abril de 2025 (portal oficial <strong>tickets.hh.gr</strong>), los grandes sitios pasaron a <strong>20 €</strong> (Delos, Lindos, Palacio del Gran Maestre) y el <strong>descuento del 50% UE 65+ solo aplica del 1 oct al 31 mayo</strong>. En vuestro viaje ahorráis <strong>47 €</strong> en mayo (Días 1–8) y pagáis tarifa general en junio (Días 9–22). Total entradas: <strong>305 €</strong> los dos.
+          Con la reforma de abril de 2025 (portal oficial <strong>tickets.hh.gr</strong>), Delos pasó a <strong>20 €</strong> y el <strong>descuento del 50% UE 65+ solo aplica del 1 oct al 31 mayo</strong>. En la v3.0 ahorráis <strong>47 €</strong> en mayo (Días 1–8) y en junio (Días 9–18) solo hay 3 entradas de pago (<strong>40 €</strong> entre los dos). Total entradas: <strong>105 €</strong>.
         </div>
         <div class="audit-recommendation-box" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.75rem;">
           <div>
-            <strong>Acreditación:</strong> DNI o pasaporte español en taquilla. En Naxos (Deméter) llevad efectivo. En Kos preguntad por el bono 3 días de 15 €.
+            <strong>Acreditación:</strong> DNI o pasaporte español en taquilla. En Naxos (Deméter) llevad efectivo.
           </div>
           <button type="button" class="btn-toggle-view" style="font-size:0.78rem;padding:0.35rem 0.75rem;background:var(--color-primary);color:#ffffff;border-radius:var(--radius-sm);border:none;cursor:pointer;font-weight:600;" onclick="document.getElementById('nav-budget').click();setTimeout(() => scrollToTarget('audit-cuadro-8'), 100);">
-            📋 Ver Presupuesto v2.0 ➔
+            📋 Ver Presupuesto v3.0 ➔
           </button>
         </div>
       </div>
@@ -1572,21 +1547,21 @@ function renderAuditView(container) {
           Los buques de <strong>Blue Star Ferries</strong> tienen una puntualidad superior al 95% y estabilidad casi total ante oleaje. Los catamaranes de <strong>SeaJets</strong> ahorran tiempo entre Naxos y Milos, pero en días de viento norte fuerte pueden registrar retrasos de 30 minutos.
         </div>
         <div class="audit-recommendation-box">
-          <strong>Climatología:</strong> Si sopla viento del norte (Meltemi), elegid las playas de la costa sur (como Plaka en Naxos, Firiplaka en Milos o Lindos en Rodas), que permanecen en calma total.
+          <strong>Climatología:</strong> Si sopla viento del norte (Meltemi), elegid las playas resguardadas del sur (Aliki y Golden Beach en Paros, Plaka en Naxos, Paleochori/Firiplaka en Milos) o activad los planes en coche de los Días 13 y 17.
         </div>
       </div>
 
       <!-- Tarjeta 5: Vuelo Multidestino Open-Jaw -->
       <div class="audit-card">
         <div class="audit-card-header">
-          <span class="audit-card-title">✈️ Salida Directa desde Rodas</span>
+          <span class="audit-card-title">✈️ Salida Directa desde Milos (billete único)</span>
           <span class="audit-status-badge">Optimización Clave</span>
         </div>
         <div class="audit-card-body">
-          Volver a Madrid directamente desde Rodas vía Atenas con Aegean Airlines elimina el vuelo interno de retroceso a Mykonos, ahorra dinero y <strong>gana 2 días limpios</strong> para disfrutar de 4 noches completas en Rodas.
+          Volver a Madrid desde Milos vía Atenas (MLO → ATH → MAD) en <strong>billete único conectado</strong> evita cambios de archipiélago y reduce el viaje a <strong>18 días / 5 bases</strong> con más calma en Paros, Naxos y Milos.
         </div>
         <div class="audit-recommendation-box">
-          <strong>Equipaje:</strong> Al viajar con billete Star Alliance (Aegean), las maletas se facturan en Rodas (RHO) y viajan directamente hasta Madrid-Barajas T2.
+          <strong>Equipaje y viento:</strong> Al viajar en billete conectado Aegean/Olympic, las maletas van facturadas hasta Madrid T2 y la conexión queda protegida si el viento retrasa la salida en MLO.
         </div>
       </div>
 
@@ -1600,7 +1575,7 @@ function renderAuditView(container) {
           Los yacimientos arqueológicos de la Antigua Grecia cuentan con suelos de piedra y mármol pulidos por milenios de pisadas. En Lindos la subida tiene un desnivel de +116 metros con escalones irregulares. Se recomienda encarecidamente utilizar <strong>calzado deportivo cerrado con suela antideslizante</strong> y bastón ligero de apoyo si se desea.
         </div>
         <div class="audit-recommendation-box">
-          <strong>Alojamiento en Rodas:</strong> Old Town Nest está en zona peatonal (sin parking propio y posibles escalones). Por solo <strong>+12 € en 4 noches</strong>, <strong>Semiramis City Hotel 4★</strong> ofrece ascensor, parking gratis y desayuno buffet.
+          <strong>Emergencias y Salud (UE):</strong> Teléfono <strong>112</strong> (Guardia Costera 108, Ambulancia 166). Hospital General de Syros (el mejor de las Cícladas) y centros de salud en Mykonos, Paros, Naxos y Milos. Llevar <strong>TSE</strong> + seguro privado.
         </div>
       </div>
     </div>
@@ -1670,8 +1645,8 @@ function renderAuditView(container) {
       <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:1.5rem;padding-bottom:0.75rem;border-bottom:2px solid var(--color-border);">
         <span style="font-size:1.8rem;">🌟</span>
         <div>
-          <h3 style="font-size:1.4rem;font-weight:700;color:var(--color-primary);margin:0;">12. Alternativas para Mejorar el Viaje</h3>
-          <p style="margin:0;font-size:0.88rem;color:var(--color-text-muted);">Cinco propuestas de alto valor para enriquecer o personalizar el equilibrio entre arqueología, gastronomía y paisajes naturales.</p>
+          <h3 style="font-size:1.4rem;font-weight:700;color:var(--color-primary);margin:0;">Alternativas y Plan B Cicládicos (v3.0)</h3>
+          <p style="margin:0;font-size:0.88rem;color:var(--color-text-muted);">Opciones integradas para personalizar el viaje o adaptarse al viento Meltemi sin añadir estrés.</p>
         </div>
       </div>
 
@@ -1683,66 +1658,39 @@ function renderAuditView(container) {
             <span class="audit-status-badge" style="background:#fef3c7;color:#92400e;">+45–90 € (2 pax)</span>
           </div>
           <div class="audit-card-body">
-            <strong>Sifnos</strong> (entre Syros y Paros) destaca por la gastronomía más aclamada de las Cícladas, alfarería artesanal y el Monasterio de Chrissopigi sobre el mar.
+            <strong>Sifnos</strong> destaca por su gastronomía, alfarería y el Monasterio de Chrissopigi sobre el mar.
           </div>
           <div class="audit-recommendation-box">
-            <strong>Veredicto Senior:</strong> Implica añadir otro cambio de hotel con solo 1 noche en Syros y 1 en Sifnos. Mejor dejar Sifnos para otro viaje.
+            <strong>Veredicto Senior:</strong> Añade otro cambio de hotel con solo 1 noche en Syros y 1 en Sifnos. Mejor dejar Sifnos para otro viaje.
           </div>
         </div>
 
-        <!-- Alternativa B: Bodrum Turquía -->
+        <!-- Alternativa B: Despotiko -->
         <div class="audit-card" id="alt-card-B">
           <div class="audit-card-header">
-            <span class="audit-card-title">🛳️ Alternativa B: Excursión a Bodrum (Turquía) desde Kos</span>
-            <span class="audit-status-badge" style="background:#e0e7ff;color:#3730a3;">+130–165 € (2 pax)</span>
+            <span class="audit-card-title">🏛️ Alternativa B: Islote arqueológico de Despotiko (Día 7)</span>
+            <span class="audit-status-badge" style="background:#dcfce7;color:#166534;">~25–35 €/pax</span>
           </div>
           <div class="audit-card-body">
-            Ferry Kos ↔ Bodrum (25–35 min, <strong>~35–48 €/pax I/V</strong>). Incluye el <strong>Castillo de San Pedro / Museo de Arqueología Submarina</strong> (<strong>22 €</strong> desde abril 2027; Sala Serçe Limanı +6 €) y el <strong>Mausoleo de Halicarnaso</strong> (<strong>5 €</strong> desde abril 2027).
+            Excursión corta en barca desde <strong>Agios Georgios (Antíparos)</strong> al santuario arcaico de Apolo en el islote deshabitado de <strong>Despotiko</strong>.
           </div>
-          <div class="audit-recommendation-box" style="background:#fff1f2;border-color:#fecdd3;color:#9f1239;">
-            ⚠️ <strong>Requisito:</strong> Obligatorio <strong>PASAPORTE español en vigor</strong> (mín. 6 meses; sin visado hasta 90 días). El DNI NO sirve.
+          <div class="audit-recommendation-box">
+            <strong>Recomendación Senior:</strong> Magnífica alternativa arqueológica si decidís no bajar los 411 escalones de la Cueva de Antíparos.
           </div>
         </div>
 
-        <!-- Alternativa C: Prasonisi + Monte Ataviros -->
+        <!-- Alternativa C: Plan B en coche Días 13 y 17 -->
         <div class="audit-card" id="alt-card-C">
           <div class="audit-card-header">
-            <span class="audit-card-title">🏖️ Alternativa C: Prasonisi + Monte Ataviros (Día 21)</span>
-            <span class="audit-status-badge" style="background:#dcfce7;color:#166534;">+~10 € gasolina</span>
+            <span class="audit-card-title">🚗 Alternativa C: Planes en coche (Días 13 y 17)</span>
+            <span class="audit-status-badge" style="background:#e0f2fe;color:#0369a1;">Plan B Meltemi</span>
           </div>
           <div class="audit-card-body">
-            <strong>Prasonisi</strong> (istmo de arena llana donde se encuentran el Mediterráneo y el Egeo) y el <strong>Monte Ataviros</strong> (1.215 m, templo arcaico de Zeus Atabirio) antes de Embonas. Añade ~50 km y 1h.
+            <strong>Día 13 (Naxos):</strong> Santuario de Dioniso en <strong>Yria</strong> + <strong>Torre Bazeos</strong> + <strong>Bosque de Cedros de Alyko</strong> en lugar de Koufonisia.<br>
+            <strong>Día 17 (Milos):</strong> <strong>Paleochori</strong>, <strong>Firiplaka</strong>, mirador de Tsigrado y aldeas pesqueras de <strong>Mandrakia</strong> y <strong>Firopotamos</strong> en lugar de Kimolos.
           </div>
           <div class="audit-recommendation-box">
-            <strong>Nota Senior:</strong> Prasonisi es muy llana y accesible; la subida a la cumbre de Ataviros es estrecha y con curvas.
-          </div>
-        </div>
-
-        <!-- Alternativa D: Nisyros -->
-        <div class="audit-card" id="alt-card-D">
-          <div class="audit-card-header">
-            <span class="audit-card-title">🌋 Alternativa D: Volcán activo de Nisyros (cráter Stefanos)</span>
-            <span class="audit-status-badge" style="background:#fee2e2;color:#991b1b;">+55–85 € (2 pax)</span>
-          </div>
-          <div class="audit-card-body">
-            Ferry desde Kos/Kardamena (30–40 min, <strong>~20–25 €/pax I/V</strong>) + acceso al <strong>cráter Stefanos</strong> (<strong>~3–5 €/pax</strong>), con fumarolas activas y el pueblo blanco de Mandraki.
-          </div>
-          <div class="audit-recommendation-box">
-            <strong>Nota Senior:</strong> Calor y olor a azufre en el cráter; no recomendable si hay asma, problemas respiratorios o poca estabilidad.
-          </div>
-        </div>
-
-        <!-- Alternativa E: Termas de Kallithea + Siete Manantiales (Epta Piges) -->
-        <div class="audit-card" id="alt-card-E">
-          <div class="audit-card-header">
-            <span class="audit-card-title">🏛️ Alternativa E: Termas de Kallithea + Siete Manantiales (Epta Piges)</span>
-            <span class="audit-status-badge" style="background:#f3e8ff;color:#6b21a8;">Kallithea 5 € / Epta Piges GRATIS</span>
-          </div>
-          <div class="audit-card-body">
-            <em>Corrección v1 → v2:</em> En la v1 figuraba la inexistente «Cueva de las Siete Doncellas»; el paraje real cerca de Faliraki/Kolymbia es <strong>Siete Manantiales (<em>Epta Piges</em>)</strong> — <strong>GRATIS</strong> (parking gratis), pinar, lago y túnel de 186 m. Combinable con <strong>Kallithea Springs</strong> (<strong>5 €/pax</strong>, mayo–octubre).
-          </div>
-          <div class="audit-recommendation-box">
-            <strong>Nota Senior:</strong> El túnel de <em>Epta Piges</em> es oscuro y tiene agua fría hasta el tobillo; hay <strong>sendero exterior gratuito</strong> que evita el túnel.
+            <strong>Ventaja:</strong> 100% independientes del estado del mar y con ahorro de los billetes de barco.
           </div>
         </div>
       </div>
@@ -1768,7 +1716,7 @@ function renderAuditView(container) {
           <div class="audit-card-body" style="padding:0.75rem 1rem;">
             <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.6rem;font-size:0.86rem;">
               <li><strong><a href="https://www.iberiaexpress.com/" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Iberia Express ➔</a></strong> Vuelo directo Madrid (MAD) ➔ Mykonos (JMK) Día 1.</li>
-              <li><strong><a href="https://en.aegeanair.com/" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Aegean Airlines ➔</a></strong> Milos ➔ Kos (vía Atenas, Día 15) y Rodas ➔ Madrid (vía Atenas, Día 22).</li>
+              <li><strong><a href="https://en.aegeanair.com/" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Aegean Airlines ➔</a></strong> Regreso conectado Milos ➔ Atenas ➔ Madrid (Día 18).</li>
               <li><strong><a href="https://www.skyscanner.es/" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Skyscanner España ➔</a></strong> Monitorización de tarifas y alertas de vuelos.</li>
               <li><strong><a href="https://www.google.com/travel/flights" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Google Flights ➔</a></strong> Seguimiento de puntualidad y estado de conexiones.</li>
             </ul>
@@ -1779,15 +1727,14 @@ function renderAuditView(container) {
         <div class="audit-card">
           <div class="audit-card-header">
             <span class="audit-card-title">⛴️ Navieras y Ferris</span>
-            <span class="audit-status-badge" style="background:#e0e7ff;color:#3730a3;">7 Travesías Marítimas</span>
+            <span class="audit-status-badge" style="background:#e0e7ff;color:#3730a3;">8 Travesías Cicládicas</span>
           </div>
           <div class="audit-card-body" style="padding:0.75rem 1rem;">
             <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.6rem;font-size:0.86rem;">
               <li><strong><a href="https://www.seajets.com/es" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">SeaJets ➔</a></strong> Catamaranes rápidos: Mykonos ➔ Syros y Naxos ➔ Milos.</li>
               <li><strong><a href="https://www.bluestarferries.com/es-es" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Blue Star Ferries ➔</a></strong> Buques convencionales: Syros ➔ Paros y Paros ➔ Naxos.</li>
-              <li><strong><a href="https://www.12ne.gr/en/" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Dodekanisos Seaways ➔</a></strong> Catamarán Dodecaneso: Kos ➔ Rodas.</li>
               <li><strong><a href="https://delostours.gr/" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Delos Tours ➔</a></strong> Barco oficial para la excursión Mykonos ↔ Delos UNESCO.</li>
-              <li><strong><a href="https://www.ferryhopper.com/es/" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Ferryhopper ➔</a></strong> Emisión de e-tickets y Ferry Tracker en tiempo real.</li>
+              <li><strong><a href="https://www.ferryhopper.com/es/" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Ferryhopper ➔</a></strong> Emisión de e-tickets, Koufonisia (D13) y Kimolos (D17).</li>
             </ul>
           </div>
         </div>
@@ -1796,17 +1743,15 @@ function renderAuditView(container) {
         <div class="audit-card">
           <div class="audit-card-header">
             <span class="audit-card-title">🏨 Alojamientos Seleccionados</span>
-            <span class="audit-status-badge" style="background:#dcfce7;color:#166534;">7 Bases >9,0 Booking</span>
+            <span class="audit-status-badge" style="background:#dcfce7;color:#166534;">5 Bases >8,9 Booking</span>
           </div>
           <div class="audit-card-body" style="padding:0.75rem 1rem;">
             <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.5rem;font-size:0.84rem;">
-              <li><strong>Mykonos:</strong> <a href="https://www.booking.com/hotel/gr/alexandra-suites-tourlos.es.html" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Alexandra Suites (Tourlos) ➔</a></li>
-              <li><strong>Syros:</strong> <a href="https://www.booking.com/hotel/gr/avalon-luxury-suites-ermoupoli.es.html" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">AVALON Luxury Suites (Ermoupoli) ➔</a></li>
-              <li><strong>Paros:</strong> <a href="https://www.booking.com/hotel/gr/zoumis-residence.es.html" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Zoumis Residence (Naoussa) ➔</a></li>
-              <li><strong>Naxos:</strong> <a href="https://www.booking.com/hotel/gr/galazia-apartments-naxos-chora.es.html" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Galazia Apartments (Chora) ➔</a></li>
-              <li><strong>Milos:</strong> <a href="https://www.booking.com/hotel/gr/anais-milos-suites.es.html" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Anais Milos Suites (Adamas) ➔</a></li>
-              <li><strong>Kos:</strong> <a href="https://www.booking.com/hotel/gr/orpheus-studios-kos.es.html" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Orpheus Studios (Kos Town) ➔</a></li>
-              <li><strong>Rodas:</strong> <a href="https://www.booking.com/hotel/gr/old-town-nest.es.html" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Old Town Nest (Ciudad Medieval) ➔</a></li>
+              <li><strong>Mykonos (3n):</strong> <a href="https://www.booking.com/hotel/gr/alexandra-suites-tourlos.es.html" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Alexandra Suites (Tourlos) ➔</a></li>
+              <li><strong>Syros (2n):</strong> <a href="https://www.booking.com/hotel/gr/avalon-luxury-suites-ermoupoli.es.html" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">AVALON Luxury Suites (Ermoupoli) ➔</a></li>
+              <li><strong>Paros (4n):</strong> <a href="https://www.booking.com/hotel/gr/zoumis-residence.es.html" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Zoumis Residence (Naoussa) ➔</a></li>
+              <li><strong>Naxos (4n):</strong> <a href="https://www.booking.com/hotel/gr/galazia-apartments-naxos-chora.es.html" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Galazia Apartments (Chora) ➔</a></li>
+              <li><strong>Milos (4n):</strong> <a href="https://www.booking.com/hotel/gr/anais-milos-suites.es.html" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Anais Milos Suites (Adamas) ➔</a></li>
             </ul>
           </div>
         </div>
@@ -1819,9 +1764,9 @@ function renderAuditView(container) {
           </div>
           <div class="audit-card-body" style="padding:0.75rem 1rem;">
             <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.6rem;font-size:0.86rem;">
-              <li><strong><a href="https://www.avis.es/" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Avis Grecia ➔</a></strong> Bases en Mykonos, Paros y Rodas.</li>
+              <li><strong><a href="https://www.avis.es/" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Avis Grecia ➔</a></strong> Bases en Mykonos y Paros.</li>
               <li><strong><a href="https://www.hertz.gr/" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Hertz Grecia ➔</a></strong> Puerto de Ermoupoli (Syros).</li>
-              <li><strong><a href="https://www.enterprise.es/" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Enterprise Grecia ➔</a></strong> Puerto de Naxos y Aeropuerto de Kos.</li>
+              <li><strong><a href="https://www.enterprise.es/" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Enterprise Grecia ➔</a></strong> Puerto de Naxos.</li>
               <li><strong><a href="https://www.avance.gr/" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);text-decoration:underline;">Avance Car Rental ➔</a></strong> Puerto de Adamas (Milos).</li>
             </ul>
           </div>

@@ -76,4 +76,20 @@ como prefieres que obtengamos los textos para las audioguías...a través de not
 he creado la carpeta guias que será compartida por la versión web y mobile
 genera los textos para las audioguías para la isla de mykonos , por ejemplo un audio para la historia general de la isla y luego uno o varios , en función del tamaño del contenido, por cada monumento a visitar
 
+a partir del documento
+itinerario_islas_griegas_junio_2027_v2.md
+crea una veersión 3 del itinerario con estas modificaciones:
+- quitamos las islas del dodecadoneso kos y rodas
+- añade alguna noche en el resto de las islas donde merezca la pena pasar mas tiempo porque haya excursiones para ver sitios interesantes ...pueden ser playas, parajes naturales, ruinas, etc.
+cuando haya dado el visto bueno a la versión en .md después actualizarás las versiones web y mobile, 
+no des nada por supuesto
+si tienes cualquier duda pregúntame, 
+las preguntas de una en una
+
+
+las nuevas islas que has incluido 
+Koufonisia y Kimolos 
+que tienen para merecer la pena visitarlas?
+
+sí manten , pero aportando mas info como has hecho ahora ...también el resto de excursiones, explicar porqué merecen la pena...ejemplo : naturaleza, playas, ruinas, museos, etc. info importante para decidir si hacer la excursión o hacer una cosa alternativa
 

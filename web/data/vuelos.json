@@ -12,8 +12,24 @@
     "price": "420 € (2 pers. • rango 380–520 €)",
     "note": "En mayo los vuelos directos Madrid–Mykonos suelen ser limitados hasta junio; comprobar si el lunes 24/05 opera directo o vía Atenas con Aegean.",
     "airports": {
-      "origin": { "name": "Adolfo Suárez Madrid-Barajas", "code": "MAD", "terminal": "T4 / T2", "coords": [40.4839, -3.5680] },
-      "dest": { "name": "Aeropuerto Nacional de Mykonos", "code": "JMK", "terminal": "Terminal Principal", "coords": [37.4351, 25.3481] }
+      "origin": {
+        "name": "Adolfo Suárez Madrid-Barajas",
+        "code": "MAD",
+        "terminal": "T4 / T2",
+        "coords": [
+          40.4839,
+          -3.568
+        ]
+      },
+      "dest": {
+        "name": "Aeropuerto Nacional de Mykonos",
+        "code": "JMK",
+        "terminal": "Terminal Principal",
+        "coords": [
+          37.4351,
+          25.3481
+        ]
+      }
     },
     "times": {
       "presentation": "2h 00m antes",
@@ -22,66 +38,80 @@
       "disembark": "25 min (recogida equipaje 23 kg)"
     },
     "links": [
-      { "title": "Skyscanner MAD→JMK", "url": "https://www.skyscanner.es/transporte/vuelos/mad/jmk/" },
-      { "title": "Iberia Express", "url": "https://www.iberiaexpress.com/" },
-      { "title": "Vueling", "url": "https://www.vueling.com/es" }
+      {
+        "title": "Skyscanner MAD→JMK",
+        "url": "https://www.skyscanner.es/transporte/vuelos/mad/jmk/"
+      },
+      {
+        "title": "Iberia Express",
+        "url": "https://www.iberiaexpress.com/"
+      },
+      {
+        "title": "Vueling",
+        "url": "https://www.vueling.com/es"
+      }
     ]
   },
   {
     "id": "fl-2",
-    "day": "Día 15 (Lun 7 de junio)",
-    "route": "Milos (MLO) ➔ Atenas (ATH) ➔ Kos (KGS)",
-    "type": "Doméstico interinsular conectado",
-    "airline": "Sky Express / Olympic Air (Aegean)",
+    "day": "Día 18 (Jue 10 de junio)",
+    "route": "Milos (MLO) ➔ Atenas (ATH) ➔ Madrid (MAD)",
+    "type": "Regreso internacional conectado (billete único)",
+    "airline": "Aegean Airlines / Olympic Air (Star Alliance)",
     "flightNo": "Billete único conectado",
-    "departure": "Mañana MLO (escala 1h 30m – 2h 10m ATH)",
-    "arrival": "Mediodía / primera tarde KGS",
-    "duration": "~3h 30m – 4h 00m total",
-    "price": "340 € (2 pers. • rango 300–420 €)",
-    "note": "Comprar en un solo billete para que el equipaje se transfiera directo y la conexión quede protegida. Ahorra ~14h de barco.",
+    "departure": "Mañana / Mediodía MLO (escala 1h 45m – 2h 30m ATH)",
+    "arrival": "Tarde / Noche MAD (T2)",
+    "duration": "~5h 30m – 6h 30m total (con escala ATH)",
+    "price": "480 € (2 pers. • rango 430–580 €)",
+    "note": "Comprar en un solo billete conectado: maleta de 23 kg facturada directa hasta Madrid y conexión protegida si el viento retrasa la salida en Milos.",
     "airports": {
-      "origin": { "name": "Aeropuerto Nacional de Milos", "code": "MLO", "terminal": "Terminal Única", "coords": [36.6969, 24.4719] },
-      "layover": { "name": "Aeropuerto Int. Eleftherios Venizelos Atenas", "code": "ATH", "terminal": "Edificio Principal", "coords": [37.9364, 23.9445] },
-      "dest": { "name": "Aeropuerto Internacional de Kos-Hipócrates", "code": "KGS", "terminal": "Terminal Principal", "coords": [36.7933, 27.0917] }
+      "origin": {
+        "name": "Aeropuerto Nacional de Milos",
+        "code": "MLO",
+        "terminal": "Terminal Única",
+        "coords": [
+          36.6969,
+          24.4719
+        ]
+      },
+      "layover": {
+        "name": "Aeropuerto Int. Eleftherios Venizelos Atenas",
+        "code": "ATH",
+        "terminal": "Edificio Principal",
+        "coords": [
+          37.9364,
+          23.9445
+        ]
+      },
+      "dest": {
+        "name": "Adolfo Suárez Madrid-Barajas",
+        "code": "MAD",
+        "terminal": "T2",
+        "coords": [
+          40.4839,
+          -3.568
+        ]
+      }
     },
     "times": {
       "presentation": "1h 30m antes en MLO",
       "security": "15 min en MLO / Tránsito fluido en ATH",
       "boarding": "25 min antes de cada tramo",
-      "disembark": "25 min recogida maletas en KGS"
+      "disembark": "30 min recogida maletas en MAD"
     },
     "links": [
-      { "title": "Skyscanner MLO→KGS", "url": "https://www.skyscanner.es/transporte/vuelos/mlo/kgs/" },
-      { "title": "Sky Express", "url": "https://www.skyexpress.gr/es" },
-      { "title": "Aegean Airlines", "url": "https://en.aegeanair.com/" }
-    ]
-  },
-  {
-    "id": "fl-3",
-    "day": "Día 22 (Lun 14 de junio)",
-    "route": "Rodas (RHO) ➔ Atenas (ATH) ➔ Madrid (MAD)",
-    "type": "Internacional Open-Jaw (Star Alliance)",
-    "airline": "Aegean Airlines / Olympic Air",
-    "flightNo": "Conexión protegida (tipo A3 205 + A3 688)",
-    "departure": "12:20 RHO ➔ 13:15 ATH | 15:15 ATH ➔ 18:05 MAD (ref.)",
-    "arrival": "Tarde MAD (Terminal T2)",
-    "duration": "~6h 45m (incluye ~2h escala en ATH)",
-    "price": "480 € (2 pers. • rango 440–580 €)",
-    "note": "En Aegean, Economy Light solo incluye bolso de mano; precomprar maleta 23 kg online o elegir ComfortFlex evita recargos de 15–30 € en mostrador.",
-    "airports": {
-      "origin": { "name": "Aeropuerto Internacional de Rodas-Diágoras", "code": "RHO", "terminal": "Terminal Principal", "coords": [36.4054, 28.0862] },
-      "layover": { "name": "Aeropuerto Int. Eleftherios Venizelos Atenas", "code": "ATH", "terminal": "Edificio Principal", "coords": [37.9364, 23.9445] },
-      "dest": { "name": "Adolfo Suárez Madrid-Barajas", "code": "MAD", "terminal": "Terminal T2", "coords": [40.4839, -3.5680] }
-    },
-    "times": {
-      "presentation": "1h 45m antes en RHO",
-      "security": "20 min en RHO / Tránsito en zona estéril ATH",
-      "boarding": "30 min antes de cada tramo",
-      "disembark": "25 min recogida maletas en Madrid T2"
-    },
-    "links": [
-      { "title": "Skyscanner RHO→MAD", "url": "https://www.skyscanner.es/transporte/vuelos/rho/mad/" },
-      { "title": "Aegean Airlines Oficial", "url": "https://en.aegeanair.com/" }
+      {
+        "title": "Skyscanner MLO→MAD",
+        "url": "https://www.skyscanner.es/transporte/vuelos/mlo/mad/"
+      },
+      {
+        "title": "Aegean Airlines",
+        "url": "https://en.aegeanair.com/"
+      },
+      {
+        "title": "Sky Express (tramo MLO→ATH)",
+        "url": "https://www.skyexpress.gr/es"
+      }
     ]
   }
 ]

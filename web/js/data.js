@@ -1,16 +1,16 @@
 /**
- * ITINERARIO ISLAS GRIEGAS - 24 MAYO AL 14 JUNIO 2027
+ * ITINERARIO ISLAS GRIEGAS (CÍCLADAS v3.0) - 24 MAYO AL 10 JUNIO 2027
  * Base de datos maestra y cargador modular de datos JSON
  *
  * Carga los datos desde los ficheros independientes en /data/:
  * - viaje_config.json (configuración del viaje, fechas, perfil, viajeros)
  * - presupuesto.json (auditoría económica, Cuadro 8, partidas y previsiones)
- * - itinerario.json (programa diario 1 al 22, waypoints y mapas)
- * - vuelos.json (vuelos internacionales y domésticos)
- * - ferris.json (travesías marítimas y catamarán)
- * - alojamientos.json (7 alojamientos boutique seleccionados)
- * - coches_alquiler.json (20 días de alquiler con cobertura SCDW Cero Franquicia)
- * - monumentos.json (monumentos y yacimientos con Tarifa Senior UE 65+)
+ * - itinerario.json (programa diario 1 al 18, waypoints y mapas)
+ * - vuelos.json (2 vuelos Open-Jaw: MAD→JMK y MLO→ATH→MAD)
+ * - ferris.json (8 travesías marítimas en Cícladas)
+ * - alojamientos.json (5 bases de alojamiento A/B)
+ * - coches_alquiler.json (17 días de alquiler con cobertura SCDW Cero Franquicia)
+ * - monumentos.json (monumentos y parajes naturales con Tarifa Senior UE 65+)
  * - islas.json (fichas insulares, geolocalización y justificación de estancias)
  */
 
@@ -36,7 +36,7 @@ let ITINERARY_DATA = {
 async function loadGreciaData() {
   try {
     const basePath = './data';
-    const v = '2.0.5';
+    const v = '3.0.0';
     const loadJson = (file) => fetch(`${basePath}/${file}?v=${v}`, { cache: 'no-cache' }).then(r => {
       if (!r.ok) throw new Error(`HTTP ${r.status} al cargar ${file}`);
       return r.json();
