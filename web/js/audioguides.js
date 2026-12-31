@@ -100,7 +100,7 @@
   async function loadCatalogs() {
     if (state.loaded) return state.catalogs;
 
-    const v = '3.1.0';
+    const v = '3.2.0';
     const results = await Promise.all(
       ISLAND_IDS.map(async (id) => {
         try {

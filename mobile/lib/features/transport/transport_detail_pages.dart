@@ -161,11 +161,25 @@ class CarRentalDetailPage extends ConsumerWidget {
             summary: '${car.carType} · ${car.cost}',
             leadingIcon: Icons.directions_car_rounded,
             headerTrailing: const SeniorBadge(label: 'SCDW 0€', variant: SeniorBadgeVariant.carNoSurcharge, compact: true),
-            highlights: ['Oficina: ${car.office}', 'Base: ${car.baseCost} · Seguro: ${car.insuranceCost}', car.seniorTerms],
+            highlights: [
+              'Oficina: ${car.office}',
+              if (car.mapAddress.isNotEmpty) 'Dirección: ${car.mapAddress}',
+              'Base: ${car.baseCost} · Seguro: ${car.insuranceCost}',
+              car.seniorTerms,
+            ],
             initiallyExpanded: true,
             expandedText: '${repo.carRentalData.seniorPolicy.details}\n\n${repo.carRentalData.insurancePolicy.details}',
           ),
           const SizedBox(height: 14),
+          if (car.mapUrl.isNotEmpty) ...[
+            PrimaryActionButton.kind(
+              kind: EgeoActionKind.navigateGoogleMaps,
+              label: 'Ir a mapa (a pie desde mi ubicación)',
+              expanded: true,
+              onPressed: () => ExternalLauncher.openUrl(context, car.mapUrl),
+            ),
+            const SizedBox(height: 10),
+          ],
           ExternalLinkButton(
             title: 'Ir a ${car.provider}',
             subtitle: car.link,

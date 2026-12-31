@@ -333,6 +333,12 @@ class _TransportPageState extends ConsumerState<TransportPage> {
             expandedText: 'Tarifa base: ${car.baseCost}\nSeguro SCDW: ${car.insuranceCost}\nTotal: ${car.cost}',
             footer: ActionButtonRow(
               children: [
+                if (car.mapUrl.isNotEmpty)
+                  PrimaryActionButton.kind(
+                    kind: EgeoActionKind.navigateGoogleMaps,
+                    label: 'Ir a mapa',
+                    onPressed: () => ExternalLauncher.openUrl(context, car.mapUrl),
+                  ),
                 PrimaryActionButton.kind(
                   kind: EgeoActionKind.viewRoute,
                   label: 'Ver ficha',

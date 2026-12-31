@@ -29,9 +29,9 @@ void main() {
     }
   });
 
-  testWidgets('AegeanOsmMap renders Day 1 OSRM route and opens marker bottom sheet', (tester) async {
-    final day1 = repo.getDay(1)!;
-    final route1 = repo.getRouteForDay(1)!;
+  testWidgets('AegeanOsmMap renders Day 2 OSRM route and legend', (tester) async {
+    final day2 = repo.getDay(2)!;
+    final route2 = repo.getRouteForDay(2)!;
 
     await tester.pumpWidget(
       ProviderScope(
@@ -39,20 +39,20 @@ void main() {
           theme: EgeoTheme.light(),
           home: Scaffold(
             body: AegeanOsmMap(
-              title: 'Día 1',
+              title: 'Día 2',
               useNetworkTiles: false,
               markers: [
                 MapPointMarker(
-                  title: day1.waypoints.first.name,
-                  subtitle: day1.waypoints.first.desc,
-                  point: day1.waypoints.first.coords,
-                  kind: MapMarkerKind.airport,
+                  title: day2.waypoints.first.name,
+                  subtitle: day2.waypoints.first.desc,
+                  point: day2.waypoints.first.coords,
+                  kind: MapMarkerKind.port,
                   orderNumber: 1,
                 ),
               ],
-              routeSegments: route1.segments,
-              initialCenter: day1.mapCenter,
-              initialZoom: day1.zoom,
+              routeSegments: route2.segments,
+              initialCenter: day2.mapCenter,
+              initialZoom: day2.zoom,
             ),
           ),
         ),

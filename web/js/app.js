@@ -1204,7 +1204,7 @@ function renderCarsView(container) {
       </div>
 
       <div class="table-responsive">
-        <table class="data-table">
+        <table class="data-table cars-table">
           <thead>
             <tr>
               <th>Isla</th>
@@ -1220,24 +1220,37 @@ function renderCarsView(container) {
             </tr>
           </thead>
           <tbody>
-            ${cars.rentals.map((r, idx) => `
+            ${cars.rentals.map((r, idx) => {
+              const splitPrice = (str) => {
+                const m = String(str || '').match(/^([^(]+?)\s*\(([^)]+)\)$/);
+                if (!m) return `<span>${str}</span>`;
+                return `<strong>${m[1].trim()}</strong><div class="cell-subtext">${m[2].trim()}</div>`;
+              };
+              return `
               <tr id="car-row-${idx}">
                 <td data-label="Isla" class="cell-primary"><strong>${r.island}</strong></td>
-                <td data-label="Días">${r.days} d</td>
+                <td data-label="Días" style="white-space:nowrap;">${r.days} d</td>
                 <td data-label="Categoría"><span class="badge-tag blue">${r.carType}</span></td>
                 <td data-label="Proveedor"><strong>${r.provider}</strong></td>
-                <td data-label="Oficina Entrega"><span style="font-size:0.85rem;">${r.office}</span></td>
-                <td data-label="Tarifa Base"><span style="color:var(--color-text-muted);font-size:0.85rem;">${r.baseCost}</span></td>
-                <td data-label="Seguro SCDW 0€"><span style="color:#15803d;font-weight:600;font-size:0.85rem;">+${r.insuranceCost}</span></td>
-                <td data-label="Coste Total"><span class="price-pill" style="color:#1d4ed8;">${r.cost}</span></td>
+                <td data-label="Oficina Entrega"><span style="font-size:0.82rem;line-height:1.35;display:block;">${r.office}</span></td>
+                <td data-label="Tarifa Base" class="cell-nowrap" style="color:var(--color-text-muted);font-size:0.84rem;">${splitPrice(r.baseCost)}</td>
+                <td data-label="Seguro SCDW 0€" class="cell-nowrap" style="color:#15803d;font-size:0.84rem;">${splitPrice('+' + r.insuranceCost)}</td>
+                <td data-label="Coste Total" class="cell-nowrap"><span class="price-pill" style="color:#1d4ed8;">${splitPrice(r.cost)}</span></td>
                 <td data-label="Condición Senior"><span class="senior-badge-tag">${r.seniorTerms}</span></td>
                 <td data-label="Reserva" class="cell-actions">
-                  <a href="${r.link}" target="_blank" rel="noopener noreferrer" class="btn-action-link">
-                    Web Casa ↗
-                  </a>
+                  <div class="action-btn-group">
+                    <a href="${r.link}" target="_blank" rel="noopener noreferrer" class="btn-action-link">
+                      Web ↗
+                    </a>
+                    ${r.mapUrl ? `
+                      <a href="${r.mapUrl}" target="_blank" rel="noopener noreferrer" class="btn-action-link btn-action-map" title="Cómo llegar a pie desde tu ubicación en Google Maps${r.mapAddress ? ' — ' + r.mapAddress : ''}">
+                        📍 Ir a mapa
+                      </a>
+                    ` : ''}
+                  </div>
                 </td>
               </tr>
-            `).join('')}
+            `;}).join('')}
           </tbody>
         </table>
       </div>

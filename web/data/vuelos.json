@@ -2,23 +2,32 @@
   {
     "id": "fl-1",
     "day": "Día 1 (Lun 24 de mayo)",
-    "route": "Madrid (MAD) ➔ Mykonos (JMK)",
-    "type": "Internacional (directo / posible escala ATH)",
-    "airline": "Iberia Express / Vueling / Aegean",
-    "flightNo": "Por confirmar temporada mayo 2027",
-    "departure": "Mañana MAD (T4 / T2 según aerolínea)",
-    "arrival": "Mediodía JMK (Terminal Principal)",
-    "duration": "~3h 35m directo (o escala corta ATH)",
-    "price": "420 € (2 pers. • rango 380–520 €)",
-    "note": "En mayo los vuelos directos Madrid–Mykonos suelen ser limitados hasta junio; comprobar si el lunes 24/05 opera directo o vía Atenas con Aegean.",
+    "route": "Madrid (MAD) ➔ Atenas (ATH) ➔ Mykonos (JMK)",
+    "type": "Internacional conectado (1 escala en ATH · ComfortFlex)",
+    "airline": "Aegean Airlines (Star Alliance)",
+    "flightNo": "A3701 (MAD→ATH) + A3380 (ATH→JMK)",
+    "departure": "13:00 MAD (A3701 · Airbus A321neo)",
+    "arrival": "20:05 JMK (A3380 · Airbus A320neo · escala ATH 1h 55m)",
+    "duration": "6h 05m total (3h 25m + 1h 55m ATH + 0h 45m)",
+    "price": "420 € est. (2 pers. • ComfortFlex, precio real según billete)",
+    "note": "CONFIRMADO (vuelos.pdf). Tramo 1: A3701 (13:00 MAD → 17:25 ATH, A321neo, 3h 25m). Escala protegida en ATH: 1h 55m. Tramo 2: A3380 (19:20 ATH → 20:05 JMK, A320neo, 0h 45m). Tarifa ComfortFlex: incluye maleta facturada 23 kg, equipaje de mano, selección de asiento y cambios flexibles. Avisar a Avis del vuelo A3380 (llegada 20:05).",
     "airports": {
       "origin": {
         "name": "Adolfo Suárez Madrid-Barajas",
         "code": "MAD",
-        "terminal": "T4 / T2",
+        "terminal": "T2 (confirmar en billete)",
         "coords": [
           40.4839,
           -3.568
+        ]
+      },
+      "layover": {
+        "name": "Aeropuerto Int. Eleftherios Venizelos Atenas",
+        "code": "ATH",
+        "terminal": "Edificio Principal",
+        "coords": [
+          37.9364,
+          23.9445
         ]
       },
       "dest": {
@@ -32,23 +41,23 @@
       }
     },
     "times": {
-      "presentation": "2h 00m antes",
-      "security": "30-40 min",
-      "boarding": "30 min antes",
-      "disembark": "25 min (recogida equipaje 23 kg)"
+      "presentation": "10:45 – 11:00 en MAD (2h antes)",
+      "security": "30–40 min en MAD / Tránsito fluido en ATH (1h 55m)",
+      "boarding": "12:30 (A3701) y 18:50 (A3380)",
+      "disembark": "~20:30 recogida maletas 23 kg + coche en JMK"
     },
     "links": [
       {
-        "title": "Skyscanner MAD→JMK",
-        "url": "https://www.skyscanner.es/transporte/vuelos/mad/jmk/"
+        "title": "Aegean Airlines (Gestionar reserva)",
+        "url": "https://en.aegeanair.com/"
       },
       {
-        "title": "Iberia Express",
-        "url": "https://www.iberiaexpress.com/"
+        "title": "Aeropuerto Atenas (ATH)",
+        "url": "https://www.aia.gr/"
       },
       {
-        "title": "Vueling",
-        "url": "https://www.vueling.com/es"
+        "title": "Avis Mykonos (JMK)",
+        "url": "https://www.avis.es/"
       }
     ]
   },
@@ -56,14 +65,14 @@
     "id": "fl-2",
     "day": "Día 18 (Jue 10 de junio)",
     "route": "Milos (MLO) ➔ Atenas (ATH) ➔ Madrid (MAD)",
-    "type": "Regreso internacional conectado (billete único)",
-    "airline": "Aegean Airlines / Olympic Air (Star Alliance)",
-    "flightNo": "Billete único conectado",
-    "departure": "Mañana / Mediodía MLO (escala 1h 45m – 2h 30m ATH)",
-    "arrival": "Tarde / Noche MAD (T2)",
-    "duration": "~5h 30m – 6h 30m total (con escala ATH)",
-    "price": "480 € (2 pers. • rango 430–580 €)",
-    "note": "Comprar en un solo billete conectado: maleta de 23 kg facturada directa hasta Madrid y conexión protegida si el viento retrasa la salida en Milos.",
+    "type": "Regreso internacional conectado (1 escala en ATH · ComfortFlex)",
+    "airline": "Olympic Air / Aegean Airlines (Star Alliance)",
+    "flightNo": "A37053 (MLO→ATH) + A3702 (ATH→MAD)",
+    "departure": "10:40 MLO (A37053 · ATR 42 · Olympic Air)",
+    "arrival": "16:55 MAD (A3702 · Airbus A321neo · escala ATH 2h 45m)",
+    "duration": "7h 15m total (0h 40m + 2h 45m ATH + 3h 50m)",
+    "price": "480 € est. (2 pers. • ComfortFlex, precio real según billete)",
+    "note": "CONFIRMADO (vuelos.pdf). Tramo 1: A37053 (10:40 MLO → 11:20 ATH, Olympic Air ATR 42, 0h 40m). Escala holgada en ATH: 2h 45m (ideal para comer tranquilos). Tramo 2: A3702 (14:05 ATH → 16:55 MAD, Aegean A321neo, 3h 50m). Tarifa ComfortFlex con maleta 23 kg facturada directa hasta Madrid. Nota ATR 42: compartimentos de cabina estrechos.",
     "airports": {
       "origin": {
         "name": "Aeropuerto Nacional de Milos",
@@ -86,7 +95,7 @@
       "dest": {
         "name": "Adolfo Suárez Madrid-Barajas",
         "code": "MAD",
-        "terminal": "T2",
+        "terminal": "T2 (confirmar en billete)",
         "coords": [
           40.4839,
           -3.568
@@ -94,23 +103,23 @@
       }
     },
     "times": {
-      "presentation": "1h 30m antes en MLO",
-      "security": "15 min en MLO / Tránsito fluido en ATH",
-      "boarding": "25 min antes de cada tramo",
-      "disembark": "30 min recogida maletas en MAD"
+      "presentation": "09:00 – 09:10 en MLO (1h 30m antes + devolución coche)",
+      "security": "15 min en MLO / Escala cómoda 2h 45m en ATH",
+      "boarding": "10:15 (A37053) y 13:35 (A3702)",
+      "disembark": "~17:25 recogida maletas en MAD"
     },
     "links": [
       {
-        "title": "Skyscanner MLO→MAD",
-        "url": "https://www.skyscanner.es/transporte/vuelos/mlo/mad/"
-      },
-      {
-        "title": "Aegean Airlines",
+        "title": "Aegean Airlines (Gestionar reserva)",
         "url": "https://en.aegeanair.com/"
       },
       {
-        "title": "Sky Express (tramo MLO→ATH)",
-        "url": "https://www.skyexpress.gr/es"
+        "title": "Aeropuerto Atenas (ATH)",
+        "url": "https://www.aia.gr/"
+      },
+      {
+        "title": "Aeropuerto Milos (MLO)",
+        "url": "https://www.ypa.gr/"
       }
     ]
   }

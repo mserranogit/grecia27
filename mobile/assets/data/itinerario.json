@@ -2,34 +2,53 @@
   {
     "day": 1,
     "date": "Lunes 24 de mayo de 2027",
-    "title": "Llegada a Mykonos – Chora, Molinos y Little Venice",
+    "title": "Llegada a Mykonos vía Atenas (A3701 + A3380)",
     "island": "Mykonos",
     "islandId": "mykonos",
-    "summary": "Vuelo desde Madrid, recogida del coche en Avis y primer paseo llano por los molinos venecianos, Panagia Paraportiani y Little Venice.",
+    "summary": "Vuelos confirmados Aegean ComfortFlex: salida MAD 13:00, escala cómoda en Atenas (1h 55m) y aterrizaje en Mykonos a las 20:05. Recogida de coche y cena tranquila.",
     "itinerary": {
-      "morning": "Vuelo Madrid (MAD) → Mykonos (JMK). Presentación 2h antes en Barajas.",
-      "afternoon": "Recogida de equipaje y coche Cat. B en Avis JMK (sin tope de edad ni recargo 68 años). Traslado a Tourlos (5,2 km | 12 min), check-in y descanso.",
-      "evening": "Paseo llano por Chora, iglesia Panagia Paraportiani (gratis), Molinos de Kato Mili y atardecer en Little Venice. Bus local frecuente a Chora (~2 €) si no queréis aparcar."
+      "morning": "Desayuno tranquilo en casa y salida hacia Madrid-Barajas (T2, confirmar en billete). Presentación sobre las 10:45–11:00 h (2h antes del vuelo A3701).",
+      "afternoon": "Vuelo Aegean A3701 (13:00 MAD → 17:25 ATH, Airbus A321neo, 3h 25m). Escala protegida de 1h 55m en Atenas (merienda/cena ligera) y embarque A3380 a las 19:20.",
+      "evening": "Llegada a Mykonos JMK a las 20:05 (A320neo, 0h 45m). Recogida de maleta 23 kg y coche Avis (~20:30, indicar vuelo A3380). Check-in en Tourlos (~21:00) y cena tranquila cerca del hotel o Puerto Viejo."
     },
     "options": {
-      "a": "Ruta cultural por las 5 iglesias de Paraportiani y callejuelas encaladas defensivas.",
-      "b": "Descanso y baño suave en la bahía abrigada de Ornos o Platys Gialos."
+      "a": "Paseo nocturno suave por el Puerto Viejo de Chora tras el check-in.",
+      "b": "Cena relajada y descanso en Tourlos para empezar frescos el Día 2 (Delos)."
     },
     "logistics": {
-      "type": "Vuelo + Coche",
+      "type": "Vuelos conectados (MAD→ATH→JMK) + Coche",
       "details": [
-        "Aeropuerto MAD ➔ JMK: Presentación 2h antes (06:15), seguridad 30 min, vuelo 3h 35m, recogida de maletas 25 min.",
-        "Coche: Aeropuerto JMK ➔ Alexandra Suites Tourlos (4 km | 10 min).",
-        "Coche: Tourlos ➔ Parking Chora (2 km | 6 min).",
-        "Total en coche: 6 km | 16 min de conducción tranquila."
+        "Vuelo A3701 (Aegean ComfortFlex, A321neo): 13:00 MAD → 17:25 ATH (3h 25m).",
+        "Escala protegida en Atenas (ATH): 1h 55m.",
+        "Vuelo A3380 (Aegean ComfortFlex, A320neo): 19:20 ATH → 20:05 JMK (0h 45m). Total: 6h 05m.",
+        "Coche Avis: recogida ~20:30 en JMK ➔ Alexandra Suites Tourlos (5,2 km | 12 min).",
+        "Total en coche: 5,2 km | 12 min (los Molinos, Paraportiani y Little Venice pasan al Día 2)."
       ]
     },
     "mapCenter": [
-      37.4475,
-      25.335
+      37.448,
+      25.338
     ],
     "zoom": 13,
     "waypoints": [
+      {
+        "name": "Aeropuerto MAD Barajas",
+        "type": "airport",
+        "coords": [
+          40.4839,
+          -3.568
+        ],
+        "desc": "Salida 13:00 (A3701 · A321neo)"
+      },
+      {
+        "name": "Aeropuerto ATH (Atenas)",
+        "type": "airport",
+        "coords": [
+          37.9364,
+          23.9445
+        ],
+        "desc": "Escala 1h 55m (17:25 → 19:20)"
+      },
       {
         "name": "Aeropuerto JMK",
         "type": "airport",
@@ -37,7 +56,7 @@
           37.4351,
           25.3481
         ],
-        "desc": "Llegada 12:50 | Recogida de coche Avis"
+        "desc": "Llegada 20:05 (A3380) | Recogida Avis"
       },
       {
         "name": "Alexandra Suites",
@@ -46,34 +65,7 @@
           37.4628,
           25.3292
         ],
-        "desc": "Check-in alojamiento (Tourlos)"
-      },
-      {
-        "name": "Panagia Paraportiani",
-        "type": "monument",
-        "coords": [
-          37.4471,
-          25.3256
-        ],
-        "desc": "Iglesia del siglo XV en Kastro"
-      },
-      {
-        "name": "Molinos Kato Mili",
-        "type": "monument",
-        "coords": [
-          37.4435,
-          25.3255
-        ],
-        "desc": "Molinos venecianos del s. XVI"
-      },
-      {
-        "name": "Little Venice",
-        "type": "beach",
-        "coords": [
-          37.4455,
-          25.325
-        ],
-        "desc": "Balcones sobre el Egeo y atardecer"
+        "desc": "Check-in ~21:00 (Tourlos)"
       }
     ],
     "routeCoords": [
@@ -88,42 +80,38 @@
       [
         37.4628,
         25.3292
-      ],
-      [
-        37.4475,
-        25.3275
       ]
     ],
-    "gmapsUrl": "https://www.google.com/maps/dir/Mykonos+Airport/Alexandra+Suites+Tourlos/Panagia+Paraportiani/Windmills+of+Kato+Mili",
+    "gmapsUrl": "https://www.google.com/maps/dir/Mykonos+Airport/Alexandra+Suites+Tourlos",
     "seniorTag": "mayo",
     "accommodation": "A: Alexandra Suites (Tourlos, 125 €/n) | B: Olia Hotel 3★ (135 €/n)",
-    "seniorTip": "En mayo los vuelos directos MAD→JMK son limitados; comprobad si hay directo o escala corta vía ATH. En Tourlos el parking y acceso son llanos.",
+    "seniorTip": "Al aterrizar a las 20:05 (puesta de sol ~20:30), evitad prisas: confirmad el vuelo A3380 con Avis para la recogida nocturna. Chora, Molinos y Little Venice se disfrutan sin estrés en el Día 2.",
     "altLinks": []
   },
   {
     "day": 2,
     "date": "Martes 25 de mayo de 2027",
-    "title": "Delos (UNESCO) – Faro Armenistis o Agios Sostis",
+    "title": "Delos (UNESCO) – Faro Armenistis y Atardecer en Chora",
     "island": "Delos & Mykonos",
     "islandId": "delos",
-    "summary": "Visita fundamental a la isla sagrada de Delos aprovechando el 50% UE 65+ (10 €) y tarde tranquila de faro o playa virgen.",
+    "summary": "Visita imprescindible a la isla sagrada de Delos (-50% UE 65+: 10 €), faro Armenistis y paseo al atardecer por Paraportiani, Molinos y Little Venice.",
     "itinerary": {
       "morning": "Barco Delos Tours desde Puerto Viejo (30 min, ~25 €/pax I/V = 50 € los 2). Entrada en tickets.hh.gr: 20 € general / 10 € Senior UE 65+ en mayo. Santuario de Apolo, Terraza de los Leones, Casas de los Mosaicos y Museo.",
-      "afternoon": "Regreso en barco a Mykonos (13:30–15:00 h). Comida marinera tranquila. Coche hacia Faro Armenistis (1891, gratis) o playa de Agios Sostis.",
-      "evening": "Opción A: Muralla micénica de Paleokastro (Ano Mera, gratis). Opción B: Relax en Agios Sostis (sin música ni sombrillas; llevar agua)."
+      "afternoon": "Regreso en barco a Mykonos (13:30–14:30 h). Comida marinera tranquila y descanso breve. Opcional: coche al Faro Armenistis (1891, gratis) o playa de Agios Sostis.",
+      "evening": "Reubicado desde el Día 1: paseo llano por Chora, iglesia Panagia Paraportiani (gratis), Molinos de Kato Mili y atardecer dorado en Little Venice (~20:30 h)."
     },
     "options": {
-      "a": "Faro Armenistis y yacimiento micénico de Paleokastro (Monte Kynthos solo si os sentís con energía).",
-      "b": "Tarde de baño y desconexión en la playa virgen de Agios Sostis."
+      "a": "Faro Armenistis + atardecer clásico en Paraportiani, Molinos de Kato Mili y Little Venice.",
+      "b": "Descanso en el hotel tras Delos o baño suave en Ornos / Agios Sostis antes del paseo al atardecer en Chora."
     },
     "logistics": {
       "type": "Barco pasaje + Coche",
       "details": [
         "Barco Delos Tours: Presentación en muelle viejo 20 min antes (09:40), travesía 30 min por sentido.",
         "Coche: Tourlos ➔ Puerto Viejo (1,5 km | 5 min).",
-        "Coche: Chora ➔ Faro Armenistis (7 km | 15 min).",
-        "Coche: Faro ➔ Playa Agios Sostis / Ano Mera (11 km | 22 min).",
-        "Total en coche: 23 km | 47 min."
+        "Coche (opcional): Chora ➔ Faro Armenistis (7 km | 15 min) y regreso.",
+        "Tarde/Noche: Chora (Paraportiani, Molinos Kato Mili y Little Venice) a pie o bus frecuente desde Tourlos.",
+        "Total en coche: ~18 km | 38 min."
       ]
     },
     "mapCenter": [
@@ -160,22 +148,31 @@
         "desc": "Faro de 1891 con vistas a Tinos"
       },
       {
-        "name": "Playa Agios Sostis",
-        "type": "beach",
-        "coords": [
-          37.4815,
-          25.3615
-        ],
-        "desc": "Playa virgen y taberna Kiki"
-      },
-      {
-        "name": "Paleokastro Ano Mera",
+        "name": "Panagia Paraportiani",
         "type": "monument",
         "coords": [
-          37.4582,
-          25.3945
+          37.4471,
+          25.3256
         ],
-        "desc": "Acrópolis micénica s. XIV a.C."
+        "desc": "Iglesia del s. XV en Kastro"
+      },
+      {
+        "name": "Molinos Kato Mili",
+        "type": "monument",
+        "coords": [
+          37.4435,
+          25.3255
+        ],
+        "desc": "Molinos venecianos del s. XVI"
+      },
+      {
+        "name": "Little Venice",
+        "type": "beach",
+        "coords": [
+          37.4455,
+          25.325
+        ],
+        "desc": "Atardecer mágico sobre el Egeo (~20:30 h)"
       }
     ],
     "routeCoords": [
@@ -196,11 +193,15 @@
         25.3155
       ],
       [
-        37.4815,
-        25.3615
+        37.4471,
+        25.3256
+      ],
+      [
+        37.4435,
+        25.3255
       ]
     ],
-    "gmapsUrl": "https://www.google.com/maps/dir/Mykonos+Old+Port/Armenistis+Lighthouse/Agios+Sostis+Beach/Ano+Mera",
+    "gmapsUrl": "https://www.google.com/maps/dir/Mykonos+Old+Port/Armenistis+Lighthouse/Panagia+Paraportiani/Windmills+of+Kato+Mili",
     "seniorTag": "mayo",
     "accommodation": "A: Alexandra Suites (Tourlos) | B: Olia Hotel 3★",
     "seniorTip": "Delos SÍ abre los martes (cierra lunes). En mayo pagáis 10 €/pax (en vez de 20 €) con DNI español. Sin apenas sombra ni bares: llevad gorra y 1,5 L agua/pax. Monte Kynthos opcional (escaleras irregulares).",
@@ -219,7 +220,7 @@
       "evening": "Opción A: Museo Marítimo del Egeo (~4 € / ~2 €) y Casa de Lena (~2 € / ~1 €). Opción B: Playa Agrari o Lia. Atardecer en Cala Kapari frente a Delos."
     },
     "options": {
-      "a": "Museo Marítimo del Egeo y Casa Tradicional de Lena en Chora.",
+      "a": "Paleokastro (Ano Mera), Museo Marítimo del Egeo y Casa Tradicional de Lena en Chora.",
       "b": "Tarde de baño relajado en Agrari o Lia antes del atardecer en Kapari."
     },
     "logistics": {
@@ -318,7 +319,7 @@
     "gmapsUrl": "https://www.google.com/maps/dir/Alexandra+Suites+Tourlos/Mykonos+Archaeological+Museum/Tourliani+Monastery/Aegean+Maritime+Museum/Kapari+Beach",
     "seniorTag": "mayo",
     "accommodation": "A: Alexandra Suites (Tourlos) | B: Olia Hotel 3★",
-    "seniorTip": "Museo Arqueológico abierto los miércoles (cierra martes); confirmad localmente posibles salas en rotación por obras. Acceso final a Cala Kapari en sendero corto de tierra: llevad calzado cerrado.",
+    "seniorTip": "Museo Arqueológico abierto los miércoles (cierra martes). Si ayer tras Delos estuvisteis cansados, aprovechad esta tarde para Paraportiani, Molinos y Little Venice. Acceso final a Cala Kapari en sendero corto de tierra.",
     "altLinks": []
   },
   {
@@ -1771,25 +1772,26 @@
   {
     "day": 18,
     "date": "Jueves 10 de junio de 2027",
-    "title": "Regreso Milos (MLO) → Atenas (ATH) → Madrid (MAD)",
+    "title": "Regreso Milos → Atenas → Madrid (A37053 + A3702)",
     "island": "Milos",
     "islandId": "milos",
-    "summary": "Traslado cómodo al aeropuerto de Milos, devolución del coche y vuelo en billete único conectado vía Atenas hasta Madrid con maletas facturadas directas.",
+    "summary": "Vuelos confirmados ComfortFlex: salida de Milos 10:40 (Olympic Air ATR 42), escala holgada en Atenas (2h 45m) y llegada a Madrid a las 16:55.",
     "itinerary": {
-      "morning": "Desayuno en Adamas y traslado tranquilo al Aeropuerto Nacional de Milos MLO (4,8 km | 8 min). Devolución del coche y facturación directa hasta Madrid.",
-      "afternoon": "Vuelo conectado Milos (MLO) → Atenas (ATH) con escala de seguridad (1h 45m – 2h 30m) y enlace ATH → Madrid (MAD T2).",
-      "evening": "Llegada a Madrid-Barajas y fin de la Gran Ruta de las Cícladas 2027."
+      "morning": "Desayuno y salida de Adamas (08:30–08:45) hacia Aeropuerto MLO (4,8 km | 8 min). Devolución del coche (~09:00) y facturación directa hasta Madrid. Embarque A37053 (Olympic Air ATR 42) salida 10:40 → llegada ATH 11:20.",
+      "afternoon": "Escala cómoda de 2h 45m en Atenas (ATH) ideal para almorzar tranquilos. Embarque Aegean A3702 (Airbus A321neo) salida 14:05 → llegada Madrid-Barajas (MAD) a las 16:55 (hora local España).",
+      "evening": "Recogida de equipajes (~17:25) y fin de la Gran Ruta de las Cícladas 2027."
     },
     "options": {
-      "a": "Presentación 1h 30m antes en MLO para embarque relajado.",
-      "b": "Último café frente al puerto de Adamas antes de salir al aeropuerto."
+      "a": "Presentación 09:00–09:10 en MLO para devolución de coche y embarque relajado.",
+      "b": "Comida pausada en Atenas (ATH) durante la escala de 2h 45m antes del vuelo A3702."
     },
     "logistics": {
-      "type": "Coche + Vuelo conectado (MLO→ATH→MAD)",
+      "type": "Coche + Vuelos conectados (MLO→ATH→MAD)",
       "details": [
-        "Coche: Anais Milos Suites ➔ Aeropuerto MLO (4,8 km | 8 min).",
-        "Devolución coche Avance/Avis (10 min).",
-        "Vuelo billete único Aegean/Olympic: MLO → ATH → MAD T2."
+        "Coche: Anais Milos Suites ➔ Aeropuerto MLO (4,8 km | 8 min). Devolución ~09:00.",
+        "Vuelo A37053 (Olympic Air ComfortFlex, ATR 42): 10:40 MLO → 11:20 ATH (0h 40m).",
+        "Escala protegida en Atenas (ATH): 2h 45m.",
+        "Vuelo A3702 (Aegean ComfortFlex, A321neo): 14:05 ATH → 16:55 MAD (3h 50m). Total: 7h 15m."
       ]
     },
     "mapCenter": [
@@ -1805,7 +1807,7 @@
           36.7252,
           24.4452
         ],
-        "desc": "Check-out Adamas"
+        "desc": "Check-out Adamas (08:30–08:45)"
       },
       {
         "name": "Aeropuerto MLO (Milos)",
@@ -1814,7 +1816,7 @@
           36.6969,
           24.4719
         ],
-        "desc": "Devolución coche y salida"
+        "desc": "Devolución ~09:00 | Salida 10:40 (A37053)"
       },
       {
         "name": "Aeropuerto ATH (Atenas)",
@@ -1823,7 +1825,7 @@
           37.9364,
           23.9445
         ],
-        "desc": "Escala protegida en billete único"
+        "desc": "Escala 2h 45m (11:20 → 14:05)"
       },
       {
         "name": "Aeropuerto MAD Barajas",
@@ -1832,7 +1834,7 @@
           40.4839,
           -3.568
         ],
-        "desc": "Llegada Madrid T2"
+        "desc": "Llegada 16:55 (A3702 · A321neo)"
       }
     ],
     "routeCoords": [
@@ -1848,7 +1850,7 @@
     "gmapsUrl": "https://www.google.com/maps/dir/Adamas+Milos/Milos+Airport",
     "seniorTag": "junio",
     "accommodation": "Regreso a Madrid (sin pernocta)",
-    "seniorTip": "Comprad SIEMPRE MLO→ATH→MAD en un único billete conectado para estar protegidos ante posibles retrasos por viento cruzado en la pista de Milos.",
+    "seniorTip": "Billete único ComfortFlex conectado: maletas de 23 kg directas hasta Madrid. Nota ATR 42 (MLO→ATH): compartimentos superiores estrechos, conviene llevar el trolley ligero o mochila compacta.",
     "altLinks": []
   }
 ]

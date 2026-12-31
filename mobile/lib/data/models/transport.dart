@@ -229,6 +229,8 @@ class CarRental {
     required this.office,
     required this.seniorTerms,
     required this.link,
+    this.mapAddress = '',
+    this.mapUrl = '',
   });
 
   factory CarRental.fromJson(Map<String, dynamic> json) {
@@ -245,6 +247,8 @@ class CarRental {
       office: json['office'] as String? ?? '',
       seniorTerms: json['seniorTerms'] as String? ?? '',
       link: json['link'] as String? ?? '',
+      mapAddress: json['mapAddress'] as String? ?? '',
+      mapUrl: json['mapUrl'] as String? ?? '',
     );
   }
 
@@ -259,6 +263,8 @@ class CarRental {
   final String office;
   final String seniorTerms;
   final String link;
+  final String mapAddress;
+  final String mapUrl;
 }
 
 class CarRentalData {

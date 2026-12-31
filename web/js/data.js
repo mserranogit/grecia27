@@ -36,7 +36,7 @@ let ITINERARY_DATA = {
 async function loadGreciaData() {
   try {
     const basePath = './data';
-    const v = '3.0.0';
+    const v = '3.2.0';
     const loadJson = (file) => fetch(`${basePath}/${file}?v=${v}`, { cache: 'no-cache' }).then(r => {
       if (!r.ok) throw new Error(`HTTP ${r.status} al cargar ${file}`);
       return r.json();

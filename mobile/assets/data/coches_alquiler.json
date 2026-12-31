@@ -17,8 +17,10 @@
       "baseCost": "114 € (38 €/d)",
       "insuranceCost": "42 € (14 €/d)",
       "cost": "156 € (52 €/día)",
-      "office": "Aeropuerto JMK / Puerto Nuevo Tourlos",
+      "office": "Aeropuerto JMK (recogida vuelo A3380, llegada 20:05) / Puerto Nuevo Tourlos",
       "seniorTerms": "Sin tope de edad ni recargo",
+      "mapAddress": "Terminal de llegadas, Mykonos Airport (JMK), 84600",
+      "mapUrl": "https://www.google.com/maps/dir/?api=1&destination=Avis+Mykonos+Airport+JMK+Greece&travelmode=walking",
       "link": "https://www.avis.es/"
     },
     {
@@ -31,6 +33,8 @@
       "cost": "88 € (44 €/día)",
       "office": "Puerto de Ermoupoli",
       "seniorTerms": "Avance máx. 75 / Hertz sin tope",
+      "mapAddress": "50 Akti Papagou, Ermoupoli, Syros 84100",
+      "mapUrl": "https://www.google.com/maps/dir/?api=1&destination=Avance+50+Akti+Papagou+Ermoupoli+Syros+Greece&travelmode=walking",
       "link": "https://www.avance.gr/"
     },
     {
@@ -43,6 +47,8 @@
       "cost": "188 € (47 €/día)",
       "office": "Puerto Parikia (confirmar permiso ferry a Antíparos)",
       "seniorTerms": "Sin tope de edad ni recargo",
+      "mapAddress": "Puerto de Parikia (a ~50 m de llegadas ferry), Paros 84400",
+      "mapUrl": "https://www.google.com/maps/dir/?api=1&destination=Avis+Parikia+Port+Paros+Greece&travelmode=walking",
       "link": "https://www.avis.es/"
     },
     {
@@ -55,6 +61,8 @@
       "cost": "188 € (47 €/día)",
       "office": "Puerto de Chora Naxos",
       "seniorTerms": "Sin tope de edad ni recargo",
+      "mapAddress": "Paparrigopoulou & Galanadou, Chora, Naxos 84300",
+      "mapUrl": "https://www.google.com/maps/dir/?api=1&destination=Avis+Paparrigopoulou+Galanadou+Naxos+Greece&travelmode=walking",
       "link": "https://www.avis.es/"
     },
     {
@@ -65,8 +73,10 @@
       "baseCost": "140 € (35 €/d)",
       "insuranceCost": "52 € (13 €/d)",
       "cost": "192 € (48 €/día)",
-      "office": "Puerto de Adamas / Aeropuerto MLO",
+      "office": "Puerto de Adamas / Aeropuerto MLO (devolución ~09:00, vuelo A37053 10:40)",
       "seniorTerms": "Avance máx. 75 / Avis sin tope",
+      "mapAddress": "Puerto de Adamas (Adamas–Plaka Rd), Milos 84801",
+      "mapUrl": "https://www.google.com/maps/dir/?api=1&destination=Avance+Adamas+Port+Milos+Greece&travelmode=walking",
       "link": "https://www.avance.gr/"
     }
   ],

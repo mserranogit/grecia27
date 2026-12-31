@@ -1027,6 +1027,63 @@ a:hover {
   background: #fbfcfe;
 }
 
+.data-table .cell-nowrap {
+  white-space: nowrap;
+}
+
+.data-table.cars-table th,
+.data-table.cars-table td {
+  padding: 0.78rem 0.68rem;
+  font-size: 0.83rem;
+}
+
+.data-table.cars-table th {
+  font-size: 0.78rem;
+}
+
+.data-table.cars-table .badge-tag,
+.data-table.cars-table .senior-badge-tag {
+  white-space: normal;
+  line-height: 1.25;
+  display: inline-block;
+  font-size: 0.74rem;
+}
+
+.data-table.cars-table .badge-tag {
+  max-width: 170px;
+}
+
+.data-table.cars-table .price-pill {
+  white-space: nowrap;
+  display: inline-block;
+  text-align: right;
+}
+
+.data-table.cars-table .cell-subtext {
+  font-size: 0.74rem;
+  margin-top: 0.1rem;
+  white-space: nowrap;
+}
+
+.data-table.cars-table .btn-action-link {
+  white-space: nowrap;
+  padding: 0.35rem 0.65rem;
+  font-size: 0.78rem;
+  text-align: center;
+}
+
+.btn-action-link.btn-action-map {
+  background: #0f766e;
+  color: #ffffff;
+  border-color: #0f766e;
+}
+
+.btn-action-link.btn-action-map:hover {
+  background: #115e59;
+  color: #ffffff;
+  border-color: #115e59;
+}
+
 /* Modo Tabla con fijación de primera columna para evitar perder el contexto */
 .table-responsive.mode-table {
   border: 1px solid var(--color-border);

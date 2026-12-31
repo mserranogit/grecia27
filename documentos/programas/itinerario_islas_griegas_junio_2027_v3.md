@@ -108,7 +108,7 @@ La **versión 3.0** simplifica la logística eliminando el salto aéreo al Dodec
 ## 🚢 4. MAPA LOGÍSTICO Y RUTA OPEN-JAW (SOLO CÍCLADAS)
 
 ```
-[ MADRID (MAD) ] ✈️ Vuelo Iberia Express / Vueling / Aegean vía ATH
+[ MADRID (MAD) ] ✈️ Aegean A3701 (13:00→17:25 ATH) + A3380 (19:20→20:05 JMK) · ComfortFlex
         │
         ▼
 [ MYKONOS (3n: 24–27 mayo) ] ── Barco Delos Tours (30 min) ──► [ DELOS UNESCO (Mar 25/05) ]
@@ -126,8 +126,8 @@ La **versión 3.0** simplifica la logística eliminando el salto aéreo al Dodec
 [ MILOS (4n: 6–10 junio) ] ── Velero día completo (Mar 08/06) ──► [ KLEFTIKO Y SYKIA ]
         │                  ├── Ferry local Pollonia (30 min) ──► [ KIMOLOS (Mié 09/06) ]
         │                  └── (Opcional en coche: Paleochori, Firiplaka, Mandrakia, Firopotamos)
-        ▼ ✈️ Billete único conectado Aegean / Olympic (MLO → ATH → MAD)
-[ MADRID (MAD T2) ] (Maletas facturadas directas hasta destino)
+        ▼ ✈️ Olympic A37053 (10:40→11:20 ATH) + Aegean A3702 (14:05→16:55 MAD) · ComfortFlex
+[ MADRID (MAD) ] (Maletas 23 kg facturadas directas hasta destino)
 ```
 
 ---
@@ -140,23 +140,23 @@ La **versión 3.0** simplifica la logística eliminando el salto aéreo al Dodec
 
 ---
 
-### DÍA 1 — Lunes 24 de mayo de 2027: Llegada a Mykonos – Chora y Atardecer Clásico
-`🟢 MAYO (-50 % UE 65+)`
-* **Logística:** Vuelo Madrid (MAD) → Mykonos (JMK). Recogida coche Cat. B en JMK (Avis) → Tourlos (**5,2 km | 12 min**).
-* **Programa:**
-  * **Opción A (Cultural):** Paseo llano al atardecer por **Chora**, iglesia **Panagia Paraportiani** (gratis), **Molinos de Kato Mili** y **Little Venice**.
-  * **Opción B (Relax):** Descanso y baño suave en **Ornos** o **Platys Gialos**.
+### DÍA 1 — Lunes 24 de mayo de 2027: Llegada a Mykonos vía Atenas (A3701 + A3380)
+`🟢 MAYO (-50 % UE 65+)` • *Vuelos confirmados (ComfortFlex, maleta 23 kg incluida).*
+* **Logística:** Salida tranquila hacia Barajas (**presentación 10:45–11:00**). Vuelo **Aegean A3701** (**13:00 MAD → 17:25 ATH**, A321neo, 3h 25m) + escala protegida **1h 55m en Atenas** + vuelo **Aegean A3380** (**19:20 ATH → 20:05 JMK**, A320neo, 0h 45m). Total: **6h 05m**. Recogida de equipaje y coche Cat. B en JMK (Avis, *indicar vuelo A3380*) → Tourlos (**5,2 km | 12 min**), check-in sobre las **21:00 h**.
+* **Programa:** *(Ajustado al aterrizaje a las 20:05 — la puesta de sol de mayo es ~20:30, por lo que Molinos, Little Venice y Paraportiani se pasan al Día 2 tarde/atardecer para disfrutarlos sin prisas.)*
+  * **Noche:** Cena tranquila cerca del alojamiento en Tourlos o paseo nocturno suave por el Puerto Viejo.
 * **Alojamiento (Noche 1/17):** **Opción A:** [Alexandra Suites](https://www.booking.com/hotel/gr/alexandra-suites-tourlos.es.html) | **Opción B:** [Olia Hotel 3★](https://www.booking.com/hotel/gr/olia.es.html).
 
 ---
 
-### DÍA 2 — Martes 25 de mayo de 2027: Delos (UNESCO) – Faro Armenistis o Agios Sostis
+### DÍA 2 — Martes 25 de mayo de 2027: Delos (UNESCO) – Faro Armenistis y Atardecer en Chora
 `🟢 MAYO (-50 % UE 65+)` • *Delos **SÍ abre los martes** (cierra lunes).*
-* **Logística:** Barco **Delos Tours** Puerto Viejo ↔ Delos (30 min; **50 € los 2 I/V**). Tarde en coche: **~15–27 km | 30–49 min**.
+* **Logística:** Barco **Delos Tours** Puerto Viejo ↔ Delos (30 min; **50 € los 2 I/V**). Tarde en coche: **~18 km | 38 min**.
 * **Programa:**
   * **Mañana (Imprescindible):** **Isla Sagrada de Delos** (General 20 € / **Senior UE 65+: 10 €** en [tickets.hh.gr](https://tickets.hh.gr/)). Santuario de Apolo, Terraza de los Leones, Casas de los Mosaicos, Teatro y Museo. *Llevar gorra, 1,5 L agua/pax y calzado con agarre; evitar Monte Kynthos si hay calor o fatiga.*
-  * **Tarde — Opción A:** **Faro Armenistis** (1891, gratis) y fortaleza/colina de **Paleokastro** (gratis).
-  * **Tarde — Opción B:** Playa tranquila de **Agios Sostis**.
+  * **Tarde — Opción A:** Comida marinera tranquila y **Faro Armenistis** (1891, gratis).
+  * **Tarde — Opción B:** Descanso o baño en **Agios Sostis** / **Ornos**.
+  * **Atardecer en Chora (reubicado desde el Día 1):** Paseo llano por **Panagia Paraportiani** (gratis), **Molinos de Kato Mili** y puesta de sol dorada en **Little Venice** (~20:30 h).
 * **Alojamiento (Noche 2/17):** Alexandra Suites (A) | Olia Hotel 3★ (B).
 
 ---
@@ -335,8 +335,11 @@ La **versión 3.0** simplifica la logística eliminando el salto aéreo al Dodec
 
 ---
 
-### DÍA 18 — Jueves 10 de junio de 2027: Regreso Milos → Atenas → Madrid
-* **Logística:** Adamas → Aeropuerto Nacional de Milos MLO (**4,8 km | 8 min**). Devolución coche Avance/Avis (10 min). Vuelo en **billete único conectado Aegean / Olympic Air (MLO → ATH → MAD T2)** con maletas facturadas directas hasta Madrid. Presentación en MLO **1h 30m antes** (aeropuerto pequeño y muy ágil).
+### DÍA 18 — Jueves 10 de junio de 2027: Regreso Milos → Atenas → Madrid (A37053 + A3702)
+* **Logística (Vuelos confirmados ComfortFlex):** Salida del alojamiento en Adamas **08:30–08:45** → Aeropuerto Nacional de Milos MLO (**4,8 km | 8 min**). Devolución coche Avance/Avis (**~09:00**) y facturación directa hasta Madrid (**1h 30m antes**).
+  * **Tramo 1:** **Olympic Air A37053** (**10:40 MLO → 11:20 ATH**, ATR 42, 0h 40m). *Nota cabina ATR 42: portaequipajes estrechos.*
+  * **Escala en Atenas (ATH):** **2h 45m** (conexión muy holgada, ideal para almorzar tranquilos).
+  * **Tramo 2:** **Aegean Airlines A3702** (**14:05 ATH → 16:55 MAD**, A321neo, 3h 50m). Total: **7h 15m**. Llegada a Madrid a media tarde (~17:25 recogida equipajes).
 
 ---
 
@@ -361,8 +364,8 @@ Esta tabla os permite decidir de un vistazo si os apetece hacer cada excursión 
 
 | Tramo | Aerolíneas | Enlace | Total 2 pax (est. base) | Rango realista |
 | :--- | :--- | :--- | :---: | :---: |
-| **Ida:** Madrid (MAD) → Mykonos (JMK) *(Lun 24/05)* | Iberia Express / Vueling / Aegean vía ATH | [Skyscanner MAD→JMK](https://www.skyscanner.es/transporte/vuelos/mad/jmk/) | **420 €** (210 €/pax) | 380 – 520 € |
-| **Regreso:** Milos (MLO) → ATH → Madrid (MAD) *(Jue 10/06)* | Aegean Airlines / Olympic Air *(billete único)* | [Aegean Airlines](https://en.aegeanair.com/) | **480 €** (240 €/pax) | 430 – 580 € |
+| **Ida:** `MAD → ATH → JMK` *(Lun 24/05 · **6h 05m**)* | **Aegean Airlines** (`A3701` 13:00→17:25 + `A3380` 19:20→20:05 · **ComfortFlex**) | [Aegean Airlines](https://en.aegeanair.com/) | **420 €** est. *(según billete)* | 380 – 520 € |
+| **Regreso:** `MLO → ATH → MAD` *(Jue 10/06 · **7h 15m**)* | **Olympic / Aegean** (`A37053` 10:40→11:20 ATR 42 + `A3702` 14:05→16:55 · **ComfortFlex**) | [Aegean Airlines](https://en.aegeanair.com/) | **480 €** est. *(según billete)* | 430 – 580 € |
 | **SUBTOTAL VUELOS (2 PERSONAS)** | | | **900 €** *(450,00 €/pax)* | *810 – 1.100 €* |
 
 ### 6.2 Ferris y Barcos (8 trayectos en Cícladas, 2 personas)

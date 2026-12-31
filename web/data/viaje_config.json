@@ -38,8 +38,8 @@
     "logisticaRuta": {
       "modalidad": "Open-Jaw (Multidestino)",
       "origen": "Madrid-Barajas (MAD)",
-      "entrada": "Mykonos (JMK)",
-      "salida": "Milos (MLO) vía Atenas (ATH)",
+      "entrada": "Mykonos (JMK) vía Atenas (ATH) — A3701 + A3380",
+      "salida": "Milos (MLO) vía Atenas (ATH) — A37053 + A3702",
       "destinoFinal": "Madrid-Barajas (MAD)",
       "archipielagos": [
         "Cícladas (Mykonos, Delos, Syros, Paros, Antíparos, Naxos, Koufonisia, Milos, Kimolos)"
@@ -61,16 +61,10 @@
     "descripcion": "Recursos oficiales y plataformas web actualizadas (diciembre 2026) para la gestión y reserva del viaje v3.0 (Cícladas)",
     "vuelos": [
       {
-        "proveedor": "Iberia Express / Vueling",
-        "tipo": "Aerolíneas internacionales",
-        "url": "https://www.iberiaexpress.com/",
-        "uso": "Ida Madrid (MAD) → Mykonos (JMK) — Día 1 (comprobar si el lunes 24/05 opera directo o vía ATH)."
-      },
-      {
-        "proveedor": "Aegean Airlines / Olympic Air",
-        "tipo": "Aerolínea de bandera griega (Star Alliance)",
+        "proveedor": "Aegean Airlines / Olympic Air (CONFIRMADO)",
+        "tipo": "Aerolínea de bandera griega (Star Alliance · ComfortFlex)",
         "url": "https://en.aegeanair.com/",
-        "uso": "Regreso en billete único conectado Milos (MLO) → Atenas (ATH) → Madrid (MAD) — Día 18 (jueves 10/06)."
+        "uso": "Ida D1 (24/05): A3701 (13:00 MAD→17:25 ATH) + A3380 (19:20 ATH→20:05 JMK). Regreso D18 (10/06): A37053 (10:40 MLO→11:20 ATH, ATR 42) + A3702 (14:05 ATH→16:55 MAD)."
       },
       {
         "proveedor": "Sky Express",

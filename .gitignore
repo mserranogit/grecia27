@@ -45,3 +45,6 @@ mobile/assets/guias/*/audio/*.mp3
 # Temporales
 *.tmp
 *.bak
+
+# Documentación privada de reservas (PNR, nombres, PDFs personales — nunca subir a GitHub)
+documentos/reservas/
