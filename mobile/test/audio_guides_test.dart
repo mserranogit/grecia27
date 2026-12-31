@@ -17,6 +17,7 @@ void main() {
     expect(audioRepo.catalogs.length, 9);
     expect(audioRepo.allTracks.length, 61);
     expect(audioRepo.allTracks.where((t) => t.isHistory).length, 9);
+    expect(audioRepo.allAudiosBundled, isTrue);
   });
 
   test('Cubre el 100% de los 50 monumentos del itinerario v3.0', () {

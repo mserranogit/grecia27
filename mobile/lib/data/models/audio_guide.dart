@@ -45,6 +45,9 @@ class AudioTrack {
   /// Ruta del guion empaquetado en `mobile/assets/`.
   String get scriptAssetPath => 'assets/$scriptPath';
 
+  /// Ruta del audio M4A empaquetado en `mobile/assets/` para reproducción 100 % offline.
+  String get audioAssetPath => 'assets/$audioPath';
+
   /// Ruta relativa tras `guias/` para construir URLs remotas o rutas locales.
   String get relativeFromGuias =>
       audioPath.startsWith('guias/') ? audioPath.substring('guias/'.length) : audioPath;

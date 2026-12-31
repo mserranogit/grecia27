@@ -54,7 +54,8 @@ class _AudioPlayerSheetState extends ConsumerState<_AudioPlayerSheet> {
 
     final notifier = ref.read(audioPlayerProvider.notifier);
     final dlNotifier = ref.read(audioDownloadsProvider.notifier);
-    final isDownloaded = downloads.isDownloaded(track.trackId);
+    final isBundled = ref.watch(audioGuideRepositoryProvider).value?.isAudioBundled(track) ?? false;
+    final isDownloaded = isBundled || downloads.isDownloaded(track.trackId);
     final isDownloading = downloads.isDownloading(track.trackId);
 
     return DraggableScrollableSheet(
@@ -272,7 +273,12 @@ class _AudioPlayerSheetState extends ConsumerState<_AudioPlayerSheet> {
                                 label: Text('Velocidad ${playback.speed}×'),
                                 style: OutlinedButton.styleFrom(minimumSize: const Size(48, 48)),
                               ),
-                              if (isDownloading)
+                              if (isBundled)
+                                Chip(
+                                  avatar: Icon(Icons.offline_pin_rounded, color: egeo.senior, size: 20),
+                                  label: Text('Incluido offline (${track.formattedSizeMb})'),
+                                )
+                              else if (isDownloading)
                                 OutlinedButton.icon(
                                   onPressed: null,
                                   icon: const SizedBox(

@@ -1,4 +1,4 @@
-# Grecia 2027 · App Móvil (Flutter · Android) — v1.2.0 (Itinerario v3.0 + Audioguías)
+# Grecia 2027 · App Móvil (Flutter · Android) — v1.3.0 (100 % Offline + Audioguías embebidas)
 
 Aplicación móvil nativa **100 % offline** para Android del viaje *Gran Ruta de las Cícladas 2027* (24 de mayo – 10 de junio de 2027 · **18 días / 17 noches · 9 islas en 5 bases**).
 
@@ -14,13 +14,14 @@ Aplicación móvil nativa **100 % offline** para Android del viaje *Gran Ruta de
 - **Vistas múltiples contextuales (Bottom Navigation Bar):** alterna entre `Tarjetas` / `Tabla compacta` / `Mapa OSM` en Programa Diario, Islas, Alojamientos, Desplazamientos y Monumentos.
 - **Mapas OpenStreetMap (`flutter_map`):** polilíneas reales diferenciadas (coche / a pie / ferry / vuelo), marcadores tipados con *bottom sheet*, **Gestor de descarga offline por isla** y botón directo a **Google Maps** para navegación GPS en coche.
 - **Interconexión total y Buscador Global:** navegación en 1 toque entre 18 días, 9 islas cicládicas, 5 alojamientos (Opción A/B), 2 vuelos Open-Jaw, 8 ferris, 17 días de coche SCDW (68 años sin recargo), 50 monumentos/parajes, presupuesto v3.0 (`4.576 €` base A / `4.967 €` base B), auditoría, alternativas A–C y webs oficiales.
-- **Audioguías en Español (Fase 7):** 9 catálogos y **61 pistas** (`50/50` monumentos + 9 historias generales, `100,75 min`, `68,81 MB` M4A). Todos los guiones se incluyen **100 % offline** (`assets/guias/`, ~176 KB). El reproductor `just_audio` ofrece streaming desde GitHub (o URL propia de Coolify configurable), **descarga offline por isla/pista**, **mini-player persistente**, **reproductor completo** (`-15s/+15s`, velocidad `0.9×–1.25×`, lector de guion) y accesos directos desde **Home**, **Drawer**, **Monumentos**, **Islas** y **Días**.
+- **Audioguías Offline (Fase 7):** 9 catálogos, **61 guiones** y **61 audios M4A** (`68,81 MB`, `100,75 min`, `50/50` monumentos + 9 historias generales) **incluidos directamente dentro del APK** para funcionar **100 % en modo avión** sin descargas ni cobertura. Reproductor `just_audio` con **mini-player persistente**, **reproductor completo** (`-15s/+15s`, velocidad `0.9×–1.25×`, lector de guion) y accesos directos en **Home**, **Drawer**, **Monumentos**, **Islas** y **Días**.
 
 ## Actualizar datos y regenerar el APK (2 comandos)
 
-### 1. Sincronizar JSON desde la versión web
+### 1. Sincronizar JSON y audioguías desde `web/data/` y `guias/`
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\tool\sync_web_data.ps1
+powershell -ExecutionPolicy Bypass -File .\tool\sync_audio_assets.ps1
 ```
 *(Opcional si cambiaron coordenadas o paradas: `python .\tool\generate_osrm_routes.py`)*
 

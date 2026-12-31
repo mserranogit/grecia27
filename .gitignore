@@ -39,6 +39,8 @@ mobile/android/key.properties
 # Audioguías copiadas al build móvil (la fuente maestra en guias/*/audio/ SÍ se versiona para la web)
 mobile/assets/audio/*.m4a
 mobile/assets/audio/*.mp3
+mobile/assets/guias/*/audio/*.m4a
+mobile/assets/guias/*/audio/*.mp3
 
 # Temporales
 *.tmp

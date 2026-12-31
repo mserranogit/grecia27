@@ -373,18 +373,26 @@ class AudioPlayerNotifier extends Notifier<AudioPlaybackState> {
 
     try {
       final player = _ensurePlayer();
-      final downloads = ref.read(audioDownloadsProvider.notifier);
-      final localFile = await downloads.localFileFor(track);
-      final hasLocal = localFile != null && localFile.existsSync() && localFile.lengthSync() > 0;
+      final repo = await ref.read(audioGuideRepositoryProvider.future);
 
-      if (hasLocal) {
-        await player.setFilePath(localFile.path);
+      if (repo.isAudioBundled(track)) {
+        // Prioridad 1: audio M4A empaquetado directamente dentro del APK (100 % offline).
+        await player.setAsset(track.audioAssetPath);
         state = state.copyWith(isOfflineSource: true);
       } else {
-        final baseUrl = ref.read(audioBaseUrlProvider);
-        final remoteUrl = '$baseUrl/${track.relativeFromGuias}';
-        await player.setUrl(remoteUrl);
-        state = state.copyWith(isOfflineSource: false);
+        final downloads = ref.read(audioDownloadsProvider.notifier);
+        final localFile = await downloads.localFileFor(track);
+        final hasLocal = localFile != null && localFile.existsSync() && localFile.lengthSync() > 0;
+
+        if (hasLocal) {
+          await player.setFilePath(localFile.path);
+          state = state.copyWith(isOfflineSource: true);
+        } else {
+          final baseUrl = ref.read(audioBaseUrlProvider);
+          final remoteUrl = '$baseUrl/${track.relativeFromGuias}';
+          await player.setUrl(remoteUrl);
+          state = state.copyWith(isOfflineSource: false);
+        }
       }
 
       await player.setSpeed(state.speed);
@@ -393,7 +401,7 @@ class AudioPlayerNotifier extends Notifier<AudioPlaybackState> {
       state = state.copyWith(
         isLoading: false,
         isPlaying: false,
-        errorMessage: 'Sin conexión o audio no disponible. Descárgalo o revisa la URL del servidor.',
+        errorMessage: 'No se pudo reproducir el audio en este dispositivo.',
       );
     }
   }

@@ -63,6 +63,7 @@ class MonumentAudioGuideBox extends ConsumerWidget {
                 _InlineTrackRow(
                   track: tr,
                   isPlaying: playback.currentTrack?.trackId == tr.trackId && playback.isPlaying,
+                  isBundled: repo.isAudioBundled(tr),
                   isDownloaded: downloads.isDownloaded(tr.trackId),
                   isDownloading: downloads.isDownloading(tr.trackId),
                 ),
@@ -245,12 +246,14 @@ class _InlineTrackRow extends ConsumerWidget {
   const _InlineTrackRow({
     required this.track,
     required this.isPlaying,
+    required this.isBundled,
     required this.isDownloaded,
     required this.isDownloading,
   });
 
   final AudioTrack track;
   final bool isPlaying;
+  final bool isBundled;
   final bool isDownloaded;
   final bool isDownloading;
 
@@ -276,15 +279,15 @@ class _InlineTrackRow extends ConsumerWidget {
           onPressed: () => showAudioScriptSheet(context, track),
           icon: Icon(Icons.article_outlined, color: egeo.accent),
         ),
-        if (isDownloading)
-          const Padding(
-            padding: EdgeInsets.all(8),
-            child: SizedBox(width: 18, height: 18, child: CircularProgressIndicator(strokeWidth: 2)),
-          )
-        else if (isDownloaded)
+        if (isBundled || isDownloaded)
           Padding(
             padding: const EdgeInsets.all(6),
             child: Icon(Icons.offline_pin_rounded, color: egeo.senior, size: 22),
+          )
+        else if (isDownloading)
+          const Padding(
+            padding: EdgeInsets.all(8),
+            child: SizedBox(width: 18, height: 18, child: CircularProgressIndicator(strokeWidth: 2)),
           )
         else
           IconButton.outlined(

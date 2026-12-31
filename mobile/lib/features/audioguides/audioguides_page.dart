@@ -93,13 +93,14 @@ class _AudioguidesPageState extends ConsumerState<AudioguidesPage> {
     return Scaffold(
       drawer: const EgeoDrawer(),
       appBar: AppBar(
-        title: const Text('Audioguías'),
+        title: const Text('Audioguías Offline'),
         actions: [
-          IconButton(
-            tooltip: 'Configurar servidor de audios',
-            icon: const Icon(Icons.settings_rounded),
-            onPressed: () => _showServerDialog(context),
-          ),
+          if (!(repoAsync.value?.allAudiosBundled ?? false))
+            IconButton(
+              tooltip: 'Configurar servidor de audios',
+              icon: const Icon(Icons.settings_rounded),
+              onPressed: () => _showServerDialog(context),
+            ),
         ],
       ),
       body: repoAsync.when(
@@ -169,7 +170,9 @@ class _AudioguidesPageState extends ConsumerState<AudioguidesPage> {
                     ),
                     const SizedBox(height: 6),
                     Text(
-                      'Todos los guiones están disponibles 100 % offline. Descarga cada isla (${repo.formattedTotalSizeMb} en total) para escucharlas sin cobertura.',
+                      repo.allAudiosBundled
+                          ? 'Todos los audios (${repo.formattedTotalSizeMb}) y guiones están incluidos dentro de la app. Funcionan 100 % offline en modo avión.'
+                          : 'Todos los guiones están disponibles 100 % offline. Descarga cada isla (${repo.formattedTotalSizeMb} en total) para escucharlas sin cobertura.',
                       style: const TextStyle(fontSize: 13.5, color: Color(0xFFE2E8F0), height: 1.38),
                     ),
                     const SizedBox(height: 12),
@@ -178,11 +181,13 @@ class _AudioguidesPageState extends ConsumerState<AudioguidesPage> {
                       runSpacing: 6,
                       children: [
                         SeniorBadge(
-                          label: '${downloads.downloadedIds.length}/${repo.allTracks.length} offline',
+                          label: repo.allAudiosBundled
+                              ? '100 % offline en la app'
+                              : '${downloads.downloadedIds.length}/${repo.allTracks.length} offline',
                           variant: SeniorBadgeVariant.seniorDiscount,
                           compact: true,
                         ),
-                        if (downloads.localBytes > 0)
+                        if (!repo.allAudiosBundled && downloads.localBytes > 0)
                           SeniorBadge(
                             label: downloads.formattedLocalMb,
                             variant: SeniorBadgeVariant.info,
@@ -272,8 +277,10 @@ class _AudioguidesPageState extends ConsumerState<AudioguidesPage> {
                     }).toList();
                     if (filteredTracks.isEmpty) return const SizedBox.shrink();
 
-                    final downloadedCount =
-                        cat.tracks.where((t) => downloads.isDownloaded(t.trackId)).length;
+                    final islandBundled = cat.tracks.every(repo.isAudioBundled);
+                    final downloadedCount = cat.tracks
+                        .where((t) => repo.isAudioBundled(t) || downloads.isDownloaded(t.trackId))
+                        .length;
                     final allDownloaded = downloadedCount == cat.tracks.length;
                     final progress = downloads.islandProgress[cat.islandId];
 
@@ -306,7 +313,14 @@ class _AudioguidesPageState extends ConsumerState<AudioguidesPage> {
                                   ],
                                 ),
                               ),
-                              if (progress != null)
+                              if (islandBundled)
+                                const SeniorBadge(
+                                  label: 'Offline',
+                                  variant: SeniorBadgeVariant.seniorDiscount,
+                                  icon: Icons.offline_pin_rounded,
+                                  compact: true,
+                                )
+                              else if (progress != null)
                                 SizedBox(
                                   width: 28,
                                   height: 28,
@@ -332,6 +346,7 @@ class _AudioguidesPageState extends ConsumerState<AudioguidesPage> {
                               track: tr,
                               isCurrent: playback.currentTrack?.trackId == tr.trackId,
                               isPlaying: playback.currentTrack?.trackId == tr.trackId && playback.isPlaying,
+                              isBundled: repo.isAudioBundled(tr),
                               isDownloaded: downloads.isDownloaded(tr.trackId),
                               isDownloading: downloads.isDownloading(tr.trackId),
                             ),
@@ -354,6 +369,7 @@ class _TrackRow extends ConsumerWidget {
     required this.track,
     required this.isCurrent,
     required this.isPlaying,
+    required this.isBundled,
     required this.isDownloaded,
     required this.isDownloading,
   });
@@ -361,6 +377,7 @@ class _TrackRow extends ConsumerWidget {
   final AudioTrack track;
   final bool isCurrent;
   final bool isPlaying;
+  final bool isBundled;
   final bool isDownloaded;
   final bool isDownloading;
 
@@ -417,7 +434,7 @@ class _TrackRow extends ConsumerWidget {
                       variant: track.isHistory ? SeniorBadgeVariant.recommended : SeniorBadgeVariant.info,
                       compact: true,
                     ),
-                    if (isDownloaded)
+                    if (isBundled || isDownloaded)
                       const SeniorBadge(
                         label: 'Offline',
                         variant: SeniorBadgeVariant.seniorDiscount,
@@ -456,12 +473,12 @@ class _TrackRow extends ConsumerWidget {
                 onPressed: () => showAudioScriptSheet(context, track),
                 icon: Icon(Icons.article_outlined, color: egeo.accent, size: 22),
               ),
-              if (isDownloading)
+              if (!isBundled && isDownloading)
                 const Padding(
                   padding: EdgeInsets.all(8),
                   child: SizedBox(width: 16, height: 16, child: CircularProgressIndicator(strokeWidth: 2)),
                 )
-              else if (!isDownloaded)
+              else if (!isBundled && !isDownloaded)
                 IconButton(
                   tooltip: 'Descargar offline',
                   onPressed: () => ref.read(audioDownloadsProvider.notifier).downloadTrack(track),

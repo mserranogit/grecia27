@@ -1,12 +1,15 @@
 import 'dart:convert';
 
-import 'package:flutter/services.dart' show rootBundle;
+import 'package:flutter/services.dart' show AssetManifest, rootBundle;
 
 import '../models/audio_guide.dart';
 
-/// Repositorio offline de catálogos y guiones de audioguías (9 islas, 61 pistas).
+/// Repositorio offline de catálogos, guiones y audios M4A empaquetados (9 islas, 61 pistas).
 class AudioGuideRepository {
-  AudioGuideRepository._(this.catalogs) {
+  AudioGuideRepository._(
+    this.catalogs, {
+    required this.bundledAudioPaths,
+  }) {
     for (final cat in catalogs) {
       _byIsland[cat.islandId] = cat.tracks;
       for (final t in cat.tracks) {
@@ -40,6 +43,7 @@ class AudioGuideRepository {
       'https://raw.githubusercontent.com/mserranogit/grecia27/main/guias';
 
   final List<AudioIslandCatalog> catalogs;
+  final Set<String> bundledAudioPaths;
   final List<AudioTrack> allTracks = <AudioTrack>[];
   final Map<String, AudioTrack> _byId = <String, AudioTrack>{};
   final Map<String, List<AudioTrack>> _byIsland = <String, List<AudioTrack>>{};
@@ -90,6 +94,14 @@ class AudioGuideRepository {
   int indexOfTrack(String trackId) =>
       allTracks.indexWhere((t) => t.trackId == trackId);
 
+  bool isAudioBundled(AudioTrack track) =>
+      bundledAudioPaths.contains(track.audioAssetPath);
+
+  int get bundledCount => allTracks.where(isAudioBundled).length;
+
+  bool get allAudiosBundled =>
+      allTracks.isNotEmpty && bundledCount == allTracks.length;
+
   /// Extrae limpiamente la sección hablada de un guion Markdown empaquetado.
   static String extractNarrationFromMarkdown(String raw) {
     const marker = '## Guion de narración';
@@ -119,7 +131,21 @@ class AudioGuideRepository {
       final decoded = jsonDecode(raw) as Map<String, dynamic>;
       catalogs.add(AudioIslandCatalog.fromJson(decoded));
     }
-    return AudioGuideRepository._(catalogs);
+
+    final bundled = <String>{};
+    try {
+      final manifest = await AssetManifest.loadFromAssetBundle(rootBundle);
+      for (final asset in manifest.listAssets()) {
+        if (asset.startsWith('assets/guias/') &&
+            (asset.endsWith('.m4a') || asset.endsWith('.mp3'))) {
+          bundled.add(asset);
+        }
+      }
+    } catch (_) {
+      // Si el manifest no está disponible en algún entorno aislado, se asume vacío.
+    }
+
+    return AudioGuideRepository._(catalogs, bundledAudioPaths: bundled);
   }
 
   static String normalizeSearch(String input) {
